@@ -1,43 +1,70 @@
 {
- "updated": "2026-11-28T11:12:54.748782+00:00",
+ "updated": "2026-11-28T19:01:48.742467+00:00",
  "window_hours": 48,
- "headlines": 96,
+ "headlines": 83,
  "feeds_ok": [
   "CoinDesk",
   "Cointelegraph",
   "Decrypt",
   "CryptoSlate",
-  "The Block"
+  "The Block",
+  "Bitcoinist"
  ],
- "feeds_failed": {
-  "Bitcoinist": "mismatched tag: line 93, column 2"
- },
+ "feeds_failed": {},
  "coins": {
   "BTC": {
    "pos": 7,
    "neg": 4,
-   "count": 25,
+   "count": 23,
    "items": [
+    {
+     "title": "Bitcoin lost $60,000 during a Nasdaq rally. Can it hold above that level Monday?",
+     "link": "https://cryptoslate.com/bitcoin-lost-60000-during-a-nasdaq-rally-can-it-hold-above-that-level-monday/",
+     "source": "CryptoSlate",
+     "time": "2026-11-28T18:30:20+00:00",
+     "s": 1
+    },
+    {
+     "title": "AI could prove P = NP and still fail to crack a single Bitcoin key",
+     "link": "https://cryptoslate.com/ai-could-prove-p-np-and-still-fail-to-crack-a-single-bitcoin-key/",
+     "source": "CryptoSlate",
+     "time": "2026-11-28T17:30:23+00:00",
+     "s": 0
+    },
+    {
+     "title": "What a 12-cent Bitcoin ETF option reveals about crash protection",
+     "link": "https://cryptoslate.com/what-a-12-cent-bitcoin-etf-option-reveals-about-crash-protection/",
+     "source": "CryptoSlate",
+     "time": "2026-11-28T14:40:50+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin futures were just $38 above spot before Monday’s funding test",
+     "link": "https://cryptoslate.com/bitcoin-futures-were-just-38-above-spot-before-mondays-funding-test/",
+     "source": "CryptoSlate",
+     "time": "2026-11-28T13:40:26+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+     "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+     "source": "CoinDesk",
+     "time": "2026-11-28T13:02:18+00:00",
+     "s": 0
+    },
+    {
+     "title": "Crypto Fear And Greed Index: 16 Days Of Panic, But Is The Bitcoin Crash Really Over?",
+     "link": "https://bitcoinist.com/crypto-fear-and-greed-index-bitcoin-crash-bottom/",
+     "source": "Bitcoinist",
+     "time": "2026-11-28T12:29:33+00:00",
+     "s": -1
+    },
     {
      "title": "Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin, and more",
      "link": "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571",
      "source": "The Block",
      "time": "2026-11-28T04:11:00+00:00",
      "s": 1
-    },
-    {
-     "title": "Israeli bank lets customers buy Bitcoin but charges them 2% to get in and 2% to get out",
-     "link": "https://cryptoslate.com/israeli-bank-lets-customers-buy-bitcoin-but-charges-them-2-to-get-in-and-2-to-get-out/",
-     "source": "CryptoSlate",
-     "time": "2026-11-28T00:50:45+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin privacy weakness links wallet addresses to network nodes in 30 out of 30 tests",
-     "link": "https://cryptoslate.com/bitcoin-privacy-weakness-links-wallet-addresses-to-network-nodes-in-30-out-of-30-tests/",
-     "source": "CryptoSlate",
-     "time": "2026-11-27T21:50:59+00:00",
-     "s": 0
     },
     {
      "title": "Could AI Break Bitcoin? Not Yet, Research Firm K33 Says",
@@ -61,13 +88,6 @@
      "s": 0
     },
     {
-     "title": "How Coldcard’s $112 million Bitcoin exploit slipped past 15 security reviews",
-     "link": "https://cryptoslate.com/how-coldcards-112-million-bitcoin-exploit-slipped-past-15-security-reviews/",
-     "source": "CryptoSlate",
-     "time": "2026-11-27T19:00:40+00:00",
-     "s": -1
-    },
-    {
      "title": "$7 Billion in Bitcoin Options Just Expired: Here’s What It Means",
      "link": "https://decrypt.co/384154/7-billion-bitcoin-options-just-expired-what-it-means",
      "source": "Decrypt",
@@ -82,6 +102,13 @@
      "s": 1
     },
     {
+     "title": "Will Bitcoin Recover? New Whale Data Offers Hope After 29.5% Price Drop",
+     "link": "https://bitcoinist.com/will-bitcoin-recover/",
+     "source": "Bitcoinist",
+     "time": "2026-11-27T17:50:15+00:00",
+     "s": 0
+    },
+    {
      "title": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
      "link": "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
@@ -94,34 +121,6 @@
      "source": "The Block",
      "time": "2026-11-27T14:24:21+00:00",
      "s": -1
-    },
-    {
-     "title": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
-     "link": "https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13",
-     "source": "CoinDesk",
-     "time": "2026-11-27T12:16:07+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
-     "link": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound",
-     "source": "CoinDesk",
-     "time": "2026-11-27T11:45:47+00:00",
-     "s": 1
-    },
-    {
-     "title": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
-     "link": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
-     "source": "CoinDesk",
-     "time": "2026-11-27T11:34:37+00:00",
-     "s": 1
-    },
-    {
-     "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-     "link": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
-     "source": "CoinDesk",
-     "time": "2026-11-27T11:22:42+00:00",
-     "s": 0
     }
    ]
   },
@@ -207,17 +206,17 @@
    "count": 2,
    "items": [
     {
-     "title": "XRP holders face a choice between earning more yield and getting their tokens back",
-     "link": "https://cryptoslate.com/xrp-holders-face-a-choice-between-earning-more-yield-and-getting-their-tokens-back/",
-     "source": "CryptoSlate",
-     "time": "2026-11-27T20:30:25+00:00",
-     "s": 0
-    },
-    {
      "title": "Ripple's lending plan moves closer to tapping XRP Ledger's $800 million in stablecoins",
      "link": "https://www.coindesk.com/markets/2026/11/27/ripple-s-lending-plan-moves-closer-to-tapping-xrp-ledger-s-usd950-million-in-stablecoins",
      "source": "CoinDesk",
      "time": "2026-11-27T05:06:32+00:00",
+     "s": 0
+    },
+    {
+     "title": "XRP Price Below $1: Can a $25 Million Options Expiry Change the Market?",
+     "link": "https://bitcoinist.com/xrp-price-25-million-options-expiry/",
+     "source": "Bitcoinist",
+     "time": "2026-11-27T04:55:23+00:00",
      "s": 0
     }
    ]
@@ -225,8 +224,16 @@
   "DOGE": {
    "pos": 0,
    "neg": 0,
-   "count": 0,
-   "items": []
+   "count": 1,
+   "items": [
+    {
+     "title": "Dogecoin Price Down Nearly 25% in November: Here’s What History Says About December.",
+     "link": "https://bitcoinist.com/dogecoin-price-november-loss-december-outlook/",
+     "source": "Bitcoinist",
+     "time": "2026-11-27T10:06:53+00:00",
+     "s": 0
+    }
+   ]
   },
   "TAO": {
    "pos": 0,
@@ -235,10 +242,18 @@
    "items": []
   },
   "HYPE": {
-   "pos": 0,
+   "pos": 1,
    "neg": 0,
-   "count": 0,
-   "items": []
+   "count": 1,
+   "items": [
+    {
+     "title": "Hyperliquid (HYPE) Surges Nearly 9% Despite $120 Million In Whale Shorts",
+     "link": "https://bitcoinist.com/hyperliquid-price-surge-whale-shorts/",
+     "source": "Bitcoinist",
+     "time": "2026-11-27T13:52:28+00:00",
+     "s": 1
+    }
+   ]
   },
   "ASTER": {
    "pos": 0,
@@ -259,10 +274,18 @@
    "items": []
   },
   "XAU": {
-   "pos": 0,
+   "pos": 1,
    "neg": 0,
-   "count": 0,
-   "items": []
+   "count": 1,
+   "items": [
+    {
+     "title": "MEXC Launches Golden Gratitude Gala With a 10M USDT Prize Pool, Including a Gold Bar and BTC",
+     "link": "https://bitcoinist.com/mexc-launches-golden-gratitude-gala-with-a-10m-usdt-prize-pool-including-a-gold-bar-and-btc/",
+     "source": "Bitcoinist",
+     "time": "2026-11-27T10:06:08+00:00",
+     "s": 1
+    }
+   ]
   }
  }
 }
