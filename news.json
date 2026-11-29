@@ -1,22 +1,21 @@
 {
- "updated": "2026-11-29T00:45:19.726044+00:00",
+ "updated": "2026-11-29T08:11:40.465997+00:00",
  "window_hours": 48,
- "headlines": 72,
+ "headlines": 66,
  "feeds_ok": [
   "CoinDesk",
   "Cointelegraph",
   "Decrypt",
   "CryptoSlate",
-  "The Block"
+  "The Block",
+  "Bitcoinist"
  ],
- "feeds_failed": {
-  "Bitcoinist": "mismatched tag: line 93, column 2"
- },
+ "feeds_failed": {},
  "coins": {
   "BTC": {
-   "pos": 7,
+   "pos": 8,
    "neg": 3,
-   "count": 22,
+   "count": 24,
    "items": [
     {
      "title": "Trump Media’s Bitcoin counts for just 53 cents on the dollar under its debt agreement",
@@ -68,6 +67,13 @@
      "s": 0
     },
     {
+     "title": "Crypto Fear And Greed Index: 16 Days Of Panic, But Is The Bitcoin Crash Really Over?",
+     "link": "https://bitcoinist.com/crypto-fear-and-greed-index-bitcoin-crash-bottom/",
+     "source": "Bitcoinist",
+     "time": "2026-11-28T12:29:33+00:00",
+     "s": -1
+    },
+    {
      "title": "Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin, and more",
      "link": "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571",
      "source": "The Block",
@@ -110,25 +116,18 @@
      "s": 1
     },
     {
-     "title": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
-     "link": "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-11-27T16:48:51+00:00",
+     "title": "Will Bitcoin Recover? New Whale Data Offers Hope After 29.5% Price Drop",
+     "link": "https://bitcoinist.com/will-bitcoin-recover/",
+     "source": "Bitcoinist",
+     "time": "2026-11-27T17:50:15+00:00",
      "s": 0
-    },
-    {
-     "title": "AI math breakthroughs revive Bitcoin security fears, but practical threat remains unproven: K33",
-     "link": "https://www.theblock.co/news/ecosystems/2026-11-27-ai-math-breakthroughs-revive-bitcoin-security-fears-but-practical-threat-remains-unproven-k33-447549",
-     "source": "The Block",
-     "time": "2026-11-27T14:24:21+00:00",
-     "s": -1
     }
    ]
   },
   "ETH": {
-   "pos": 3,
+   "pos": 1,
    "neg": 0,
-   "count": 5,
+   "count": 2,
    "items": [
     {
      "title": "What's on the Ethereum Roadmap: Glamsterdam, Hegotá and Beyond",
@@ -142,27 +141,6 @@
      "link": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade",
      "source": "Decrypt",
      "time": "2026-11-27T10:15:51+00:00",
-     "s": 1
-    },
-    {
-     "title": "Ethereum devs schedule Glamsterdam upgrade for Hoodi testnet on Dec. 15",
-     "link": "https://www.theblock.co/news/ecosystems/2026-11-27-ethereum-devs-schedule-glamsterdam-upgrade-hoodi-447051",
-     "source": "The Block",
-     "time": "2026-11-27T07:51:14+00:00",
-     "s": 1
-    },
-    {
-     "title": "Ethereum devs set Glamsterdam’s Hoodi rollout for mid-December after delays",
-     "link": "https://cointelegraph.com/news/ethereum-devs-set-glamsterdams-hoodi-rollout-for-mid-december-after-delays?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-11-27T04:47:36+00:00",
-     "s": 0
-    },
-    {
-     "title": "Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know",
-     "link": "https://www.coindesk.com/tech/2026/11/27/ethereum-s-much-awaited-glamsterdam-upgrade-cleared-for-december-test-here-s-what-to-know",
-     "source": "CoinDesk",
-     "time": "2026-11-27T04:29:47+00:00",
      "s": 1
     }
    ]
@@ -182,22 +160,22 @@
   "XRP": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
-   "items": [
-    {
-     "title": "Ripple's lending plan moves closer to tapping XRP Ledger's $800 million in stablecoins",
-     "link": "https://www.coindesk.com/markets/2026/11/27/ripple-s-lending-plan-moves-closer-to-tapping-xrp-ledger-s-usd950-million-in-stablecoins",
-     "source": "CoinDesk",
-     "time": "2026-11-27T05:06:32+00:00",
-     "s": 0
-    }
-   ]
+   "count": 0,
+   "items": []
   },
   "DOGE": {
    "pos": 0,
    "neg": 0,
-   "count": 0,
-   "items": []
+   "count": 1,
+   "items": [
+    {
+     "title": "Dogecoin Price Down Nearly 25% in November: Here’s What History Says About December.",
+     "link": "https://bitcoinist.com/dogecoin-price-november-loss-december-outlook/",
+     "source": "Bitcoinist",
+     "time": "2026-11-27T10:06:53+00:00",
+     "s": 0
+    }
+   ]
   },
   "TAO": {
    "pos": 0,
@@ -206,10 +184,18 @@
    "items": []
   },
   "HYPE": {
-   "pos": 0,
+   "pos": 1,
    "neg": 0,
-   "count": 0,
-   "items": []
+   "count": 1,
+   "items": [
+    {
+     "title": "Hyperliquid (HYPE) Surges Nearly 9% Despite $120 Million In Whale Shorts",
+     "link": "https://bitcoinist.com/hyperliquid-price-surge-whale-shorts/",
+     "source": "Bitcoinist",
+     "time": "2026-11-27T13:52:28+00:00",
+     "s": 1
+    }
+   ]
   },
   "ASTER": {
    "pos": 0,
@@ -230,10 +216,18 @@
    "items": []
   },
   "XAU": {
-   "pos": 0,
+   "pos": 1,
    "neg": 0,
-   "count": 0,
-   "items": []
+   "count": 1,
+   "items": [
+    {
+     "title": "MEXC Launches Golden Gratitude Gala With a 10M USDT Prize Pool, Including a Gold Bar and BTC",
+     "link": "https://bitcoinist.com/mexc-launches-golden-gratitude-gala-with-a-10m-usdt-prize-pool-including-a-gold-bar-and-btc/",
+     "source": "Bitcoinist",
+     "time": "2026-11-27T10:06:08+00:00",
+     "s": 1
+    }
+   ]
   }
  }
 }
