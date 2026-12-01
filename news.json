@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-30T15:55:50.153088+00:00",
+ "updated": "2026-12-01T06:22:12.839789+00:00",
  "window_hours": 48,
- "headlines": 68,
+ "headlines": 100,
  "feeds_ok": [
   "CoinDesk",
   "Cointelegraph",
@@ -13,122 +13,143 @@
  "feeds_failed": {},
  "coins": {
   "BTC": {
-   "pos": 5,
-   "neg": 3,
-   "count": 24,
+   "pos": 7,
+   "neg": 5,
+   "count": 32,
    "items": [
     {
-     "title": "Strategy buys over 1,000 BTC but then spends $155M more defending its stock as $1.1 billion selloff looms",
-     "link": "https://cryptoslate.com/strategy-makes-largest-bitcoin-purchase-in-months-but-spent-even-more-defending-its-stock-as-1-1-billion-selloff-looms/",
-     "source": "CryptoSlate",
-     "time": "2026-11-30T15:30:49+00:00",
-     "s": 0
-    },
-    {
-     "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
-     "link": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
-     "source": "CoinDesk",
-     "time": "2026-11-30T15:25:16+00:00",
-     "s": 1
-    },
-    {
-     "title": "Bitcoin proposal editor plans to step down as two July drafts remain open",
-     "link": "https://cryptoslate.com/bitcoin-proposal-editor-plans-to-step-down-as-two-july-drafts-remain-open/",
-     "source": "CryptoSlate",
-     "time": "2026-11-30T15:00:39+00:00",
-     "s": 0
-    },
-    {
-     "title": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum",
-     "link": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
+     "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
+     "link": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
      "source": "The Block",
-     "time": "2026-11-30T14:18:05+00:00",
+     "time": "2026-12-01T05:08:21+00:00",
      "s": 0
     },
     {
-     "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
-     "link": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
-     "source": "Decrypt",
-     "time": "2026-11-30T13:37:59+00:00",
-     "s": 1
-    },
-    {
-     "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
-     "link": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
+     "link": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
-     "time": "2026-11-30T13:21:58+00:00",
-     "s": 1
+     "time": "2026-12-01T04:30:35+00:00",
+     "s": 0
     },
     {
-     "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
-     "link": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
-     "source": "CoinDesk",
-     "time": "2026-11-30T13:11:34+00:00",
-     "s": 1
-    },
-    {
-     "title": "Michael Saylor’s Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions",
-     "link": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662",
+     "title": "Bitcoin, Ethereum appear safe from Anthropic result, TD Cowen sees Democrats probing World Liberty, and more",
+     "link": "https://www.theblock.co/newsletters/the-daily/2026-11-30-bitcoin-ethereum-anthropic-democrats-world-liberty-more-crypto-news-448147",
      "source": "The Block",
-     "time": "2026-11-30T13:09:38+00:00",
-     "s": -1
-    },
-    {
-     "title": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
-     "link": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022",
-     "source": "Decrypt",
-     "time": "2026-11-30T12:42:26+00:00",
+     "time": "2026-12-01T04:30:00+00:00",
      "s": 0
     },
     {
-     "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
-     "link": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
+     "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
+     "link": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
      "source": "CoinDesk",
-     "time": "2026-11-30T12:37:47+00:00",
-     "s": 0
+     "time": "2026-12-01T04:24:06+00:00",
+     "s": 1
     },
     {
-     "title": "Live updates: Bitcoin slips below $59,000, eyeing almost a 25% loss for November",
-     "link": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
-     "source": "CoinDesk",
-     "time": "2026-11-30T12:10:44+00:00",
-     "s": -1
-    },
-    {
-     "title": "What diesel prices can tell Bitcoin traders before the Fed meets",
-     "link": "https://cryptoslate.com/what-diesel-prices-can-tell-bitcoin-traders-before-the-fed-meets/",
-     "source": "CryptoSlate",
-     "time": "2026-11-30T12:00:12+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin Flashes a 2022 Bottom Signal, but $87,000 Leaves a Supply Problem",
-     "link": "https://bitcoinist.com/bitcoin-2022-bottom-signal-supply-wall/",
+     "title": "Bitcoin Exchange Reserves: 93% in Cold Storage, 213,000 BTC in Hot Wallets",
+     "link": "https://bitcoinist.com/bitcoin-exchange-reserves-cold-storage/",
      "source": "Bitcoinist",
-     "time": "2026-11-30T11:39:34+00:00",
+     "time": "2026-12-01T03:42:55+00:00",
      "s": 0
     },
     {
-     "title": "Bitcoin on course to close worst month since June 2022",
-     "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
-     "source": "CoinDesk",
-     "time": "2026-11-30T11:30:00+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin’s worst month this year exposes a troubling pattern around Wall Street’s opening bell",
-     "link": "https://cryptoslate.com/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-opening-bell/",
+     "title": "Bitcoin options traders had just one hour to replace expiring hedges before Deribit maintenance",
+     "link": "https://cryptoslate.com/bitcoin-options-traders-had-just-one-hour-to-replace-expiring-hedges-before-deribit-maintenance/",
      "source": "CryptoSlate",
-     "time": "2026-11-30T11:00:52+00:00",
+     "time": "2026-12-01T03:30:46+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
+     "link": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+     "source": "Decrypt",
+     "time": "2026-11-30T23:26:02+00:00",
+     "s": 0
+    },
+    {
+     "title": "Mercado Bitcoin restores more trading services after $49M hack",
+     "link": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-11-30T22:37:43+00:00",
+     "s": -1
+    },
+    {
+     "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+     "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+     "source": "CoinDesk",
+     "time": "2026-11-30T20:38:01+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+     "link": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
+     "source": "Decrypt",
+     "time": "2026-11-30T20:26:02+00:00",
+     "s": -1
+    },
+    {
+     "title": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000",
+     "link": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135",
+     "source": "The Block",
+     "time": "2026-11-30T19:30:11+00:00",
+     "s": 1
+    },
+    {
+     "title": "Bitcoin whales defy market crash with 121,000 BTC accumulation but face a critical test",
+     "link": "https://cryptoslate.com/bitcoin-whales-defy-market-crash-with-121000-btc-accumulation-but-face-a-critical-test/",
+     "source": "CryptoSlate",
+     "time": "2026-11-30T19:30:04+00:00",
+     "s": 0
+    },
+    {
+     "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
+     "link": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile",
+     "source": "Decrypt",
+     "time": "2026-11-30T18:48:50+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
+     "link": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-11-30T17:12:32+00:00",
+     "s": 1
+    },
+    {
+     "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
+     "link": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
+     "source": "CoinDesk",
+     "time": "2026-11-30T17:02:15+00:00",
      "s": 0
     }
    ]
   },
   "ETH": {
    "pos": 0,
-   "neg": 1,
-   "count": 2,
+   "neg": 2,
+   "count": 5,
    "items": [
+    {
+     "title": "Bitcoin, Ethereum appear safe from Anthropic result, TD Cowen sees Democrats probing World Liberty, and more",
+     "link": "https://www.theblock.co/newsletters/the-daily/2026-11-30-bitcoin-ethereum-anthropic-democrats-world-liberty-more-crypto-news-448147",
+     "source": "The Block",
+     "time": "2026-12-01T04:30:00+00:00",
+     "s": 0
+    },
+    {
+     "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+     "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+     "source": "CoinDesk",
+     "time": "2026-11-30T20:38:01+00:00",
+     "s": 0
+    },
+    {
+     "title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
+     "link": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
+     "source": "Decrypt",
+     "time": "2026-11-30T17:46:02+00:00",
+     "s": -1
+    },
     {
      "title": "Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift",
      "link": "https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095",
@@ -148,7 +169,7 @@
   "SOL": {
    "pos": 2,
    "neg": 0,
-   "count": 3,
+   "count": 2,
    "items": [
     {
      "title": "DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks",
@@ -163,13 +184,6 @@
      "source": "Bitcoinist",
      "time": "2026-11-30T14:25:16+00:00",
      "s": 1
-    },
-    {
-     "title": "A Solana update can cut off one supply feed while servers still look healthy",
-     "link": "https://cryptoslate.com/a-solana-update-can-cut-off-one-supply-feed-while-servers-still-look-healthy/",
-     "source": "CryptoSlate",
-     "time": "2026-11-30T07:20:06+00:00",
-     "s": 0
     }
    ]
   },
@@ -189,18 +203,25 @@
   },
   "XRP": {
    "pos": 1,
-   "neg": 0,
-   "count": 2,
+   "neg": 1,
+   "count": 3,
    "items": [
     {
-     "title": "Will Flare’s FXRP update change how holders get their XRP back?",
-     "link": "https://cryptoslate.com/will-flares-fxrp-update-change-how-holders-get-their-xrp-back/",
+     "title": "XRP Cafe’s 19,400 XRP hack left NFT creators chasing proof of payment",
+     "link": "https://cryptoslate.com/xrp-cafes-19400-xrp-hack-left-nft-creators-chasing-proof-of-payment/",
      "source": "CryptoSlate",
-     "time": "2026-11-30T13:00:29+00:00",
+     "time": "2026-11-30T22:10:01+00:00",
+     "s": -1
+    },
+    {
+     "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
+     "link": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-11-30T19:26:45+00:00",
      "s": 0
     },
     {
-     "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+     "title": "Ripple's lending proposal wins enough votes to bring interest payments to XRP Ledger",
      "link": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
      "source": "CoinDesk",
      "time": "2026-11-30T05:13:26+00:00",
@@ -222,9 +243,17 @@
   },
   "HYPE": {
    "pos": 0,
-   "neg": 0,
-   "count": 0,
-   "items": []
+   "neg": 1,
+   "count": 1,
+   "items": [
+    {
+     "title": "Hyperliquid’s $139 million silver market exposes a hidden risk in 24/7 commodity trading",
+     "link": "https://cryptoslate.com/hyperliquids-139-million-silver-market-exposes-a-hidden-risk-in-24-7-commodity-trading/",
+     "source": "CryptoSlate",
+     "time": "2026-12-01T00:50:42+00:00",
+     "s": -1
+    }
+   ]
   },
   "ASTER": {
    "pos": 0,
