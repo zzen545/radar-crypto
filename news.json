@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:51:04.368817+00:00",
+ "updated": "2026-12-04T21:45:37.535279+00:00",
  "window_hours": 48,
  "headlines": 120,
  "feeds_ok": [
@@ -13,122 +13,136 @@
  "feeds_failed": {},
  "coins": {
   "BTC": {
-   "pos": 3,
-   "neg": 24,
-   "count": 50,
+   "pos": 5,
+   "neg": 27,
+   "count": 59,
    "items": [
     {
-     "title": "Bitcoin mining revenue fell short of the Antminer S21’s power bill at 6 cents per kWh",
-     "link": "https://cryptoslate.com/bitcoin-mining-revenue-fell-short-of-the-antminer-s21s-power-bill-at-6-cents-per-kwh/",
+     "title": "Michael Saylor wants Bitcoin to permanently freeze lost coins in quantum security upgrade",
+     "link": "https://cryptoslate.com/michael-saylor-wants-bitcoin-to-permanently-freeze-lost-coins-in-quantum-security-upgrade/",
      "source": "CryptoSlate",
-     "time": "2026-12-04T13:20:23+00:00",
-     "s": -1
-    },
-    {
-     "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
-     "link": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
-     "source": "Decrypt",
-     "time": "2026-12-04T13:17:47+00:00",
-     "s": 0
-    },
-    {
-     "title": "Elon Musk says bitcoin’s future is ‘good,’ sees ‘no immediate risk’ to crypto from AI",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
-     "source": "The Block",
-     "time": "2026-12-04T12:39:57+00:00",
-     "s": -1
-    },
-    {
-     "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-     "link": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
-     "source": "Decrypt",
-     "time": "2026-12-04T12:27:35+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin’s latest crash may not have flushed out as much speculative positioning as investors think",
-     "link": "https://cryptoslate.com/bitcoins-latest-crash-may-not-have-flushed-out-as-much-speculative-positioning-as-investors-think/",
-     "source": "CryptoSlate",
-     "time": "2026-12-04T12:20:42+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-     "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
-     "source": "CoinDesk",
-     "time": "2026-12-04T11:55:07+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
-     "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
-     "source": "The Block",
-     "time": "2026-12-04T11:31:59+00:00",
-     "s": 0
-    },
-    {
-     "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-     "link": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
-     "source": "CoinDesk",
-     "time": "2026-12-04T11:20:46+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin investors just realized their biggest losses ever and Friday’s jobs report could make things worse",
-     "link": "https://cryptoslate.com/bitcoin-investors-just-realized-their-biggest-losses-ever-and-fridays-jobs-report-could-make-things-worse/",
-     "source": "CryptoSlate",
-     "time": "2026-12-04T11:00:31+00:00",
-     "s": -1
-    },
-    {
-     "title": "Live news: Bitcoin gets small bump from soft jobs numbers, but quantum threat remains the focus",
-     "link": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
-     "source": "CoinDesk",
-     "time": "2026-12-04T11:00:12+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
-     "link": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-04T10:54:21+00:00",
-     "s": 0
-    },
-    {
-     "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-     "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-04T07:52:32+00:00",
-     "s": -1
-    },
-    {
-     "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
-     "link": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
-     "source": "The Block",
-     "time": "2026-12-04T07:25:25+00:00",
-     "s": 0
-    },
-    {
-     "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
-     "link": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
-     "source": "CoinDesk",
-     "time": "2026-12-04T06:48:07+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin vs Nvidia: Can BTC Win Back Investors in 2027?",
-     "link": "https://bitcoinist.com/bitcoin-vs-nvidia-2027/",
-     "source": "Bitcoinist",
-     "time": "2026-12-04T06:09:07+00:00",
+     "time": "2026-12-04T20:30:40+00:00",
      "s": 1
+    },
+    {
+     "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+     "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
+     "source": "CoinDesk",
+     "time": "2026-12-04T20:22:40+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+     "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-04T20:15:03+00:00",
+     "s": 0
+    },
+    {
+     "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+     "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+     "source": "Decrypt",
+     "time": "2026-12-04T20:06:06+00:00",
+     "s": 1
+    },
+    {
+     "title": "Bitcoin breaks below $50,000 for the first time since 2024 after record $4 billion capitulation",
+     "link": "https://cryptoslate.com/bitcoin-breaks-below-50000-for-the-first-time-since-2024-after-record-4-billion-capitulation/",
+     "source": "CryptoSlate",
+     "time": "2026-12-04T20:00:48+00:00",
+     "s": 1
+    },
+    {
+     "title": "Why stealing Satoshi’s 1.1 million Bitcoin could require cracking 22,000 separate keys",
+     "link": "https://cryptoslate.com/why-stealing-satoshis-1-1-million-bitcoin-could-require-cracking-22000-separate-keys/",
+     "source": "CryptoSlate",
+     "time": "2026-12-04T19:50:56+00:00",
+     "s": 0
+    },
+    {
+     "title": "Elon Musk says your Bitcoin is safe but developers are rushing to strengthen its defenses",
+     "link": "https://cryptoslate.com/elon-musk-says-your-bitcoin-is-safe-but-developers-are-rushing-to-strengthen-its-defenses/",
+     "source": "CryptoSlate",
+     "time": "2026-12-04T19:20:15+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
+     "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
+     "source": "The Block",
+     "time": "2026-12-04T19:15:59+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+     "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+     "source": "Decrypt",
+     "time": "2026-12-04T18:44:59+00:00",
+     "s": -1
+    },
+    {
+     "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+     "link": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+     "source": "The Block",
+     "time": "2026-12-04T18:22:11+00:00",
+     "s": -1
+    },
+    {
+     "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+     "link": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+     "source": "Decrypt",
+     "time": "2026-12-04T18:15:47+00:00",
+     "s": -1
+    },
+    {
+     "title": "CFTC wants Bitcoin derivatives traders to use brokers even when they fully fund their own trades",
+     "link": "https://cryptoslate.com/cftc-wants-bitcoin-derivatives-traders-to-use-brokers-even-when-they-fully-fund-their-own-trades/",
+     "source": "CryptoSlate",
+     "time": "2026-12-04T18:00:01+00:00",
+     "s": 0
+    },
+    {
+     "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
+     "link": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
+     "source": "Decrypt",
+     "time": "2026-12-04T17:36:03+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+     "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-04T17:02:57+00:00",
+     "s": 0
+    },
+    {
+     "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
+     "link": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
+     "source": "Decrypt",
+     "time": "2026-12-04T16:57:10+00:00",
+     "s": 0
     }
    ]
   },
   "ETH": {
-   "pos": 0,
+   "pos": 1,
    "neg": 0,
-   "count": 5,
+   "count": 6,
    "items": [
+    {
+     "title": "‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
+     "source": "The Block",
+     "time": "2026-12-04T16:16:47+00:00",
+     "s": 0
+    },
+    {
+     "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+     "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+     "source": "CoinDesk",
+     "time": "2026-12-04T15:10:31+00:00",
+     "s": 1
+    },
     {
      "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
      "link": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -151,13 +165,6 @@
      "s": 0
     },
     {
-     "title": "StarkWare pitches quantum-resistant ‘vault’ to replace Ethereum as Starknet’s settlement layer",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
-     "source": "The Block",
-     "time": "2026-12-03T16:30:00+00:00",
-     "s": 0
-    },
-    {
      "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
      "link": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
      "source": "Decrypt",
@@ -172,10 +179,10 @@
    "count": 2,
    "items": [
     {
-     "title": "Jupiter users could see valid swap prices on Solana and still be unable to complete their trades",
-     "link": "https://cryptoslate.com/jupiter-users-could-see-valid-swap-prices-on-solana-and-still-be-unable-to-complete-their-trades/",
-     "source": "CryptoSlate",
-     "time": "2026-12-04T08:30:04+00:00",
+     "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
+     "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-04T20:39:45+00:00",
      "s": 0
     },
     {
@@ -202,22 +209,22 @@
    ]
   },
   "XRP": {
-   "pos": 0,
-   "neg": 2,
+   "pos": 1,
+   "neg": 1,
    "count": 2,
    "items": [
+    {
+     "title": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security",
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
+     "source": "The Block",
+     "time": "2026-12-04T13:59:19+00:00",
+     "s": 1
+    },
     {
      "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
      "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
      "source": "CoinDesk",
      "time": "2026-12-04T04:53:55+00:00",
-     "s": -1
-    },
-    {
-     "title": "XRP falls to $0.85 as RippleX engineering chief calls for faster quantum defenses",
-     "link": "https://cryptoslate.com/xrp-falls-to-0-85-as-ripplex-engineering-chief-calls-for-faster-quantum-defenses/",
-     "source": "CryptoSlate",
-     "time": "2026-12-04T00:50:26+00:00",
      "s": -1
     }
    ]
@@ -245,8 +252,22 @@
   "HYPE": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
+   "count": 3,
    "items": [
+    {
+     "title": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
+     "link": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
+     "source": "The Block",
+     "time": "2026-12-04T15:41:36+00:00",
+     "s": 0
+    },
+    {
+     "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
+     "link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-04T13:49:00+00:00",
+     "s": 0
+    },
     {
      "title": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
      "link": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
@@ -276,8 +297,8 @@
   },
   "XAU": {
    "pos": 0,
-   "neg": 1,
-   "count": 2,
+   "neg": 0,
+   "count": 1,
    "items": [
     {
      "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
@@ -285,13 +306,6 @@
      "source": "CoinDesk",
      "time": "2026-12-04T06:48:07+00:00",
      "s": 0
-    },
-    {
-     "title": "Tokenized Gold Keeps Adding Ounces as the Price Falls",
-     "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-03-tokenized-gold-keeps-adding-ounces-price-falls-448304",
-     "source": "The Block",
-     "time": "2026-12-03T16:00:00+00:00",
-     "s": -1
     }
    ]
   }
