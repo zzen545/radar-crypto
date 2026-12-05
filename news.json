@@ -1,22 +1,58 @@
 {
- "updated": "2026-12-05T03:15:03.459801+00:00",
+ "updated": "2026-12-05T12:21:46.143068+00:00",
  "window_hours": 48,
- "headlines": 119,
+ "headlines": 92,
  "feeds_ok": [
   "CoinDesk",
   "Cointelegraph",
-  "Decrypt",
   "CryptoSlate",
   "The Block",
   "Bitcoinist"
  ],
- "feeds_failed": {},
+ "feeds_failed": {
+  "Decrypt": "The read operation timed out"
+ },
  "coins": {
   "BTC": {
-   "pos": 6,
-   "neg": 27,
-   "count": 60,
+   "pos": 4,
+   "neg": 17,
+   "count": 41,
    "items": [
+    {
+     "title": "Metaplanet could sell thousands of Bitcoin just as it stops letting investors track its wallets",
+     "link": "https://cryptoslate.com/metaplanet-could-sell-thousands-of-bitcoin-just-as-it-stops-letting-investors-track-its-wallets/",
+     "source": "CryptoSlate",
+     "time": "2026-12-05T12:00:11+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin drops below $42,000 as two days of crypto liquidations top $7 billion",
+     "link": "https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/",
+     "source": "CryptoSlate",
+     "time": "2026-12-05T11:00:46+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin’s quantum threat could expose a hidden weakness in BlackRock’s $38 billion ETF",
+     "link": "https://cryptoslate.com/bitcoins-quantum-threat-could-expose-a-hidden-weakness-in-blackrocks-38-billion-etf/",
+     "source": "CryptoSlate",
+     "time": "2026-12-05T10:10:21+00:00",
+     "s": 1
+    },
+    {
+     "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
+     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
+     "source": "The Block",
+     "time": "2026-12-05T04:31:00+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin developers identify three changes needed to enable quantum-resistant transactions",
+     "link": "https://cryptoslate.com/bitcoin-developers-identify-three-changes-needed-to-enable-quantum-resistant-transactions/",
+     "source": "CryptoSlate",
+     "time": "2026-12-05T03:30:42+00:00",
+     "s": 0
+    },
     {
      "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
      "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
@@ -74,20 +110,6 @@
      "s": -1
     },
     {
-     "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-     "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
-     "source": "Decrypt",
-     "time": "2026-12-04T22:06:02+00:00",
-     "s": -1
-    },
-    {
-     "title": "Michael Saylor wants Bitcoin to permanently freeze lost coins in quantum security upgrade",
-     "link": "https://cryptoslate.com/michael-saylor-wants-bitcoin-to-permanently-freeze-lost-coins-in-quantum-security-upgrade/",
-     "source": "CryptoSlate",
-     "time": "2026-12-04T20:30:40+00:00",
-     "s": 1
-    },
-    {
      "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
      "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
      "source": "CoinDesk",
@@ -100,35 +122,21 @@
      "source": "Cointelegraph",
      "time": "2026-12-04T20:15:03+00:00",
      "s": 0
-    },
-    {
-     "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
-     "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
-     "source": "Decrypt",
-     "time": "2026-12-04T20:06:06+00:00",
-     "s": 1
-    },
-    {
-     "title": "Bitcoin breaks below $50,000 for the first time since 2024 after record $4 billion capitulation",
-     "link": "https://cryptoslate.com/bitcoin-breaks-below-50000-for-the-first-time-since-2024-after-record-4-billion-capitulation/",
-     "source": "CryptoSlate",
-     "time": "2026-12-04T20:00:48+00:00",
-     "s": 1
-    },
-    {
-     "title": "Why stealing Satoshi’s 1.1 million Bitcoin could require cracking 22,000 separate keys",
-     "link": "https://cryptoslate.com/why-stealing-satoshis-1-1-million-bitcoin-could-require-cracking-22000-separate-keys/",
-     "source": "CryptoSlate",
-     "time": "2026-12-04T19:50:56+00:00",
-     "s": 0
     }
    ]
   },
   "ETH": {
-   "pos": 1,
+   "pos": 2,
    "neg": 0,
    "count": 5,
    "items": [
+    {
+     "title": "Ethereum’s anti-censorship upgrade loses support from two of its own authors as quantum concerns mount",
+     "link": "https://cryptoslate.com/ethereums-anti-censorship-upgrade-loses-support-from-two-of-its-own-authors-as-quantum-concerns-mount/",
+     "source": "CryptoSlate",
+     "time": "2026-12-05T06:30:07+00:00",
+     "s": 1
+    },
     {
      "title": "‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
      "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
@@ -155,13 +163,6 @@
      "link": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-04T07:17:55+00:00",
-     "s": 0
-    },
-    {
-     "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
-     "link": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
-     "source": "Decrypt",
-     "time": "2026-12-03T11:28:20+00:00",
      "s": 0
     }
    ]
@@ -252,15 +253,8 @@
   "HYPE": {
    "pos": 0,
    "neg": 0,
-   "count": 5,
+   "count": 4,
    "items": [
-    {
-     "title": "Hyperliquid says its blockchain architecture could make quantum security migration easier",
-     "link": "https://cryptoslate.com/hyperliquid-says-its-blockchain-architecture-could-make-quantum-security-migration-easier/",
-     "source": "CryptoSlate",
-     "time": "2026-12-04T22:50:36+00:00",
-     "s": 0
-    },
     {
      "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
      "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
