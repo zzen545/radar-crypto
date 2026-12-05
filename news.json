@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T21:45:37.535279+00:00",
+ "updated": "2026-12-05T03:15:03.459801+00:00",
  "window_hours": 48,
- "headlines": 120,
+ "headlines": 119,
  "feeds_ok": [
   "CoinDesk",
   "Cointelegraph",
@@ -13,10 +13,73 @@
  "feeds_failed": {},
  "coins": {
   "BTC": {
-   "pos": 5,
+   "pos": 6,
    "neg": 27,
-   "count": 59,
+   "count": 60,
    "items": [
+    {
+     "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+     "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+     "source": "CoinDesk",
+     "time": "2026-12-05T02:11:09+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+     "link": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+     "source": "The Block",
+     "time": "2026-12-05T01:48:30+00:00",
+     "s": -1
+    },
+    {
+     "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+     "link": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+     "source": "CoinDesk",
+     "time": "2026-12-05T01:33:03+00:00",
+     "s": 0
+    },
+    {
+     "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+     "link": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+     "source": "CoinDesk",
+     "time": "2026-12-04T23:59:34+00:00",
+     "s": -1
+    },
+    {
+     "title": "Selling Bitcoin over quantum fears? Check what your bank’s login actually protects",
+     "link": "https://cryptoslate.com/selling-bitcoin-over-quantum-fears-check-what-your-banks-login-actually-protects/",
+     "source": "CryptoSlate",
+     "time": "2026-12-04T23:40:30+00:00",
+     "s": -1
+    },
+    {
+     "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+     "link": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+     "source": "The Block",
+     "time": "2026-12-04T22:50:41+00:00",
+     "s": -1
+    },
+    {
+     "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+     "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-04T22:46:06+00:00",
+     "s": 1
+    },
+    {
+     "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+     "link": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+     "source": "The Block",
+     "time": "2026-12-04T22:13:31+00:00",
+     "s": -1
+    },
+    {
+     "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+     "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+     "source": "Decrypt",
+     "time": "2026-12-04T22:06:02+00:00",
+     "s": -1
+    },
     {
      "title": "Michael Saylor wants Bitcoin to permanently freeze lost coins in quantum security upgrade",
      "link": "https://cryptoslate.com/michael-saylor-wants-bitcoin-to-permanently-freeze-lost-coins-in-quantum-security-upgrade/",
@@ -58,76 +121,13 @@
      "source": "CryptoSlate",
      "time": "2026-12-04T19:50:56+00:00",
      "s": 0
-    },
-    {
-     "title": "Elon Musk says your Bitcoin is safe but developers are rushing to strengthen its defenses",
-     "link": "https://cryptoslate.com/elon-musk-says-your-bitcoin-is-safe-but-developers-are-rushing-to-strengthen-its-defenses/",
-     "source": "CryptoSlate",
-     "time": "2026-12-04T19:20:15+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
-     "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
-     "source": "The Block",
-     "time": "2026-12-04T19:15:59+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
-     "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
-     "source": "Decrypt",
-     "time": "2026-12-04T18:44:59+00:00",
-     "s": -1
-    },
-    {
-     "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
-     "link": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
-     "source": "The Block",
-     "time": "2026-12-04T18:22:11+00:00",
-     "s": -1
-    },
-    {
-     "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-     "link": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
-     "source": "Decrypt",
-     "time": "2026-12-04T18:15:47+00:00",
-     "s": -1
-    },
-    {
-     "title": "CFTC wants Bitcoin derivatives traders to use brokers even when they fully fund their own trades",
-     "link": "https://cryptoslate.com/cftc-wants-bitcoin-derivatives-traders-to-use-brokers-even-when-they-fully-fund-their-own-trades/",
-     "source": "CryptoSlate",
-     "time": "2026-12-04T18:00:01+00:00",
-     "s": 0
-    },
-    {
-     "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
-     "link": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
-     "source": "Decrypt",
-     "time": "2026-12-04T17:36:03+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
-     "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-04T17:02:57+00:00",
-     "s": 0
-    },
-    {
-     "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
-     "link": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
-     "source": "Decrypt",
-     "time": "2026-12-04T16:57:10+00:00",
-     "s": 0
     }
    ]
   },
   "ETH": {
    "pos": 1,
    "neg": 0,
-   "count": 6,
+   "count": 5,
    "items": [
     {
      "title": "‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
@@ -158,13 +158,6 @@
      "s": 0
     },
     {
-     "title": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
-     "source": "The Block",
-     "time": "2026-12-03T20:25:42+00:00",
-     "s": 0
-    },
-    {
      "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
      "link": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
      "source": "Decrypt",
@@ -174,22 +167,22 @@
    ]
   },
   "SOL": {
-   "pos": 0,
+   "pos": 1,
    "neg": 0,
    "count": 2,
    "items": [
+    {
+     "title": "How Bitwise plans to handle redemptions with 99.99% of its Solana ETF assets staked",
+     "link": "https://cryptoslate.com/how-bitwise-plans-to-handle-redemptions-with-99-99-of-its-solana-etf-assets-staked/",
+     "source": "CryptoSlate",
+     "time": "2026-12-05T02:10:22+00:00",
+     "s": 1
+    },
     {
      "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
      "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-04T20:39:45+00:00",
-     "s": 0
-    },
-    {
-     "title": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
-     "source": "The Block",
-     "time": "2026-12-03T20:25:42+00:00",
      "s": 0
     }
    ]
@@ -211,8 +204,15 @@
   "XRP": {
    "pos": 1,
    "neg": 1,
-   "count": 2,
+   "count": 3,
    "items": [
+    {
+     "title": "XRP is just 2.2% away from triggering a margin call on a $41.6 million Maple Finance loan",
+     "link": "https://cryptoslate.com/xrp-is-just-2-2-away-from-triggering-a-margin-call-on-a-41-6-million-maple-finance-loan/",
+     "source": "CryptoSlate",
+     "time": "2026-12-05T00:50:11+00:00",
+     "s": 0
+    },
     {
      "title": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security",
      "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
@@ -252,8 +252,22 @@
   "HYPE": {
    "pos": 0,
    "neg": 0,
-   "count": 3,
+   "count": 5,
    "items": [
+    {
+     "title": "Hyperliquid says its blockchain architecture could make quantum security migration easier",
+     "link": "https://cryptoslate.com/hyperliquid-says-its-blockchain-architecture-could-make-quantum-security-migration-easier/",
+     "source": "CryptoSlate",
+     "time": "2026-12-04T22:50:36+00:00",
+     "s": 0
+    },
+    {
+     "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+     "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+     "source": "The Block",
+     "time": "2026-12-04T21:46:45+00:00",
+     "s": 0
+    },
     {
      "title": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
      "link": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
