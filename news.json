@@ -1,23 +1,64 @@
 {
- "updated": "2026-12-05T12:21:46.143068+00:00",
+ "updated": "2026-12-05T20:45:57.038219+00:00",
  "window_hours": 48,
- "headlines": 92,
+ "headlines": 103,
  "feeds_ok": [
   "CoinDesk",
   "Cointelegraph",
+  "Decrypt",
   "CryptoSlate",
   "The Block",
   "Bitcoinist"
  ],
- "feeds_failed": {
-  "Decrypt": "The read operation timed out"
- },
+ "feeds_failed": {},
  "coins": {
   "BTC": {
-   "pos": 4,
-   "neg": 17,
-   "count": 41,
+   "pos": 6,
+   "neg": 20,
+   "count": 48,
    "items": [
+    {
+     "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+     "source": "The Block",
+     "time": "2026-12-05T19:26:21+00:00",
+     "s": 0
+    },
+    {
+     "title": "Eclair’s Lightning security patch requires Bitcoin Core 32.x",
+     "link": "https://cryptoslate.com/eclairs-lightning-security-patch-requires-bitcoin-core-32-x/",
+     "source": "CryptoSlate",
+     "time": "2026-12-05T18:20:37+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+     "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+     "source": "CoinDesk",
+     "time": "2026-12-05T17:56:00+00:00",
+     "s": 1
+    },
+    {
+     "title": "Bitcoin heads into Fed week with a quarter-point hike nearly priced in",
+     "link": "https://cryptoslate.com/bitcoin-heads-into-fed-week-with-a-quarter-point-hike-nearly-priced-in/",
+     "source": "CryptoSlate",
+     "time": "2026-12-05T15:00:00+00:00",
+     "s": 0
+    },
+    {
+     "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+     "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+     "source": "Decrypt",
+     "time": "2026-12-05T14:01:04+00:00",
+     "s": 0
+    },
+    {
+     "title": "I called a $49,000 Bitcoin bottom. It fell below $42,000",
+     "link": "https://cryptoslate.com/i-called-a-49000-bitcoin-bottom-it-fell-below-42000/",
+     "source": "CryptoSlate",
+     "time": "2026-12-05T14:00:25+00:00",
+     "s": -1
+    },
     {
      "title": "Metaplanet could sell thousands of Bitcoin just as it stops letting investors track its wallets",
      "link": "https://cryptoslate.com/metaplanet-could-sell-thousands-of-bitcoin-just-as-it-stops-letting-investors-track-its-wallets/",
@@ -44,13 +85,6 @@
      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
      "source": "The Block",
      "time": "2026-12-05T04:31:00+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin developers identify three changes needed to enable quantum-resistant transactions",
-     "link": "https://cryptoslate.com/bitcoin-developers-identify-three-changes-needed-to-enable-quantum-resistant-transactions/",
-     "source": "CryptoSlate",
-     "time": "2026-12-05T03:30:42+00:00",
      "s": 0
     },
     {
@@ -82,46 +116,11 @@
      "s": -1
     },
     {
-     "title": "Selling Bitcoin over quantum fears? Check what your bank’s login actually protects",
-     "link": "https://cryptoslate.com/selling-bitcoin-over-quantum-fears-check-what-your-banks-login-actually-protects/",
-     "source": "CryptoSlate",
-     "time": "2026-12-04T23:40:30+00:00",
-     "s": -1
-    },
-    {
      "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
      "link": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
      "source": "The Block",
      "time": "2026-12-04T22:50:41+00:00",
      "s": -1
-    },
-    {
-     "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-     "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-04T22:46:06+00:00",
-     "s": 1
-    },
-    {
-     "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
-     "link": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
-     "source": "The Block",
-     "time": "2026-12-04T22:13:31+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
-     "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
-     "source": "CoinDesk",
-     "time": "2026-12-04T20:22:40+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
-     "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-04T20:15:03+00:00",
-     "s": 0
     }
    ]
   },
@@ -168,17 +167,10 @@
    ]
   },
   "SOL": {
-   "pos": 1,
+   "pos": 0,
    "neg": 0,
-   "count": 2,
+   "count": 1,
    "items": [
-    {
-     "title": "How Bitwise plans to handle redemptions with 99.99% of its Solana ETF assets staked",
-     "link": "https://cryptoslate.com/how-bitwise-plans-to-handle-redemptions-with-99-99-of-its-solana-etf-assets-staked/",
-     "source": "CryptoSlate",
-     "time": "2026-12-05T02:10:22+00:00",
-     "s": 1
-    },
     {
      "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
      "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -204,14 +196,14 @@
   },
   "XRP": {
    "pos": 1,
-   "neg": 1,
-   "count": 3,
+   "neg": 0,
+   "count": 2,
    "items": [
     {
-     "title": "XRP is just 2.2% away from triggering a margin call on a $41.6 million Maple Finance loan",
-     "link": "https://cryptoslate.com/xrp-is-just-2-2-away-from-triggering-a-margin-call-on-a-41-6-million-maple-finance-loan/",
-     "source": "CryptoSlate",
-     "time": "2026-12-05T00:50:11+00:00",
+     "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+     "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+     "source": "Decrypt",
+     "time": "2026-12-05T17:01:02+00:00",
      "s": 0
     },
     {
@@ -220,13 +212,6 @@
      "source": "The Block",
      "time": "2026-12-04T13:59:19+00:00",
      "s": 1
-    },
-    {
-     "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
-     "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
-     "source": "CoinDesk",
-     "time": "2026-12-04T04:53:55+00:00",
-     "s": -1
     }
    ]
   },
