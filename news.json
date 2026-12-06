@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06T01:59:04.442926+00:00",
+ "updated": "2026-12-06T10:02:03.196438+00:00",
  "window_hours": 48,
- "headlines": 96,
+ "headlines": 89,
  "feeds_ok": [
   "CoinDesk",
   "Cointelegraph",
@@ -13,10 +13,31 @@
  "feeds_failed": {},
  "coins": {
   "BTC": {
-   "pos": 6,
-   "neg": 19,
-   "count": 49,
+   "pos": 4,
+   "neg": 18,
+   "count": 40,
    "items": [
+    {
+     "title": "Bitcoin Whale Alert: $152.5 Million Leaves BitGo After 28% Drop",
+     "link": "https://bitcoinist.com/bitcoin-whale-bitgo-152-million/",
+     "source": "Bitcoinist",
+     "time": "2026-12-06T09:30:42+00:00",
+     "s": -1
+    },
+    {
+     "title": "BlackRock’s Bitcoin ETF shrank 16.5 times faster than its gold fund during November’s selloff",
+     "link": "https://cryptoslate.com/blackrocks-bitcoin-etf-lost-129m-shares-in-a-month-as-gold-held-on/",
+     "source": "CryptoSlate",
+     "time": "2026-12-06T08:40:52+00:00",
+     "s": 0
+    },
+    {
+     "title": "Strategy’s Bitcoin Loss Hits $27.5 Billion, MSTR Closes Below $65",
+     "link": "https://bitcoinist.com/strategy-bitcoin-loss-mstr-stock/",
+     "source": "Bitcoinist",
+     "time": "2026-12-06T06:39:35+00:00",
+     "s": -1
+    },
     {
      "title": "“Not Satoshi” – Bitcoin wallet moves 50 BTC mined in 2009",
      "link": "https://cryptoslate.com/not-satoshi-bitcoin-wallet-moves-50-btc-mined-in-2009/",
@@ -46,46 +67,11 @@
      "s": 1
     },
     {
-     "title": "Bitcoin heads into Fed week with a quarter-point hike nearly priced in",
-     "link": "https://cryptoslate.com/bitcoin-heads-into-fed-week-with-a-quarter-point-hike-nearly-priced-in/",
-     "source": "CryptoSlate",
-     "time": "2026-12-05T15:00:00+00:00",
-     "s": 0
-    },
-    {
      "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
      "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
      "source": "Decrypt",
      "time": "2026-12-05T14:01:04+00:00",
      "s": 0
-    },
-    {
-     "title": "Why I called $49,000 for Bitcoin last year before any of this AI cryptography panic",
-     "link": "https://cryptoslate.com/i-called-a-49000-bitcoin-bottom-it-fell-below-42000/",
-     "source": "CryptoSlate",
-     "time": "2026-12-05T14:00:25+00:00",
-     "s": 0
-    },
-    {
-     "title": "Metaplanet could sell thousands of Bitcoin just as it stops letting investors track its wallets",
-     "link": "https://cryptoslate.com/metaplanet-could-sell-thousands-of-bitcoin-just-as-it-stops-letting-investors-track-its-wallets/",
-     "source": "CryptoSlate",
-     "time": "2026-12-05T12:00:11+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin drops below $42,000 as two days of crypto liquidations top $7 billion",
-     "link": "https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/",
-     "source": "CryptoSlate",
-     "time": "2026-12-05T11:00:46+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin’s quantum threat could expose a hidden weakness in BlackRock’s $38 billion ETF",
-     "link": "https://cryptoslate.com/bitcoins-quantum-threat-could-expose-a-hidden-weakness-in-blackrocks-38-billion-etf/",
-     "source": "CryptoSlate",
-     "time": "2026-12-05T10:10:21+00:00",
-     "s": 1
     },
     {
      "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
@@ -121,6 +107,20 @@
      "source": "CoinDesk",
      "time": "2026-12-04T23:59:34+00:00",
      "s": -1
+    },
+    {
+     "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+     "link": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+     "source": "The Block",
+     "time": "2026-12-04T22:50:41+00:00",
+     "s": -1
+    },
+    {
+     "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+     "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-04T22:46:06+00:00",
+     "s": 1
     }
    ]
   },
@@ -129,6 +129,13 @@
    "neg": 0,
    "count": 4,
    "items": [
+    {
+     "title": "Aave proposal would let Arbitrum borrowers replace Ether collateral without closing loans",
+     "link": "https://cryptoslate.com/aave-proposal-would-let-arbitrum-borrowers-replace-ether-collateral-without-closing-loans/",
+     "source": "CryptoSlate",
+     "time": "2026-12-06T04:30:35+00:00",
+     "s": 0
+    },
     {
      "title": "‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
      "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
@@ -148,13 +155,6 @@
      "link": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-04T13:01:00+00:00",
-     "s": 0
-    },
-    {
-     "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
-     "link": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-04T07:17:55+00:00",
      "s": 0
     }
    ]
@@ -176,16 +176,8 @@
   "BNB": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
-   "items": [
-    {
-     "title": "BNB Chain’s Quantum Resistance Plan Targets January 2027",
-     "link": "https://bitcoinist.com/bnb-chain-quantum-resistance/",
-     "source": "Bitcoinist",
-     "time": "2026-12-04T09:12:51+00:00",
-     "s": 0
-    }
-   ]
+   "count": 0,
+   "items": []
   },
   "XRP": {
    "pos": 1,
@@ -238,7 +230,7 @@
   "HYPE": {
    "pos": 0,
    "neg": 0,
-   "count": 4,
+   "count": 3,
    "items": [
     {
      "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
@@ -259,13 +251,6 @@
      "link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-04T13:49:00+00:00",
-     "s": 0
-    },
-    {
-     "title": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
-     "link": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
-     "source": "CoinDesk",
-     "time": "2026-12-04T09:41:21+00:00",
      "s": 0
     }
    ]
@@ -294,10 +279,10 @@
    "count": 1,
    "items": [
     {
-     "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
-     "link": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
-     "source": "CoinDesk",
-     "time": "2026-12-04T06:48:07+00:00",
+     "title": "BlackRock’s Bitcoin ETF shrank 16.5 times faster than its gold fund during November’s selloff",
+     "link": "https://cryptoslate.com/blackrocks-bitcoin-etf-lost-129m-shares-in-a-month-as-gold-held-on/",
+     "source": "CryptoSlate",
+     "time": "2026-12-06T08:40:52+00:00",
      "s": 0
     }
    ]
