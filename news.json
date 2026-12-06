@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06T10:02:03.196438+00:00",
+ "updated": "2026-12-06T18:47:56.441514+00:00",
  "window_hours": 48,
- "headlines": 89,
+ "headlines": 63,
  "feeds_ok": [
   "CoinDesk",
   "Cointelegraph",
@@ -13,10 +13,59 @@
  "feeds_failed": {},
  "coins": {
   "BTC": {
-   "pos": 4,
-   "neg": 18,
-   "count": 40,
+   "pos": 3,
+   "neg": 13,
+   "count": 26,
    "items": [
+    {
+     "title": "Bitcoin’s $8.6 billion Christmas options expiry carries a downside premium",
+     "link": "https://cryptoslate.com/bitcoins-8-6-billion-christmas-options-expiry-carries-a-downside-premium/",
+     "source": "CryptoSlate",
+     "time": "2026-12-06T18:10:07+00:00",
+     "s": 0
+    },
+    {
+     "title": "Hut 8 Bitcoin Wallets Show $214 Million in Transfers Over Two Days",
+     "link": "https://bitcoinist.com/hut-8-bitcoin-transfers/",
+     "source": "Bitcoinist",
+     "time": "2026-12-06T18:09:17+00:00",
+     "s": 0
+    },
+    {
+     "title": "Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses",
+     "link": "https://cryptoslate.com/long-term-bitcoin-holders-accounted-for-nearly-a-third-of-saturdays-on-chain-losses/",
+     "source": "CryptoSlate",
+     "time": "2026-12-06T17:10:14+00:00",
+     "s": -1
+    },
+    {
+     "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+     "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+     "source": "CoinDesk",
+     "time": "2026-12-06T16:31:23+00:00",
+     "s": -1
+    },
+    {
+     "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+     "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+     "source": "Decrypt",
+     "time": "2026-12-06T16:01:03+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin options imply a $12,000 range for Friday’s post-Fed expiry",
+     "link": "https://cryptoslate.com/bitcoin-options-imply-a-12000-range-for-fridays-post-fed-expiry/",
+     "source": "CryptoSlate",
+     "time": "2026-12-06T15:10:12+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan",
+     "link": "https://cryptoslate.com/bitcoins-drop-below-50000-tests-nakamotos-new-hedge-on-its-kraken-loan/",
+     "source": "CryptoSlate",
+     "time": "2026-12-06T12:05:47+00:00",
+     "s": -1
+    },
     {
      "title": "Bitcoin Whale Alert: $152.5 Million Leaves BitGo After 28% Drop",
      "link": "https://bitcoinist.com/bitcoin-whale-bitgo-152-million/",
@@ -39,13 +88,6 @@
      "s": -1
     },
     {
-     "title": "“Not Satoshi” – Bitcoin wallet moves 50 BTC mined in 2009",
-     "link": "https://cryptoslate.com/not-satoshi-bitcoin-wallet-moves-50-btc-mined-in-2009/",
-     "source": "CryptoSlate",
-     "time": "2026-12-05T22:50:49+00:00",
-     "s": 0
-    },
-    {
      "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
      "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
      "source": "The Block",
@@ -53,14 +95,7 @@
      "s": 0
     },
     {
-     "title": "Eclair’s Lightning security patch requires Bitcoin Core 32.x",
-     "link": "https://cryptoslate.com/eclairs-lightning-security-patch-requires-bitcoin-core-32-x/",
-     "source": "CryptoSlate",
-     "time": "2026-12-05T18:20:37+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+     "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
      "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
      "source": "CoinDesk",
      "time": "2026-12-05T17:56:00+00:00",
@@ -86,75 +121,26 @@
      "source": "CoinDesk",
      "time": "2026-12-05T02:11:09+00:00",
      "s": -1
-    },
-    {
-     "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
-     "link": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
-     "source": "The Block",
-     "time": "2026-12-05T01:48:30+00:00",
-     "s": -1
-    },
-    {
-     "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-     "link": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
-     "source": "CoinDesk",
-     "time": "2026-12-05T01:33:03+00:00",
-     "s": 0
-    },
-    {
-     "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-     "link": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
-     "source": "CoinDesk",
-     "time": "2026-12-04T23:59:34+00:00",
-     "s": -1
-    },
-    {
-     "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
-     "link": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
-     "source": "The Block",
-     "time": "2026-12-04T22:50:41+00:00",
-     "s": -1
-    },
-    {
-     "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-     "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-04T22:46:06+00:00",
-     "s": 1
     }
    ]
   },
   "ETH": {
-   "pos": 1,
+   "pos": 0,
    "neg": 0,
-   "count": 4,
+   "count": 2,
    "items": [
     {
-     "title": "Aave proposal would let Arbitrum borrowers replace Ether collateral without closing loans",
-     "link": "https://cryptoslate.com/aave-proposal-would-let-arbitrum-borrowers-replace-ether-collateral-without-closing-loans/",
-     "source": "CryptoSlate",
-     "time": "2026-12-06T04:30:35+00:00",
-     "s": 0
-    },
-    {
-     "title": "‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
+     "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
      "source": "The Block",
-     "time": "2026-12-04T16:16:47+00:00",
+     "time": "2026-12-06T17:14:44+00:00",
      "s": 0
     },
     {
-     "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-     "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-     "source": "CoinDesk",
-     "time": "2026-12-04T15:10:31+00:00",
-     "s": 1
-    },
-    {
-     "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
-     "link": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-04T13:01:00+00:00",
+     "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+     "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+     "source": "Decrypt",
+     "time": "2026-12-06T15:18:20+00:00",
      "s": 0
     }
    ]
@@ -180,46 +166,24 @@
    "items": []
   },
   "XRP": {
-   "pos": 1,
-   "neg": 1,
-   "count": 3,
+   "pos": 0,
+   "neg": 0,
+   "count": 1,
    "items": [
-    {
-     "title": "Firelight drew nearly $45 million in requests to renew DeFi protection as XRP fell",
-     "link": "https://cryptoslate.com/firelight-drew-nearly-45-million-in-requests-to-renew-defi-protection-as-xrp-fell/",
-     "source": "CryptoSlate",
-     "time": "2026-12-05T23:30:00+00:00",
-     "s": -1
-    },
     {
      "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
      "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
      "source": "Decrypt",
      "time": "2026-12-05T17:01:02+00:00",
      "s": 0
-    },
-    {
-     "title": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
-     "source": "The Block",
-     "time": "2026-12-04T13:59:19+00:00",
-     "s": 1
     }
    ]
   },
   "DOGE": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
-   "items": [
-    {
-     "title": "Dogecoin Price Prediction: Can DOGE Hold Above $0.05?",
-     "link": "https://bitcoinist.com/dogecoin-price-prediction-five-cent-support/",
-     "source": "Bitcoinist",
-     "time": "2026-12-04T11:14:41+00:00",
-     "s": 0
-    }
-   ]
+   "count": 0,
+   "items": []
   },
   "TAO": {
    "pos": 0,
@@ -230,27 +194,13 @@
   "HYPE": {
    "pos": 0,
    "neg": 0,
-   "count": 3,
+   "count": 1,
    "items": [
     {
      "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
      "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
      "source": "The Block",
      "time": "2026-12-04T21:46:45+00:00",
-     "s": 0
-    },
-    {
-     "title": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
-     "link": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
-     "source": "The Block",
-     "time": "2026-12-04T15:41:36+00:00",
-     "s": 0
-    },
-    {
-     "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
-     "link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-04T13:49:00+00:00",
      "s": 0
     }
    ]
