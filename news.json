@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-05T20:45:57.038219+00:00",
+ "updated": "2026-12-06T01:59:04.442926+00:00",
  "window_hours": 48,
- "headlines": 103,
+ "headlines": 96,
  "feeds_ok": [
   "CoinDesk",
   "Cointelegraph",
@@ -14,9 +14,16 @@
  "coins": {
   "BTC": {
    "pos": 6,
-   "neg": 20,
-   "count": 48,
+   "neg": 19,
+   "count": 49,
    "items": [
+    {
+     "title": "“Not Satoshi” – Bitcoin wallet moves 50 BTC mined in 2009",
+     "link": "https://cryptoslate.com/not-satoshi-bitcoin-wallet-moves-50-btc-mined-in-2009/",
+     "source": "CryptoSlate",
+     "time": "2026-12-05T22:50:49+00:00",
+     "s": 0
+    },
     {
      "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
      "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
@@ -53,11 +60,11 @@
      "s": 0
     },
     {
-     "title": "I called a $49,000 Bitcoin bottom. It fell below $42,000",
+     "title": "Why I called $49,000 for Bitcoin last year before any of this AI cryptography panic",
      "link": "https://cryptoslate.com/i-called-a-49000-bitcoin-bottom-it-fell-below-42000/",
      "source": "CryptoSlate",
      "time": "2026-12-05T14:00:25+00:00",
-     "s": -1
+     "s": 0
     },
     {
      "title": "Metaplanet could sell thousands of Bitcoin just as it stops letting investors track its wallets",
@@ -114,28 +121,14 @@
      "source": "CoinDesk",
      "time": "2026-12-04T23:59:34+00:00",
      "s": -1
-    },
-    {
-     "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
-     "link": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
-     "source": "The Block",
-     "time": "2026-12-04T22:50:41+00:00",
-     "s": -1
     }
    ]
   },
   "ETH": {
-   "pos": 2,
+   "pos": 1,
    "neg": 0,
-   "count": 5,
+   "count": 4,
    "items": [
-    {
-     "title": "Ethereum’s anti-censorship upgrade loses support from two of its own authors as quantum concerns mount",
-     "link": "https://cryptoslate.com/ethereums-anti-censorship-upgrade-loses-support-from-two-of-its-own-authors-as-quantum-concerns-mount/",
-     "source": "CryptoSlate",
-     "time": "2026-12-05T06:30:07+00:00",
-     "s": 1
-    },
     {
      "title": "‘Big comms failure’: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
      "link": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
@@ -196,9 +189,16 @@
   },
   "XRP": {
    "pos": 1,
-   "neg": 0,
-   "count": 2,
+   "neg": 1,
+   "count": 3,
    "items": [
+    {
+     "title": "Firelight drew nearly $45 million in requests to renew DeFi protection as XRP fell",
+     "link": "https://cryptoslate.com/firelight-drew-nearly-45-million-in-requests-to-renew-defi-protection-as-xrp-fell/",
+     "source": "CryptoSlate",
+     "time": "2026-12-05T23:30:00+00:00",
+     "s": -1
+    },
     {
      "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
      "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
