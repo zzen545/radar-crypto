@@ -1,22 +1,58 @@
 {
- "updated": "2026-12-07T00:49:27.198630+00:00",
+ "updated": "2026-12-07T09:17:03.882468+00:00",
  "window_hours": 48,
- "headlines": 50,
+ "headlines": 45,
  "feeds_ok": [
-  "CoinDesk",
   "Cointelegraph",
   "Decrypt",
   "CryptoSlate",
   "The Block",
   "Bitcoinist"
  ],
- "feeds_failed": {},
+ "feeds_failed": {
+  "CoinDesk": "HTTP Error 429: Too Many Requests"
+ },
  "coins": {
   "BTC": {
-   "pos": 2,
-   "neg": 6,
-   "count": 17,
+   "pos": 1,
+   "neg": 5,
+   "count": 16,
    "items": [
+    {
+     "title": "Bitcoin’s crash to $41,000 exposes the stakes of Tether’s latest investment",
+     "link": "https://cryptoslate.com/bitcoins-crash-to-41000-exposes-the-stakes-of-tethers-latest-investment/",
+     "source": "CryptoSlate",
+     "time": "2026-12-07T08:50:57+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+     "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-07T08:40:22+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin Long Term Holder Losses Rise 47%, Exchange Deposit Losses Fall 60%",
+     "link": "https://bitcoinist.com/bitcoin-long-term-holder-losses-exchange-deposits/",
+     "source": "Bitcoinist",
+     "time": "2026-12-07T06:44:03+00:00",
+     "s": -1
+    },
+    {
+     "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+     "link": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+     "source": "The Block",
+     "time": "2026-12-07T06:11:51+00:00",
+     "s": 0
+    },
+    {
+     "title": "Crypto Volatility Index Drops From 143. Bitcoin ETF Options Face a Test",
+     "link": "https://bitcoinist.com/crypto-volatility-index-143-etf-options/",
+     "source": "Bitcoinist",
+     "time": "2026-12-07T04:13:59+00:00",
+     "s": 0
+    },
     {
      "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
      "link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
@@ -53,13 +89,6 @@
      "s": -1
     },
     {
-     "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
-     "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
-     "source": "CoinDesk",
-     "time": "2026-12-06T16:31:23+00:00",
-     "s": -1
-    },
-    {
      "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
      "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
      "source": "Decrypt",
@@ -93,42 +122,28 @@
      "source": "The Block",
      "time": "2026-12-05T19:26:21+00:00",
      "s": 0
-    },
-    {
-     "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
-     "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-     "source": "CoinDesk",
-     "time": "2026-12-05T17:56:00+00:00",
-     "s": 1
-    },
-    {
-     "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
-     "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
-     "source": "Decrypt",
-     "time": "2026-12-05T14:01:04+00:00",
-     "s": 0
-    },
-    {
-     "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
-     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
-     "source": "The Block",
-     "time": "2026-12-05T04:31:00+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-     "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
-     "source": "CoinDesk",
-     "time": "2026-12-05T02:11:09+00:00",
-     "s": -1
     }
    ]
   },
   "ETH": {
    "pos": 0,
-   "neg": 0,
-   "count": 5,
+   "neg": 2,
+   "count": 7,
    "items": [
+    {
+     "title": "BN254 explained: What Ethereum’s warning means for crypto",
+     "link": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-07T06:00:11+00:00",
+     "s": -1
+    },
+    {
+     "title": "Tornado Cash Leads $27 Million in Net Outflows After Ethereum Warning",
+     "link": "https://bitcoinist.com/tornado-cash-ethereum-security-warning/",
+     "source": "Bitcoinist",
+     "time": "2026-12-07T05:45:18+00:00",
+     "s": -1
+    },
     {
      "title": "Base’s quantum-security plan puts wallet signatures and Ethereum withdrawals on separate timelines",
      "link": "https://cryptoslate.com/bases-quantum-security-plan-puts-wallet-signatures-and-ethereum-withdrawals-on-separate-timelines/",
