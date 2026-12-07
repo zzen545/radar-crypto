@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T09:17:03.882468+00:00",
+ "updated": "2026-12-07T23:06:45.904463+00:00",
  "window_hours": 48,
- "headlines": 45,
+ "headlines": 78,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,122 +14,136 @@
  },
  "coins": {
   "BTC": {
-   "pos": 1,
-   "neg": 5,
-   "count": 16,
+   "pos": 2,
+   "neg": 12,
+   "count": 37,
    "items": [
     {
-     "title": "Bitcoin’s crash to $41,000 exposes the stakes of Tether’s latest investment",
-     "link": "https://cryptoslate.com/bitcoins-crash-to-41000-exposes-the-stakes-of-tethers-latest-investment/",
+     "title": "Nearly $1 trillion invested in Bitcoin is now underwater after quantum fears sparked a historic crash",
+     "link": "https://cryptoslate.com/nearly-1-trillion-invested-in-bitcoin-is-now-underwater-after-quantum-fears-sparked-a-historic-crash/",
      "source": "CryptoSlate",
-     "time": "2026-12-07T08:50:57+00:00",
+     "time": "2026-12-07T23:00:27+00:00",
      "s": -1
     },
     {
-     "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
-     "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-07T08:40:22+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin Long Term Holder Losses Rise 47%, Exchange Deposit Losses Fall 60%",
-     "link": "https://bitcoinist.com/bitcoin-long-term-holder-losses-exchange-deposits/",
-     "source": "Bitcoinist",
-     "time": "2026-12-07T06:44:03+00:00",
-     "s": -1
-    },
-    {
-     "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
-     "link": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
-     "source": "The Block",
-     "time": "2026-12-07T06:11:51+00:00",
-     "s": 0
-    },
-    {
-     "title": "Crypto Volatility Index Drops From 143. Bitcoin ETF Options Face a Test",
-     "link": "https://bitcoinist.com/crypto-volatility-index-143-etf-options/",
-     "source": "Bitcoinist",
-     "time": "2026-12-07T04:13:59+00:00",
-     "s": 0
-    },
-    {
-     "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
-     "link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
-     "source": "The Block",
-     "time": "2026-12-06T22:39:01+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade",
-     "link": "https://cryptoslate.com/bitcoin-miners-confirmed-a-quantum-resistant-test-payment-without-a-network-upgrade/",
-     "source": "CryptoSlate",
-     "time": "2026-12-06T20:40:07+00:00",
-     "s": 1
-    },
-    {
-     "title": "Bitcoin’s $8.6 billion Christmas options expiry carries a downside premium",
-     "link": "https://cryptoslate.com/bitcoins-8-6-billion-christmas-options-expiry-carries-a-downside-premium/",
-     "source": "CryptoSlate",
-     "time": "2026-12-06T18:10:07+00:00",
-     "s": 0
-    },
-    {
-     "title": "Hut 8 Bitcoin Wallets Show $214 Million in Transfers Over Two Days",
-     "link": "https://bitcoinist.com/hut-8-bitcoin-transfers/",
-     "source": "Bitcoinist",
-     "time": "2026-12-06T18:09:17+00:00",
-     "s": 0
-    },
-    {
-     "title": "Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses",
-     "link": "https://cryptoslate.com/long-term-bitcoin-holders-accounted-for-nearly-a-third-of-saturdays-on-chain-losses/",
-     "source": "CryptoSlate",
-     "time": "2026-12-06T17:10:14+00:00",
-     "s": -1
-    },
-    {
-     "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
-     "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+     "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+     "link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
      "source": "Decrypt",
-     "time": "2026-12-06T16:01:03+00:00",
+     "time": "2026-12-07T22:31:03+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin treasury firms split on strategy amid market downturn",
+     "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-07T22:18:21+00:00",
      "s": 0
     },
     {
-     "title": "Bitcoin options imply a $12,000 range for Friday’s post-Fed expiry",
-     "link": "https://cryptoslate.com/bitcoin-options-imply-a-12000-range-for-fridays-post-fed-expiry/",
+     "title": "Strategy’s Bitcoin losses briefly exceeded its entire market value but Saylor keeps buying",
+     "link": "https://cryptoslate.com/strategys-bitcoin-losses-briefly-exceeded-its-entire-market-value-but-saylor-keeps-buying/",
      "source": "CryptoSlate",
-     "time": "2026-12-06T15:10:12+00:00",
+     "time": "2026-12-07T21:40:18+00:00",
      "s": 0
     },
     {
-     "title": "Bitcoin Whale Alert: $152.5 Million Leaves BitGo After 28% Drop",
-     "link": "https://bitcoinist.com/bitcoin-whale-bitgo-152-million/",
-     "source": "Bitcoinist",
-     "time": "2026-12-06T09:30:42+00:00",
+     "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+     "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-07T21:21:48+00:00",
      "s": -1
     },
     {
-     "title": "Strategy’s Bitcoin Loss Hits $27.5 Billion, MSTR Closes Below $65",
-     "link": "https://bitcoinist.com/strategy-bitcoin-loss-mstr-stock/",
-     "source": "Bitcoinist",
-     "time": "2026-12-06T06:39:35+00:00",
+     "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
+     "link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
+     "source": "Decrypt",
+     "time": "2026-12-07T20:33:41+00:00",
      "s": -1
     },
     {
-     "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+     "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+     "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-07T19:56:18+00:00",
+     "s": 0
+    },
+    {
+     "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+     "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
+     "source": "Decrypt",
+     "time": "2026-12-07T19:33:43+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments",
+     "link": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139",
      "source": "The Block",
-     "time": "2026-12-05T19:26:21+00:00",
+     "time": "2026-12-07T19:33:03+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin Treasury Firm Sells 28% of Its BTC to Escape Coinbase Debt",
+     "link": "https://bitcoinist.com/bitcoin-treasury-smarter-web-coinbase-debt/",
+     "source": "Bitcoinist",
+     "time": "2026-12-07T19:31:57+00:00",
+     "s": 0
+    },
+    {
+     "title": "A 50 Bitcoin transfer has put Polymarket’s $20 million Satoshi bet in limbo",
+     "link": "https://cryptoslate.com/a-50-bitcoin-transfer-has-put-polymarkets-20-million-satoshi-bet-in-limbo/",
+     "source": "CryptoSlate",
+     "time": "2026-12-07T19:30:16+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin’s biggest problem after the quantum crash may no longer be the sellers",
+     "link": "https://cryptoslate.com/bitcoins-biggest-problem-after-the-quantum-crash-may-no-longer-be-the-sellers/",
+     "source": "CryptoSlate",
+     "time": "2026-12-07T18:55:03+00:00",
+     "s": -1
+    },
+    {
+     "title": "The race to break Bitcoin’s cryptography now has a real time leaderboard",
+     "link": "https://cryptoslate.com/where-im-watching-the-daily-challenge-to-break-bitcoins-signature-math/",
+     "source": "CryptoSlate",
+     "time": "2026-12-07T18:25:59+00:00",
+     "s": 0
+    },
+    {
+     "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
+     "link": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
+     "source": "Decrypt",
+     "time": "2026-12-07T18:16:03+00:00",
+     "s": -1
+    },
+    {
+     "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
+     "link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
+     "source": "Decrypt",
+     "time": "2026-12-07T17:46:04+00:00",
      "s": 0
     }
    ]
   },
   "ETH": {
    "pos": 0,
-   "neg": 2,
+   "neg": 3,
    "count": 7,
    "items": [
+    {
+     "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
+     "link": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
+     "source": "Decrypt",
+     "time": "2026-12-07T16:25:06+00:00",
+     "s": 0
+    },
+    {
+     "title": "Tom Lee calls crypto selloff over AI and quantum fears a ‘fire, ready, aim’ reaction as Bitmine adds 8,623 ETH",
+     "link": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927",
+     "source": "The Block",
+     "time": "2026-12-07T14:56:59+00:00",
+     "s": -1
+    },
     {
      "title": "BN254 explained: What Ethereum’s warning means for crypto",
      "link": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -145,24 +159,10 @@
      "s": -1
     },
     {
-     "title": "Base’s quantum-security plan puts wallet signatures and Ethereum withdrawals on separate timelines",
-     "link": "https://cryptoslate.com/bases-quantum-security-plan-puts-wallet-signatures-and-ethereum-withdrawals-on-separate-timelines/",
-     "source": "CryptoSlate",
-     "time": "2026-12-06T21:10:09+00:00",
-     "s": 0
-    },
-    {
      "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
      "link": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
      "source": "The Block",
      "time": "2026-12-06T20:13:40+00:00",
-     "s": 0
-    },
-    {
-     "title": "Rocket Pool’s staked Ether hit a 7% discount as Aave liquidators ran short of exits",
-     "link": "https://cryptoslate.com/rocket-pools-staked-ether-hit-a-7-discount-as-aave-liquidators-ran-short-of-exits/",
-     "source": "CryptoSlate",
-     "time": "2026-12-06T19:10:17+00:00",
      "s": 0
     },
     {
@@ -184,8 +184,16 @@
   "SOL": {
    "pos": 0,
    "neg": 0,
-   "count": 0,
-   "items": []
+   "count": 1,
+   "items": [
+    {
+     "title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
+     "link": "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134",
+     "source": "The Block",
+     "time": "2026-12-07T18:40:03+00:00",
+     "s": 0
+    }
+   ]
   },
   "BNB": {
    "pos": 0,
@@ -199,10 +207,10 @@
    "count": 1,
    "items": [
     {
-     "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-     "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
-     "source": "Decrypt",
-     "time": "2026-12-05T17:01:02+00:00",
+     "title": "Coinbase Holds 165 Million XRP. What Is It Being Used For?",
+     "link": "https://bitcoinist.com/coinbase-wrapped-xrp-165-million/",
+     "source": "Bitcoinist",
+     "time": "2026-12-07T17:46:50+00:00",
      "s": 0
     }
    ]
