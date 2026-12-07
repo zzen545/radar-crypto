@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06T18:47:56.441514+00:00",
+ "updated": "2026-12-07T00:49:27.198630+00:00",
  "window_hours": 48,
- "headlines": 63,
+ "headlines": 50,
  "feeds_ok": [
   "CoinDesk",
   "Cointelegraph",
@@ -13,10 +13,24 @@
  "feeds_failed": {},
  "coins": {
   "BTC": {
-   "pos": 3,
-   "neg": 13,
-   "count": 26,
+   "pos": 2,
+   "neg": 6,
+   "count": 17,
    "items": [
+    {
+     "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+     "link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+     "source": "The Block",
+     "time": "2026-12-06T22:39:01+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade",
+     "link": "https://cryptoslate.com/bitcoin-miners-confirmed-a-quantum-resistant-test-payment-without-a-network-upgrade/",
+     "source": "CryptoSlate",
+     "time": "2026-12-06T20:40:07+00:00",
+     "s": 1
+    },
     {
      "title": "Bitcoin’s $8.6 billion Christmas options expiry carries a downside premium",
      "link": "https://cryptoslate.com/bitcoins-8-6-billion-christmas-options-expiry-carries-a-downside-premium/",
@@ -60,25 +74,11 @@
      "s": 0
     },
     {
-     "title": "Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan",
-     "link": "https://cryptoslate.com/bitcoins-drop-below-50000-tests-nakamotos-new-hedge-on-its-kraken-loan/",
-     "source": "CryptoSlate",
-     "time": "2026-12-06T12:05:47+00:00",
-     "s": -1
-    },
-    {
      "title": "Bitcoin Whale Alert: $152.5 Million Leaves BitGo After 28% Drop",
      "link": "https://bitcoinist.com/bitcoin-whale-bitgo-152-million/",
      "source": "Bitcoinist",
      "time": "2026-12-06T09:30:42+00:00",
      "s": -1
-    },
-    {
-     "title": "BlackRock’s Bitcoin ETF shrank 16.5 times faster than its gold fund during November’s selloff",
-     "link": "https://cryptoslate.com/blackrocks-bitcoin-etf-lost-129m-shares-in-a-month-as-gold-held-on/",
-     "source": "CryptoSlate",
-     "time": "2026-12-06T08:40:52+00:00",
-     "s": 0
     },
     {
      "title": "Strategy’s Bitcoin Loss Hits $27.5 Billion, MSTR Closes Below $65",
@@ -127,8 +127,29 @@
   "ETH": {
    "pos": 0,
    "neg": 0,
-   "count": 2,
+   "count": 5,
    "items": [
+    {
+     "title": "Base’s quantum-security plan puts wallet signatures and Ethereum withdrawals on separate timelines",
+     "link": "https://cryptoslate.com/bases-quantum-security-plan-puts-wallet-signatures-and-ethereum-withdrawals-on-separate-timelines/",
+     "source": "CryptoSlate",
+     "time": "2026-12-06T21:10:09+00:00",
+     "s": 0
+    },
+    {
+     "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
+     "link": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+     "source": "The Block",
+     "time": "2026-12-06T20:13:40+00:00",
+     "s": 0
+    },
+    {
+     "title": "Rocket Pool’s staked Ether hit a 7% discount as Aave liquidators ran short of exits",
+     "link": "https://cryptoslate.com/rocket-pools-staked-ether-hit-a-7-discount-as-aave-liquidators-ran-short-of-exits/",
+     "source": "CryptoSlate",
+     "time": "2026-12-06T19:10:17+00:00",
+     "s": 0
+    },
     {
      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
      "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
@@ -148,16 +169,8 @@
   "SOL": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
-   "items": [
-    {
-     "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
-     "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-04T20:39:45+00:00",
-     "s": 0
-    }
-   ]
+   "count": 0,
+   "items": []
   },
   "BNB": {
    "pos": 0,
@@ -194,16 +207,8 @@
   "HYPE": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
-   "items": [
-    {
-     "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
-     "link": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
-     "source": "The Block",
-     "time": "2026-12-04T21:46:45+00:00",
-     "s": 0
-    }
-   ]
+   "count": 0,
+   "items": []
   },
   "ASTER": {
    "pos": 0,
@@ -226,16 +231,8 @@
   "XAU": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
-   "items": [
-    {
-     "title": "BlackRock’s Bitcoin ETF shrank 16.5 times faster than its gold fund during November’s selloff",
-     "link": "https://cryptoslate.com/blackrocks-bitcoin-etf-lost-129m-shares-in-a-month-as-gold-held-on/",
-     "source": "CryptoSlate",
-     "time": "2026-12-06T08:40:52+00:00",
-     "s": 0
-    }
-   ]
+   "count": 0,
+   "items": []
   }
  }
 }
