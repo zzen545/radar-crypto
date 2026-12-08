@@ -1,141 +1,148 @@
 {
- "updated": "2026-12-08T08:24:01.053214+00:00",
+ "updated": "2026-12-08T20:40:43.622390+00:00",
  "window_hours": 48,
- "headlines": 83,
+ "headlines": 68,
  "feeds_ok": [
   "Cointelegraph",
-  "Decrypt",
   "CryptoSlate",
   "The Block",
   "Bitcoinist"
  ],
  "feeds_failed": {
-  "CoinDesk": "HTTP Error 429: Too Many Requests"
+  "CoinDesk": "HTTP Error 429: Too Many Requests",
+  "Decrypt": "The read operation timed out"
  },
  "coins": {
   "BTC": {
-   "pos": 4,
-   "neg": 12,
-   "count": 39,
+   "pos": 5,
+   "neg": 8,
+   "count": 29,
    "items": [
     {
-     "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
-     "link": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-08T07:43:49+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
-     "link": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
-     "source": "The Block",
-     "time": "2026-12-08T07:38:25+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin’s quantum security push moves from developer proposals to Wall Street’s infrastructure",
-     "link": "https://cryptoslate.com/bitcoins-quantum-security-push-moves-from-developer-proposals-to-wall-streets-infrastructure/",
+     "title": "Bitcoin’s crash cost one treasury firm $5.3 million and the next market test is hours away",
+     "link": "https://cryptoslate.com/bitcoins-crash-cost-one-treasury-firm-5-3-million-and-the-next-market-test-is-hours-away/",
      "source": "CryptoSlate",
-     "time": "2026-12-08T06:30:54+00:00",
-     "s": 0
+     "time": "2026-12-08T20:00:32+00:00",
+     "s": -1
     },
     {
-     "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-     "link": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-08T05:57:10+00:00",
-     "s": 1
-    },
-    {
-     "title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
-     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174",
-     "source": "The Block",
-     "time": "2026-12-08T05:40:00+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
-     "source": "The Block",
-     "time": "2026-12-08T05:11:37+00:00",
-     "s": 1
-    },
-    {
-     "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
-     "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-08T04:57:35+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin and XRP Traders Down Over 30%. Can the Crypto Market Recover?",
-     "link": "https://bitcoinist.com/crypto-market-recovery-bitcoin-xrp-trader-losses/",
+     "title": "Bitcoin ETFs Are Back in the Green With a $340 Million Boost From Fidelity",
+     "link": "https://bitcoinist.com/bitcoin-etfs-214-million-inflows/",
      "source": "Bitcoinist",
-     "time": "2026-12-08T04:40:25+00:00",
+     "time": "2026-12-08T19:47:05+00:00",
      "s": 1
     },
     {
-     "title": "OKX Founder Rejects Turning Satoshi’s Bitcoin Into Mining Rewards",
-     "link": "https://bitcoinist.com/satoshi-bitcoin-mining-rewards-okx/",
+     "title": "SEC Crypto Rules Set to Change How Wall Street Safeguards Your Bitcoin",
+     "link": "https://bitcoinist.com/sec-crypto-rules-broker-dealers/",
      "source": "Bitcoinist",
-     "time": "2026-12-08T04:07:29+00:00",
+     "time": "2026-12-08T18:42:24+00:00",
      "s": -1
     },
     {
-     "title": "Who actually panicked when Bitcoin’s cryptography came under threat?",
-     "link": "https://cryptoslate.com/who-actually-panicked-when-bitcoins-cryptography-came-under-threat/",
-     "source": "CryptoSlate",
-     "time": "2026-12-08T02:40:38+00:00",
-     "s": 0
-    },
-    {
-     "title": "Nearly $1 trillion invested in Bitcoin is now underwater after quantum fears sparked a historic crash",
-     "link": "https://cryptoslate.com/nearly-1-trillion-invested-in-bitcoin-is-now-underwater-after-quantum-fears-sparked-a-historic-crash/",
-     "source": "CryptoSlate",
-     "time": "2026-12-07T23:00:27+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-     "link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
-     "source": "Decrypt",
-     "time": "2026-12-07T22:31:03+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin treasury firms split on strategy amid market downturn",
-     "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+     "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
-     "time": "2026-12-07T22:18:21+00:00",
+     "time": "2026-12-08T17:01:59+00:00",
      "s": 0
     },
     {
-     "title": "Strategy’s Bitcoin losses briefly exceeded its entire market value but Saylor keeps buying",
-     "link": "https://cryptoslate.com/strategys-bitcoin-losses-briefly-exceeded-its-entire-market-value-but-saylor-keeps-buying/",
+     "title": "Bitcoin developers propose a backup spending route for the post-quantum era",
+     "link": "https://cryptoslate.com/bitcoin-developers-propose-a-backup-spending-route-for-the-post-quantum-era/",
      "source": "CryptoSlate",
-     "time": "2026-12-07T21:40:18+00:00",
+     "time": "2026-12-08T17:00:14+00:00",
      "s": 0
     },
     {
-     "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-     "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "Bitcoin ETF investors are sitting on $30 billion in losses but Fidelity just drew a wave of fresh money",
+     "link": "https://cryptoslate.com/bitcoin-etf-investors-are-sitting-on-30-billion-in-losses-but-fidelity-just-drew-a-wave-of-fresh-money/",
+     "source": "CryptoSlate",
+     "time": "2026-12-08T16:00:06+00:00",
+     "s": 0
+    },
+    {
+     "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+     "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
-     "time": "2026-12-07T21:21:48+00:00",
+     "time": "2026-12-08T15:43:28+00:00",
+     "s": 0
+    },
+    {
+     "title": "Coinbase is changing how Wall Street’s Bitcoin is stored as quantum fears accelerate",
+     "link": "https://cryptoslate.com/coinbase-is-changing-how-wall-streets-bitcoin-is-stored-as-quantum-fears-accelerate/",
+     "source": "CryptoSlate",
+     "time": "2026-12-08T15:20:45+00:00",
      "s": -1
+    },
+    {
+     "title": "Bitcoin treasury firms are selling the asset they spent millions accumulating as debt pressures mount",
+     "link": "https://cryptoslate.com/bitcoin-treasury-firms-are-selling-the-asset-they-spent-millions-accumulating-as-debt-pressures-mount/",
+     "source": "CryptoSlate",
+     "time": "2026-12-08T14:50:39+00:00",
+     "s": 0
+    },
+    {
+     "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
+     "link": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+     "source": "The Block",
+     "time": "2026-12-08T14:43:16+00:00",
+     "s": 0
+    },
+    {
+     "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+     "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-08T13:30:00+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin Trades at Nearly 5% Premium in Korea After Crypto Market Crash",
+     "link": "https://bitcoinist.com/bitcoin-kimchi-premium-korea-crypto-trading/",
+     "source": "Bitcoinist",
+     "time": "2026-12-08T13:28:25+00:00",
+     "s": -1
+    },
+    {
+     "title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
+     "link": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
+     "source": "The Block",
+     "time": "2026-12-08T13:10:21+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin Developers Reveal New Plan to Protect BTC From Quantum Attacks",
+     "link": "https://bitcoinist.com/bitcoin-quantum-upgrade/",
+     "source": "Bitcoinist",
+     "time": "2026-12-08T11:17:45+00:00",
+     "s": 0
+    },
+    {
+     "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+     "link": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+     "source": "The Block",
+     "time": "2026-12-08T10:31:52+00:00",
+     "s": 1
     }
    ]
   },
   "ETH": {
-   "pos": 0,
-   "neg": 4,
-   "count": 7,
+   "pos": 1,
+   "neg": 1,
+   "count": 3,
    "items": [
     {
-     "title": "Aave reopens Ethereum borrowing with just 38,400 WETH standing between borrowers and sharply higher rates",
-     "link": "https://cryptoslate.com/aave-reopens-ethereum-borrowing-with-just-38400-weth-standing-between-borrowers-and-sharply-higher-rates/",
-     "source": "CryptoSlate",
-     "time": "2026-12-08T07:50:39+00:00",
+     "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
+     "link": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+     "source": "The Block",
+     "time": "2026-12-08T14:43:16+00:00",
      "s": 0
+    },
+    {
+     "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+     "link": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-08T12:33:11+00:00",
+     "s": 1
     },
     {
      "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
@@ -143,41 +150,6 @@
      "source": "Cointelegraph",
      "time": "2026-12-08T00:57:41+00:00",
      "s": -1
-    },
-    {
-     "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
-     "link": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
-     "source": "Decrypt",
-     "time": "2026-12-07T16:25:06+00:00",
-     "s": 0
-    },
-    {
-     "title": "Tom Lee calls crypto selloff over AI and quantum fears a ‘fire, ready, aim’ reaction as Bitmine adds 8,623 ETH",
-     "link": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927",
-     "source": "The Block",
-     "time": "2026-12-07T14:56:59+00:00",
-     "s": -1
-    },
-    {
-     "title": "BN254 explained: What Ethereum’s warning means for crypto",
-     "link": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-07T06:00:11+00:00",
-     "s": -1
-    },
-    {
-     "title": "Tornado Cash Leads $27 Million in Net Outflows After Ethereum Warning",
-     "link": "https://bitcoinist.com/tornado-cash-ethereum-security-warning/",
-     "source": "Bitcoinist",
-     "time": "2026-12-07T05:45:18+00:00",
-     "s": -1
-    },
-    {
-     "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-     "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-     "source": "Decrypt",
-     "time": "2026-12-06T15:18:20+00:00",
-     "s": 0
     }
    ]
   },
@@ -187,17 +159,17 @@
    "count": 2,
    "items": [
     {
+     "title": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
+     "source": "The Block",
+     "time": "2026-12-08T18:56:21+00:00",
+     "s": 0
+    },
+    {
      "title": "Solana Treasury Giant Moves $38.65 Million to FalconX Days Before Earnings",
      "link": "https://bitcoinist.com/solana-treasury-forward-industries-falconx-transfer/",
      "source": "Bitcoinist",
      "time": "2026-12-08T08:12:23+00:00",
-     "s": 0
-    },
-    {
-     "title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
-     "link": "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134",
-     "source": "The Block",
-     "time": "2026-12-07T18:40:03+00:00",
      "s": 0
     }
    ]
@@ -209,37 +181,23 @@
    "items": []
   },
   "XRP": {
-   "pos": 2,
-   "neg": 1,
-   "count": 4,
+   "pos": 1,
+   "neg": 0,
+   "count": 2,
    "items": [
+    {
+     "title": "An electricity token logged $2.3 billion across 91 transfers. Where did XRP come in?",
+     "link": "https://cryptoslate.com/an-electricity-token-logged-2-3-billion-across-91-transfers-where-did-xrp-come-in/",
+     "source": "CryptoSlate",
+     "time": "2026-12-08T13:30:07+00:00",
+     "s": 0
+    },
     {
      "title": "Bitcoin and XRP Traders Down Over 30%. Can the Crypto Market Recover?",
      "link": "https://bitcoinist.com/crypto-market-recovery-bitcoin-xrp-trader-losses/",
      "source": "Bitcoinist",
      "time": "2026-12-08T04:40:25+00:00",
      "s": 1
-    },
-    {
-     "title": "XRP futures exposure shrank by 50.5 million tokens before last week’s price collapse",
-     "link": "https://cryptoslate.com/xrp-futures-exposure-shrank-by-50-5-million-tokens-before-last-weeks-price-collapse/",
-     "source": "CryptoSlate",
-     "time": "2026-12-08T03:50:48+00:00",
-     "s": -1
-    },
-    {
-     "title": "XRP’s rebound toward $0.80 masks a weakness in spot market demand",
-     "link": "https://cryptoslate.com/xrps-rebound-toward-0-80-masks-a-weakness-in-spot-market-demand/",
-     "source": "CryptoSlate",
-     "time": "2026-12-08T00:10:27+00:00",
-     "s": 1
-    },
-    {
-     "title": "Coinbase Holds 165 Million XRP. What Is It Being Used For?",
-     "link": "https://bitcoinist.com/coinbase-wrapped-xrp-165-million/",
-     "source": "Bitcoinist",
-     "time": "2026-12-07T17:46:50+00:00",
-     "s": 0
     }
    ]
   },
@@ -282,8 +240,29 @@
   "XAU": {
    "pos": 1,
    "neg": 0,
-   "count": 1,
+   "count": 4,
    "items": [
+    {
+     "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
+     "link": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+     "source": "The Block",
+     "time": "2026-12-08T14:43:16+00:00",
+     "s": 0
+    },
+    {
+     "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+     "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-08T13:30:00+00:00",
+     "s": 0
+    },
+    {
+     "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
+     "link": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-08T10:31:57+00:00",
+     "s": 0
+    },
     {
      "title": "DBS launches tokenized physical gold from as little as 1 gram",
      "link": "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224",
