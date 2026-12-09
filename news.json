@@ -1,23 +1,79 @@
 {
- "updated": "2026-12-08T20:40:43.622390+00:00",
+ "updated": "2026-12-09T05:14:47.459929+00:00",
  "window_hours": 48,
- "headlines": 68,
+ "headlines": 94,
  "feeds_ok": [
   "Cointelegraph",
+  "Decrypt",
   "CryptoSlate",
   "The Block",
   "Bitcoinist"
  ],
  "feeds_failed": {
-  "CoinDesk": "HTTP Error 429: Too Many Requests",
-  "Decrypt": "The read operation timed out"
+  "CoinDesk": "HTTP Error 429: Too Many Requests"
  },
  "coins": {
   "BTC": {
-   "pos": 5,
-   "neg": 8,
-   "count": 29,
+   "pos": 6,
+   "neg": 13,
+   "count": 40,
    "items": [
+    {
+     "title": "GameStop Dumps $329 Million in Bitcoin, Selling Nearly 20% Below Cost",
+     "link": "https://bitcoinist.com/gamestop-bitcoin-sale/",
+     "source": "Bitcoinist",
+     "time": "2026-12-09T04:53:58+00:00",
+     "s": -1
+    },
+    {
+     "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
+     "link": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
+     "source": "The Block",
+     "time": "2026-12-09T04:14:28+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin’s cryptography gets a new stress test without a quantum computer",
+     "link": "https://cryptoslate.com/bitcoins-cryptography-gets-a-new-stress-test-without-a-quantum-computer/",
+     "source": "CryptoSlate",
+     "time": "2026-12-09T03:40:24+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin Whale Alert: $200 Million Moves Out of FalconX and Binance",
+     "link": "https://bitcoinist.com/bitcoin-whale-falconx-binance-200-million/",
+     "source": "Bitcoinist",
+     "time": "2026-12-09T03:35:48+00:00",
+     "s": 0
+    },
+    {
+     "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+     "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-08T23:35:03+00:00",
+     "s": 1
+    },
+    {
+     "title": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
+     "link": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+     "source": "The Block",
+     "time": "2026-12-08T22:16:53+00:00",
+     "s": 1
+    },
+    {
+     "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+     "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
+     "source": "Decrypt",
+     "time": "2026-12-08T21:46:03+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+     "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
+     "source": "Decrypt",
+     "time": "2026-12-08T20:36:02+00:00",
+     "s": 0
+    },
     {
      "title": "Bitcoin’s crash cost one treasury firm $5.3 million and the next market test is hours away",
      "link": "https://cryptoslate.com/bitcoins-crash-cost-one-treasury-firm-5-3-million-and-the-next-market-test-is-hours-away/",
@@ -40,6 +96,13 @@
      "s": -1
     },
     {
+     "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+     "link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
+     "source": "Decrypt",
+     "time": "2026-12-08T17:54:43+00:00",
+     "s": 0
+    },
+    {
      "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
      "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
@@ -47,18 +110,11 @@
      "s": 0
     },
     {
-     "title": "Bitcoin developers propose a backup spending route for the post-quantum era",
-     "link": "https://cryptoslate.com/bitcoin-developers-propose-a-backup-spending-route-for-the-post-quantum-era/",
-     "source": "CryptoSlate",
-     "time": "2026-12-08T17:00:14+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin ETF investors are sitting on $30 billion in losses but Fidelity just drew a wave of fresh money",
-     "link": "https://cryptoslate.com/bitcoin-etf-investors-are-sitting-on-30-billion-in-losses-but-fidelity-just-drew-a-wave-of-fresh-money/",
-     "source": "CryptoSlate",
-     "time": "2026-12-08T16:00:06+00:00",
-     "s": 0
+     "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+     "link": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
+     "source": "Decrypt",
+     "time": "2026-12-08T16:17:19+00:00",
+     "s": -1
     },
     {
      "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
@@ -66,70 +122,21 @@
      "source": "Cointelegraph",
      "time": "2026-12-08T15:43:28+00:00",
      "s": 0
-    },
-    {
-     "title": "Coinbase is changing how Wall Street’s Bitcoin is stored as quantum fears accelerate",
-     "link": "https://cryptoslate.com/coinbase-is-changing-how-wall-streets-bitcoin-is-stored-as-quantum-fears-accelerate/",
-     "source": "CryptoSlate",
-     "time": "2026-12-08T15:20:45+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin treasury firms are selling the asset they spent millions accumulating as debt pressures mount",
-     "link": "https://cryptoslate.com/bitcoin-treasury-firms-are-selling-the-asset-they-spent-millions-accumulating-as-debt-pressures-mount/",
-     "source": "CryptoSlate",
-     "time": "2026-12-08T14:50:39+00:00",
-     "s": 0
-    },
-    {
-     "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
-     "link": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
-     "source": "The Block",
-     "time": "2026-12-08T14:43:16+00:00",
-     "s": 0
-    },
-    {
-     "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-     "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-08T13:30:00+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin Trades at Nearly 5% Premium in Korea After Crypto Market Crash",
-     "link": "https://bitcoinist.com/bitcoin-kimchi-premium-korea-crypto-trading/",
-     "source": "Bitcoinist",
-     "time": "2026-12-08T13:28:25+00:00",
-     "s": -1
-    },
-    {
-     "title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
-     "link": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
-     "source": "The Block",
-     "time": "2026-12-08T13:10:21+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin Developers Reveal New Plan to Protect BTC From Quantum Attacks",
-     "link": "https://bitcoinist.com/bitcoin-quantum-upgrade/",
-     "source": "Bitcoinist",
-     "time": "2026-12-08T11:17:45+00:00",
-     "s": 0
-    },
-    {
-     "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
-     "link": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
-     "source": "The Block",
-     "time": "2026-12-08T10:31:52+00:00",
-     "s": 1
     }
    ]
   },
   "ETH": {
    "pos": 1,
    "neg": 1,
-   "count": 3,
+   "count": 5,
    "items": [
+    {
+     "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+     "link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
+     "source": "Decrypt",
+     "time": "2026-12-08T17:54:43+00:00",
+     "s": 0
+    },
     {
      "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
      "link": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
@@ -150,6 +157,13 @@
      "source": "Cointelegraph",
      "time": "2026-12-08T00:57:41+00:00",
      "s": -1
+    },
+    {
+     "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
+     "link": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
+     "source": "Decrypt",
+     "time": "2026-12-07T16:25:06+00:00",
+     "s": 0
     }
    ]
   },
@@ -181,23 +195,16 @@
    "items": []
   },
   "XRP": {
-   "pos": 1,
+   "pos": 0,
    "neg": 0,
-   "count": 2,
+   "count": 1,
    "items": [
     {
-     "title": "An electricity token logged $2.3 billion across 91 transfers. Where did XRP come in?",
-     "link": "https://cryptoslate.com/an-electricity-token-logged-2-3-billion-across-91-transfers-where-did-xrp-come-in/",
+     "title": "XRP’s quantum defense could hinge on a wallet feature that already exists",
+     "link": "https://cryptoslate.com/xrps-quantum-defense-could-hinge-on-a-wallet-feature-that-already-exists/",
      "source": "CryptoSlate",
-     "time": "2026-12-08T13:30:07+00:00",
+     "time": "2026-12-08T22:10:14+00:00",
      "s": 0
-    },
-    {
-     "title": "Bitcoin and XRP Traders Down Over 30%. Can the Crypto Market Recover?",
-     "link": "https://bitcoinist.com/crypto-market-recovery-bitcoin-xrp-trader-losses/",
-     "source": "Bitcoinist",
-     "time": "2026-12-08T04:40:25+00:00",
-     "s": 1
     }
    ]
   },
