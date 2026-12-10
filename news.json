@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:13:26.137878+00:00",
+ "updated": "2026-12-10T08:27:38.816988+00:00",
  "window_hours": 48,
  "headlines": 94,
  "feeds_ok": [
@@ -14,10 +14,73 @@
  },
  "coins": {
   "BTC": {
-   "pos": 7,
-   "neg": 12,
-   "count": 39,
+   "pos": 8,
+   "neg": 10,
+   "count": 35,
    "items": [
+    {
+     "title": "Bitcoin Price Recovery Under Threat: 17 Fed Officials Expect More Rate Hikes",
+     "link": "https://bitcoinist.com/bitcoin-price-50000-fed-rate-hikes/",
+     "source": "Bitcoinist",
+     "time": "2026-12-10T07:53:28+00:00",
+     "s": 1
+    },
+    {
+     "title": "CryptoQuant says Bitcoin’s quantum upgrade could take all of 2027 or longer, 83 crypto firms join forces on post-quantum security, and more",
+     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114",
+     "source": "The Block",
+     "time": "2026-12-10T05:20:00+00:00",
+     "s": 1
+    },
+    {
+     "title": "Bitcoin held at US brokers could get stronger legal protections in bankruptcy cases",
+     "link": "https://cryptoslate.com/bitcoin-held-at-us-brokers-could-get-stronger-legal-protections-in-bankruptcy-cases/",
+     "source": "CryptoSlate",
+     "time": "2026-12-10T01:10:08+00:00",
+     "s": -1
+    },
+    {
+     "title": "Why the US cannot simply sell $6.4 billion in seized Bitcoin to protect scam victims",
+     "link": "https://cryptoslate.com/why-the-us-cannot-simply-sell-6-4-billion-in-seized-bitcoin-to-protect-scam-victims/",
+     "source": "CryptoSlate",
+     "time": "2026-12-10T00:40:53+00:00",
+     "s": -1
+    },
+    {
+     "title": "How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic",
+     "link": "https://cryptoslate.com/how-458-cloudflare-outage-reports-became-part-of-a-bitcoin-cryptography-panic/",
+     "source": "CryptoSlate",
+     "time": "2026-12-09T23:50:41+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin’s path to $59,000 or $38,800 could start with Thursday’s inflation report",
+     "link": "https://cryptoslate.com/the-fed-raised-25-bps-as-expected-what-now/",
+     "source": "CryptoSlate",
+     "time": "2026-12-09T22:00:24+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
+     "link": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+     "source": "The Block",
+     "time": "2026-12-09T20:23:39+00:00",
+     "s": 1
+    },
+    {
+     "title": "Bitcoin miners need a $55,700 BTC price just to recover to November’s record-low revenue",
+     "link": "https://cryptoslate.com/bitcoin-miners-need-a-55700-btc-price-just-to-recover-to-novembers-record-low-revenue/",
+     "source": "CryptoSlate",
+     "time": "2026-12-09T20:10:41+00:00",
+     "s": 1
+    },
+    {
+     "title": "CryptoQuant says bitcoin’s price outlook depends on progress toward quantum resistance",
+     "link": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685",
+     "source": "The Block",
+     "time": "2026-12-09T19:41:09+00:00",
+     "s": 0
+    },
     {
      "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
      "link": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
@@ -54,88 +117,32 @@
      "s": 0
     },
     {
-     "title": "The Economist asks is “Bitcoin dead for real this time?” as BTC rebounds 22% from its weekend low",
-     "link": "https://cryptoslate.com/the-economist-asks-is-bitcoin-dead-for-real-this-time-as-btc-rebounds-22-from-its-weekend-low/",
-     "source": "CryptoSlate",
-     "time": "2026-12-09T15:35:58+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin fights its way back to $50,000 as quantum fears begin to fade",
-     "link": "https://cryptoslate.com/bitcoins-rebound-toward-50000-is-squeezing-short-sellers/",
-     "source": "CryptoSlate",
-     "time": "2026-12-09T14:40:04+00:00",
-     "s": -1
-    },
-    {
      "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
      "link": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-09T14:16:46+00:00",
      "s": 0
-    },
-    {
-     "title": "Bitcoin miners have more than 6 GW of expansion plans caught in Texas grid uncertainty",
-     "link": "https://cryptoslate.com/bitcoin-miners-have-more-than-6-gw-of-expansion-plans-caught-in-texas-grid-uncertainty/",
-     "source": "CryptoSlate",
-     "time": "2026-12-09T14:10:13+00:00",
-     "s": 1
-    },
-    {
-     "title": "Bitcoin likely hit cycle low in last week’s selloff, K33 says, as price rebounds toward $50,000 ahead of Fed decision",
-     "link": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605",
-     "source": "The Block",
-     "time": "2026-12-09T13:45:02+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
-     "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
-     "source": "Decrypt",
-     "time": "2026-12-09T13:40:05+00:00",
-     "s": 1
-    },
-    {
-     "title": "Abu Dhabi Lists Its First Bitcoin and Ethereum ETFs Worth $6.7 Billion",
-     "link": "https://bitcoinist.com/abu-dhabi-bitcoin-and-ethereum-etfs/",
-     "source": "Bitcoinist",
-     "time": "2026-12-09T13:39:30+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
-     "link": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-09T13:30:00+00:00",
-     "s": 1
-    },
-    {
-     "title": "US gasoline is down 69 cents in five weeks. What could that mean for Bitcoin?",
-     "link": "https://cryptoslate.com/us-gasoline-is-down-69-cents-in-five-weeks-what-could-that-mean-for-bitcoin/",
-     "source": "CryptoSlate",
-     "time": "2026-12-09T13:10:00+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin Quantum Threat: Future Machines Could Crack Keys in 21 Seconds",
-     "link": "https://bitcoinist.com/bitcoin-quantum-threat-21-seconds/",
-     "source": "Bitcoinist",
-     "time": "2026-12-09T12:49:22+00:00",
-     "s": 0
     }
    ]
   },
   "ETH": {
-   "pos": 1,
+   "pos": 3,
    "neg": 1,
    "count": 8,
    "items": [
     {
-     "title": "Crypto hacker returns 100 ETH after user pleads for lost life savings",
-     "link": "https://cryptoslate.com/crypto-hacker-returns-100-eth-after-user-pleads-for-lost-life-savings/",
-     "source": "CryptoSlate",
-     "time": "2026-12-09T15:10:57+00:00",
-     "s": 0
+     "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+     "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+     "source": "Decrypt",
+     "time": "2026-12-09T20:46:04+00:00",
+     "s": 1
+    },
+    {
+     "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
+     "link": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+     "source": "The Block",
+     "time": "2026-12-09T20:23:39+00:00",
+     "s": 1
     },
     {
      "title": "Ethereum Foundation and Bitmine back DC policy group as quantum fears put Ethereum in ‘war mode’",
@@ -143,13 +150,6 @@
      "source": "The Block",
      "time": "2026-12-09T14:00:00+00:00",
      "s": -1
-    },
-    {
-     "title": "Ethereum Foundation enters ‘war mode’ to deliver quantum-resistant transactions by Q1 2027",
-     "link": "https://cryptoslate.com/ethereum-foundation-enters-war-mode-to-deliver-quantum-resistant-transactions-by-q1-2027/",
-     "source": "CryptoSlate",
-     "time": "2026-12-09T13:40:57+00:00",
-     "s": 0
     },
     {
      "title": "Abu Dhabi Lists Its First Bitcoin and Ethereum ETFs Worth $6.7 Billion",
@@ -191,8 +191,16 @@
   "SOL": {
    "pos": 0,
    "neg": 0,
-   "count": 0,
-   "items": []
+   "count": 1,
+   "items": [
+    {
+     "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
+     "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
+     "source": "Decrypt",
+     "time": "2026-12-09T19:46:03+00:00",
+     "s": 0
+    }
+   ]
   },
   "BNB": {
    "pos": 0,
@@ -203,8 +211,23 @@
   "XRP": {
    "pos": 0,
    "neg": 0,
-   "count": 0,
-   "items": []
+   "count": 2,
+   "items": [
+    {
+     "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
+     "link": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
+     "source": "Decrypt",
+     "time": "2026-12-09T19:28:03+00:00",
+     "s": 0
+    },
+    {
+     "title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
+     "link": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
+     "source": "The Block",
+     "time": "2026-12-09T19:27:10+00:00",
+     "s": 0
+    }
+   ]
   },
   "DOGE": {
    "pos": 0,
@@ -253,16 +276,8 @@
   "XAU": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
-   "items": [
-    {
-     "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-     "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-08T13:30:00+00:00",
-     "s": 0
-    }
-   ]
+   "count": 0,
+   "items": []
   }
  }
 }
