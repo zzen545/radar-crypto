@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11T01:48:43.548539+00:00",
+ "updated": "2026-12-11T17:25:55.860004+00:00",
  "window_hours": 48,
- "headlines": 94,
+ "headlines": 92,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,114 +14,114 @@
  },
  "coins": {
   "BTC": {
-   "pos": 6,
-   "neg": 5,
-   "count": 29,
+   "pos": 5,
+   "neg": 15,
+   "count": 39,
    "items": [
     {
-     "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
-     "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+     "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
-     "time": "2026-12-11T00:55:47+00:00",
+     "time": "2026-12-11T17:05:44+00:00",
      "s": 1
     },
     {
-     "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
-     "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-11T00:11:47+00:00",
+     "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
+     "source": "The Block",
+     "time": "2026-12-11T17:00:11+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin ETFs were built to track its price but could end up shaping its future",
+     "link": "https://cryptoslate.com/bitcoin-etfs-were-built-to-track-its-price-but-could-end-up-shaping-its-future/",
+     "source": "CryptoSlate",
+     "time": "2026-12-11T17:00:01+00:00",
      "s": 0
     },
     {
-     "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-     "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-10T21:29:16+00:00",
+     "title": "Bitcoin may have a $6 billion quantum blind spot hiding on another blockchain",
+     "link": "https://cryptoslate.com/bitcoin-may-have-a-6-billion-quantum-blind-spot-hiding-on-another-blockchain/",
+     "source": "CryptoSlate",
+     "time": "2026-12-11T15:50:53+00:00",
+     "s": 0
+    },
+    {
+     "title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
+     "link": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
+     "source": "The Block",
+     "time": "2026-12-11T15:39:24+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+     "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+     "source": "Decrypt",
+     "time": "2026-12-11T15:03:37+00:00",
+     "s": -1
+    },
+    {
+     "title": "How Bitcoin traders can get liquidated even when their bets break even",
+     "link": "https://cryptoslate.com/how-bitcoin-traders-can-get-liquidated-even-when-their-bets-break-even/",
+     "source": "CryptoSlate",
+     "time": "2026-12-11T14:50:02+00:00",
+     "s": -1
+    },
+    {
+     "title": "Reusing a ‘bc1p’ Bitcoin Taproot address on an older Ledger could put the whole account at risk",
+     "link": "https://cryptoslate.com/reusing-a-bc1p-bitcoin-taproot-address-on-an-older-ledger-could-put-the-whole-account-at-risk/",
+     "source": "CryptoSlate",
+     "time": "2026-12-11T13:50:55+00:00",
+     "s": -1
+    },
+    {
+     "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+     "link": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+     "source": "The Block",
+     "time": "2026-12-11T13:14:57+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin ETFs Recover 18% of Their 95,000 BTC Holdings Decline",
+     "link": "https://bitcoinist.com/bitcoin-etfs-17000-btc-recovery/",
+     "source": "Bitcoinist",
+     "time": "2026-12-11T12:40:15+00:00",
      "s": 1
     },
     {
-     "title": "Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero",
-     "link": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
-     "source": "The Block",
-     "time": "2026-12-10T20:40:56+00:00",
-     "s": -1
-    },
-    {
-     "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
-     "link": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
-     "source": "Decrypt",
-     "time": "2026-12-10T19:46:03+00:00",
-     "s": 0
-    },
-    {
-     "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
-     "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+     "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
-     "time": "2026-12-10T19:01:26+00:00",
+     "time": "2026-12-11T11:52:08+00:00",
      "s": 0
     },
     {
-     "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
-     "link": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
-     "source": "The Block",
-     "time": "2026-12-10T18:57:02+00:00",
-     "s": 0
-    },
-    {
-     "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
-     "link": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
+     "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
+     "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
      "source": "Decrypt",
-     "time": "2026-12-10T18:36:04+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin Supply in Loss Hits 11 Year High, With 12 Million BTC Underwater",
-     "link": "https://bitcoinist.com/bitcoin-supply-in-loss-61-percent/",
-     "source": "Bitcoinist",
-     "time": "2026-12-10T18:20:27+00:00",
-     "s": 0
-    },
-    {
-     "title": "Dormant Bitcoin Wallets Go Quiet: Just 50 BTC Reactivated in 12 Hours",
-     "link": "https://bitcoinist.com/dormant-bitcoin-wallets-50-btc/",
-     "source": "Bitcoinist",
-     "time": "2026-12-10T18:14:19+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-     "link": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
-     "source": "Decrypt",
-     "time": "2026-12-10T17:46:30+00:00",
+     "time": "2026-12-11T11:35:15+00:00",
      "s": -1
     },
     {
-     "title": "Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244",
-     "source": "The Block",
-     "time": "2026-12-10T17:15:02+00:00",
+     "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+     "link": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
+     "source": "Decrypt",
+     "time": "2026-12-11T10:01:56+00:00",
      "s": 0
     },
     {
-     "title": "Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX",
-     "link": "https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239",
-     "source": "The Block",
-     "time": "2026-12-10T16:58:31+00:00",
+     "title": "Bitcoin Long Term Holders Are Moving More BTC to Binance Than in 2024",
+     "link": "https://bitcoinist.com/bitcoin-long-term-holder-binance-inflows/",
+     "source": "Bitcoinist",
+     "time": "2026-12-11T08:04:18+00:00",
      "s": 0
     },
     {
-     "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-     "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
+     "link": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
-     "time": "2026-12-10T16:45:07+00:00",
+     "time": "2026-12-11T07:58:36+00:00",
      "s": -1
-    },
-    {
-     "title": "Bitcoin Price Recovery: Nearly $6 Billion Hits Crypto Exchanges",
-     "link": "https://bitcoinist.com/bitcoin-price-recovery-stablecoin-inflows/",
-     "source": "Bitcoinist",
-     "time": "2026-12-10T16:23:53+00:00",
-     "s": 1
     }
    ]
   },
@@ -131,17 +131,17 @@
    "count": 5,
    "items": [
     {
+     "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
+     "link": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+     "source": "The Block",
+     "time": "2026-12-11T11:45:59+00:00",
+     "s": 0
+    },
+    {
      "title": "Ethereum weighs greater power for large validators to counter quantum threats",
      "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-10T20:52:35+00:00",
-     "s": 0
-    },
-    {
-     "title": "Nearly 1 in 10 Ethereum transactions waited long enough for a modeled quantum attack",
-     "link": "https://cryptoslate.com/nearly-1-in-10-ethereum-transactions-waited-long-enough-for-a-modeled-quantum-attack/",
-     "source": "CryptoSlate",
-     "time": "2026-12-10T19:50:25+00:00",
      "s": 0
     },
     {
@@ -188,16 +188,16 @@
    "items": []
   },
   "XRP": {
-   "pos": 1,
-   "neg": 0,
+   "pos": 0,
+   "neg": 1,
    "count": 2,
    "items": [
     {
-     "title": "XRP Ledger adds 47 tokenized stocks and funds that investors can trade without buying XRP",
-     "link": "https://cryptoslate.com/xrp-ledger-adds-47-tokenized-stocks-and-funds-that-investors-can-trade-without-buying-xrp/",
-     "source": "CryptoSlate",
-     "time": "2026-12-10T23:20:48+00:00",
-     "s": 1
+     "title": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
+     "link": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+     "source": "The Block",
+     "time": "2026-12-11T09:01:13+00:00",
+     "s": -1
     },
     {
      "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
