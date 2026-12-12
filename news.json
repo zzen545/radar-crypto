@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11T17:25:55.860004+00:00",
+ "updated": "2026-12-12T08:54:22.734370+00:00",
  "window_hours": 48,
- "headlines": 92,
+ "headlines": 86,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,10 +14,73 @@
  },
  "coins": {
   "BTC": {
-   "pos": 5,
-   "neg": 15,
-   "count": 39,
+   "pos": 8,
+   "neg": 13,
+   "count": 40,
    "items": [
+    {
+     "title": "Bitcoin holders sent 99,000 BTC to exchanges as ETFs bled billions, so who was buying?",
+     "link": "https://cryptoslate.com/bitcoin-99000-btc-exchange-inflows-etf-outflows-buyers/",
+     "source": "CryptoSlate",
+     "time": "2026-12-12T08:30:52+00:00",
+     "s": 1
+    },
+    {
+     "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
+     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
+     "source": "The Block",
+     "time": "2026-12-12T05:40:00+00:00",
+     "s": -1
+    },
+    {
+     "title": "The Fed can make Bitcoin trades cheaper to finance without cutting interest rates",
+     "link": "https://cryptoslate.com/the-fed-can-make-bitcoin-trades-cheaper-to-finance-without-cutting-interest-rates/",
+     "source": "CryptoSlate",
+     "time": "2026-12-12T03:30:58+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back",
+     "link": "https://cryptoslate.com/bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back/",
+     "source": "CryptoSlate",
+     "time": "2026-12-12T01:50:03+00:00",
+     "s": 1
+    },
+    {
+     "title": "A Dec. 31 rule change in the US Treasury market could reshape Bitcoin trading",
+     "link": "https://cryptoslate.com/a-dec-31-rule-change-in-the-us-treasury-market-could-reshape-bitcoin-trading/",
+     "source": "CryptoSlate",
+     "time": "2026-12-11T23:30:24+00:00",
+     "s": 0
+    },
+    {
+     "title": "90 million Americans could gain a new route to Bitcoin through their retirement savings",
+     "link": "https://cryptoslate.com/90-million-americans-could-gain-a-new-route-to-bitcoin-through-their-retirement-savings/",
+     "source": "CryptoSlate",
+     "time": "2026-12-11T21:00:51+00:00",
+     "s": 1
+    },
+    {
+     "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
+     "source": "The Block",
+     "time": "2026-12-11T18:39:21+00:00",
+     "s": 0
+    },
+    {
+     "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+     "link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+     "source": "The Block",
+     "time": "2026-12-11T17:51:22+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+     "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-11T17:43:44+00:00",
+     "s": 0
+    },
     {
      "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
      "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -40,13 +103,6 @@
      "s": 0
     },
     {
-     "title": "Bitcoin may have a $6 billion quantum blind spot hiding on another blockchain",
-     "link": "https://cryptoslate.com/bitcoin-may-have-a-6-billion-quantum-blind-spot-hiding-on-another-blockchain/",
-     "source": "CryptoSlate",
-     "time": "2026-12-11T15:50:53+00:00",
-     "s": 0
-    },
-    {
      "title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
      "link": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
      "source": "The Block",
@@ -61,74 +117,18 @@
      "s": -1
     },
     {
-     "title": "How Bitcoin traders can get liquidated even when their bets break even",
-     "link": "https://cryptoslate.com/how-bitcoin-traders-can-get-liquidated-even-when-their-bets-break-even/",
-     "source": "CryptoSlate",
-     "time": "2026-12-11T14:50:02+00:00",
-     "s": -1
-    },
-    {
-     "title": "Reusing a ‘bc1p’ Bitcoin Taproot address on an older Ledger could put the whole account at risk",
-     "link": "https://cryptoslate.com/reusing-a-bc1p-bitcoin-taproot-address-on-an-older-ledger-could-put-the-whole-account-at-risk/",
-     "source": "CryptoSlate",
-     "time": "2026-12-11T13:50:55+00:00",
-     "s": -1
-    },
-    {
      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
      "link": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
      "source": "The Block",
      "time": "2026-12-11T13:14:57+00:00",
      "s": 0
-    },
-    {
-     "title": "Bitcoin ETFs Recover 18% of Their 95,000 BTC Holdings Decline",
-     "link": "https://bitcoinist.com/bitcoin-etfs-17000-btc-recovery/",
-     "source": "Bitcoinist",
-     "time": "2026-12-11T12:40:15+00:00",
-     "s": 1
-    },
-    {
-     "title": "Ledger says Bitcoin Taproot flaw was patched in November",
-     "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-11T11:52:08+00:00",
-     "s": 0
-    },
-    {
-     "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
-     "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
-     "source": "Decrypt",
-     "time": "2026-12-11T11:35:15+00:00",
-     "s": -1
-    },
-    {
-     "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
-     "link": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
-     "source": "Decrypt",
-     "time": "2026-12-11T10:01:56+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin Long Term Holders Are Moving More BTC to Binance Than in 2024",
-     "link": "https://bitcoinist.com/bitcoin-long-term-holder-binance-inflows/",
-     "source": "Bitcoinist",
-     "time": "2026-12-11T08:04:18+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
-     "link": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-11T07:58:36+00:00",
-     "s": -1
     }
    ]
   },
   "ETH": {
-   "pos": 2,
+   "pos": 1,
    "neg": 0,
-   "count": 5,
+   "count": 4,
    "items": [
     {
      "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
@@ -157,29 +157,14 @@
      "source": "Cointelegraph",
      "time": "2026-12-10T13:20:33+00:00",
      "s": 0
-    },
-    {
-     "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-     "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
-     "source": "Decrypt",
-     "time": "2026-12-09T20:46:04+00:00",
-     "s": 1
     }
    ]
   },
   "SOL": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
-   "items": [
-    {
-     "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
-     "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
-     "source": "Decrypt",
-     "time": "2026-12-09T19:46:03+00:00",
-     "s": 0
-    }
-   ]
+   "count": 0,
+   "items": []
   },
   "BNB": {
    "pos": 0,
@@ -188,23 +173,23 @@
    "items": []
   },
   "XRP": {
-   "pos": 0,
+   "pos": 1,
    "neg": 1,
    "count": 2,
    "items": [
+    {
+     "title": "XRP borrowing costs could rise even if demand for new loans stops growing",
+     "link": "https://cryptoslate.com/xrp-borrowing-costs-could-rise-even-if-demand-for-new-loans-stops-growing/",
+     "source": "CryptoSlate",
+     "time": "2026-12-12T00:40:40+00:00",
+     "s": 1
+    },
     {
      "title": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
      "link": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
      "source": "The Block",
      "time": "2026-12-11T09:01:13+00:00",
      "s": -1
-    },
-    {
-     "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
-     "link": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
-     "source": "Decrypt",
-     "time": "2026-12-09T19:28:03+00:00",
-     "s": 0
     }
    ]
   },
@@ -223,8 +208,16 @@
   "HYPE": {
    "pos": 0,
    "neg": 0,
-   "count": 0,
-   "items": []
+   "count": 1,
+   "items": [
+    {
+     "title": "Hyperliquid helped create a $1 trillion market that Binance is now dominating",
+     "link": "https://cryptoslate.com/hyperliquid-helped-create-a-1-trillion-market-that-binance-is-now-dominating/",
+     "source": "CryptoSlate",
+     "time": "2026-12-11T18:20:07+00:00",
+     "s": 0
+    }
+   ]
   },
   "ASTER": {
    "pos": 0,
