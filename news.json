@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T00:47:12.800605+00:00",
+ "updated": "2026-12-13T14:00:35.802773+00:00",
  "window_hours": 48,
- "headlines": 58,
+ "headlines": 40,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,10 +14,52 @@
  },
  "coins": {
   "BTC": {
-   "pos": 6,
-   "neg": 13,
-   "count": 29,
+   "pos": 3,
+   "neg": 9,
+   "count": 20,
    "items": [
+    {
+     "title": "How a Bitcoin ETF can record an inflow without a new market purchase",
+     "link": "https://cryptoslate.com/how-a-bitcoin-etf-can-record-an-inflow-without-a-new-market-purchase/",
+     "source": "CryptoSlate",
+     "time": "2026-12-13T13:15:39+00:00",
+     "s": 1
+    },
+    {
+     "title": "Testing a used Bitcoin mining rig can now cost more than the machine’s wholesale price",
+     "link": "https://cryptoslate.com/bitcoin-mining-rigs-electricity-costs/",
+     "source": "CryptoSlate",
+     "time": "2026-12-13T08:30:56+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin Long Liquidations Near $10 Billion. How Much Worse Can It Get?",
+     "link": "https://bitcoinist.com/bitcoin-long-liquidations-q4-2026/",
+     "source": "Bitcoinist",
+     "time": "2026-12-13T03:58:13+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin Spot Demand Hits 500,000 BTC. Why Is Price Still Below $50K?",
+     "link": "https://bitcoinist.com/bitcoin-spot-demand-500000-btc-price-recovery/",
+     "source": "Bitcoinist",
+     "time": "2026-12-13T03:37:13+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin Leverage Ratio on Binance Hits 4 Year Low: Is the Worst Over?",
+     "link": "https://bitcoinist.com/bitcoin-leverage-ratio-binance-four-year-low/",
+     "source": "Bitcoinist",
+     "time": "2026-12-13T02:25:52+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin Bears Take a Hit: Nearly 8,000 BTC in Shorts Liquidated on Binance",
+     "link": "https://bitcoinist.com/bitcoin-short-liquidations-binance/",
+     "source": "Bitcoinist",
+     "time": "2026-12-13T01:48:42+00:00",
+     "s": -1
+    },
     {
      "title": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million",
      "link": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
@@ -54,20 +96,6 @@
      "s": 1
     },
     {
-     "title": "Two Bitcoin Lightning updates fix flaws that could put pending payments at risk of theft",
-     "link": "https://cryptoslate.com/two-bitcoin-lightning-updates-fix-flaws-that-could-put-pending-payments-at-risk-of-theft/",
-     "source": "CryptoSlate",
-     "time": "2026-12-12T14:30:29+00:00",
-     "s": -1
-    },
-    {
-     "title": "How a Bitcoin income ETF lost 23% in November even after paying investors",
-     "link": "https://cryptoslate.com/how-a-bitcoin-income-etf-lost-23-in-november-even-after-paying-investors/",
-     "source": "CryptoSlate",
-     "time": "2026-12-12T13:00:26+00:00",
-     "s": 1
-    },
-    {
      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
      "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
@@ -94,41 +122,13 @@
      "source": "The Block",
      "time": "2026-12-11T17:51:22+00:00",
      "s": 0
-    },
-    {
-     "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-     "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-11T17:43:44+00:00",
-     "s": 0
-    },
-    {
-     "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-     "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-11T17:05:44+00:00",
-     "s": 1
-    },
-    {
-     "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
-     "source": "The Block",
-     "time": "2026-12-11T17:00:11+00:00",
-     "s": -1
-    },
-    {
-     "title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
-     "link": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
-     "source": "The Block",
-     "time": "2026-12-11T15:39:24+00:00",
-     "s": -1
     }
    ]
   },
   "ETH": {
    "pos": 0,
    "neg": 0,
-   "count": 2,
+   "count": 1,
    "items": [
     {
      "title": "Ethereum’s quantum proposal could leave smaller validators without a vote on transaction finality",
@@ -136,21 +136,21 @@
      "source": "CryptoSlate",
      "time": "2026-12-12T22:10:42+00:00",
      "s": 0
-    },
-    {
-     "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
-     "link": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
-     "source": "The Block",
-     "time": "2026-12-11T11:45:59+00:00",
-     "s": 0
     }
    ]
   },
   "SOL": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
+   "count": 2,
    "items": [
+    {
+     "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+     "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-13T07:07:00+00:00",
+     "s": 0
+    },
     {
      "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
      "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
@@ -168,15 +168,15 @@
   },
   "XRP": {
    "pos": 0,
-   "neg": 1,
+   "neg": 0,
    "count": 1,
    "items": [
     {
-     "title": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
-     "link": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
-     "source": "The Block",
-     "time": "2026-12-11T09:01:13+00:00",
-     "s": -1
+     "title": "XRP Ledger came days away from activating lending software that could double-charge borrowers",
+     "link": "https://cryptoslate.com/xrp-ledger-lending-validator-vote/",
+     "source": "CryptoSlate",
+     "time": "2026-12-13T11:30:00+00:00",
+     "s": 0
     }
    ]
   },
