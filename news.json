@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T08:54:22.734370+00:00",
+ "updated": "2026-12-13T00:47:12.800605+00:00",
  "window_hours": 48,
- "headlines": 86,
+ "headlines": 58,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,16 +14,65 @@
  },
  "coins": {
   "BTC": {
-   "pos": 8,
+   "pos": 6,
    "neg": 13,
-   "count": 40,
+   "count": 29,
    "items": [
     {
-     "title": "Bitcoin holders sent 99,000 BTC to exchanges as ETFs bled billions, so who was buying?",
-     "link": "https://cryptoslate.com/bitcoin-99000-btc-exchange-inflows-etf-outflows-buyers/",
+     "title": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million",
+     "link": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
      "source": "CryptoSlate",
-     "time": "2026-12-12T08:30:52+00:00",
+     "time": "2026-12-12T23:10:21+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+     "source": "The Block",
+     "time": "2026-12-12T21:12:07+00:00",
+     "s": 0
+    },
+    {
+     "title": "A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet",
+     "link": "https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/",
+     "source": "CryptoSlate",
+     "time": "2026-12-12T21:10:11+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+     "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+     "source": "The Block",
+     "time": "2026-12-12T19:01:02+00:00",
+     "s": -1
+    },
+    {
+     "title": "Why one day lasts 72 hours for the new 3x Bitcoin ETF",
+     "link": "https://cryptoslate.com/why-one-day-lasts-72-hours-for-the-new-3x-bitcoin-etf/",
+     "source": "CryptoSlate",
+     "time": "2026-12-12T16:00:32+00:00",
      "s": 1
+    },
+    {
+     "title": "Two Bitcoin Lightning updates fix flaws that could put pending payments at risk of theft",
+     "link": "https://cryptoslate.com/two-bitcoin-lightning-updates-fix-flaws-that-could-put-pending-payments-at-risk-of-theft/",
+     "source": "CryptoSlate",
+     "time": "2026-12-12T14:30:29+00:00",
+     "s": -1
+    },
+    {
+     "title": "How a Bitcoin income ETF lost 23% in November even after paying investors",
+     "link": "https://cryptoslate.com/how-a-bitcoin-income-etf-lost-23-in-november-even-after-paying-investors/",
+     "source": "CryptoSlate",
+     "time": "2026-12-12T13:00:26+00:00",
+     "s": 1
+    },
+    {
+     "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+     "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-12T09:13:00+00:00",
+     "s": -1
     },
     {
      "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
@@ -31,34 +80,6 @@
      "source": "The Block",
      "time": "2026-12-12T05:40:00+00:00",
      "s": -1
-    },
-    {
-     "title": "The Fed can make Bitcoin trades cheaper to finance without cutting interest rates",
-     "link": "https://cryptoslate.com/the-fed-can-make-bitcoin-trades-cheaper-to-finance-without-cutting-interest-rates/",
-     "source": "CryptoSlate",
-     "time": "2026-12-12T03:30:58+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back",
-     "link": "https://cryptoslate.com/bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back/",
-     "source": "CryptoSlate",
-     "time": "2026-12-12T01:50:03+00:00",
-     "s": 1
-    },
-    {
-     "title": "A Dec. 31 rule change in the US Treasury market could reshape Bitcoin trading",
-     "link": "https://cryptoslate.com/a-dec-31-rule-change-in-the-us-treasury-market-could-reshape-bitcoin-trading/",
-     "source": "CryptoSlate",
-     "time": "2026-12-11T23:30:24+00:00",
-     "s": 0
-    },
-    {
-     "title": "90 million Americans could gain a new route to Bitcoin through their retirement savings",
-     "link": "https://cryptoslate.com/90-million-americans-could-gain-a-new-route-to-bitcoin-through-their-retirement-savings/",
-     "source": "CryptoSlate",
-     "time": "2026-12-11T21:00:51+00:00",
-     "s": 1
     },
     {
      "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
@@ -96,66 +117,31 @@
      "s": -1
     },
     {
-     "title": "Bitcoin ETFs were built to track its price but could end up shaping its future",
-     "link": "https://cryptoslate.com/bitcoin-etfs-were-built-to-track-its-price-but-could-end-up-shaping-its-future/",
-     "source": "CryptoSlate",
-     "time": "2026-12-11T17:00:01+00:00",
-     "s": 0
-    },
-    {
      "title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
      "link": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
      "source": "The Block",
      "time": "2026-12-11T15:39:24+00:00",
      "s": -1
-    },
-    {
-     "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-     "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
-     "source": "Decrypt",
-     "time": "2026-12-11T15:03:37+00:00",
-     "s": -1
-    },
-    {
-     "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
-     "link": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
-     "source": "The Block",
-     "time": "2026-12-11T13:14:57+00:00",
-     "s": 0
     }
    ]
   },
   "ETH": {
-   "pos": 1,
+   "pos": 0,
    "neg": 0,
-   "count": 4,
+   "count": 2,
    "items": [
+    {
+     "title": "Ethereum’s quantum proposal could leave smaller validators without a vote on transaction finality",
+     "link": "https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/",
+     "source": "CryptoSlate",
+     "time": "2026-12-12T22:10:42+00:00",
+     "s": 0
+    },
     {
      "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
      "link": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
      "source": "The Block",
      "time": "2026-12-11T11:45:59+00:00",
-     "s": 0
-    },
-    {
-     "title": "Ethereum weighs greater power for large validators to counter quantum threats",
-     "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-10T20:52:35+00:00",
-     "s": 0
-    },
-    {
-     "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
-     "source": "The Block",
-     "time": "2026-12-10T18:41:19+00:00",
-     "s": 1
-    },
-    {
-     "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
-     "link": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-10T13:20:33+00:00",
      "s": 0
     }
    ]
@@ -163,8 +149,16 @@
   "SOL": {
    "pos": 0,
    "neg": 0,
-   "count": 0,
-   "items": []
+   "count": 1,
+   "items": [
+    {
+     "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+     "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+     "source": "The Block",
+     "time": "2026-12-12T16:12:33+00:00",
+     "s": 0
+    }
+   ]
   },
   "BNB": {
    "pos": 0,
@@ -173,17 +167,10 @@
    "items": []
   },
   "XRP": {
-   "pos": 1,
+   "pos": 0,
    "neg": 1,
-   "count": 2,
+   "count": 1,
    "items": [
-    {
-     "title": "XRP borrowing costs could rise even if demand for new loans stops growing",
-     "link": "https://cryptoslate.com/xrp-borrowing-costs-could-rise-even-if-demand-for-new-loans-stops-growing/",
-     "source": "CryptoSlate",
-     "time": "2026-12-12T00:40:40+00:00",
-     "s": 1
-    },
     {
      "title": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
      "link": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
@@ -211,10 +198,10 @@
    "count": 1,
    "items": [
     {
-     "title": "Hyperliquid helped create a $1 trillion market that Binance is now dominating",
-     "link": "https://cryptoslate.com/hyperliquid-helped-create-a-1-trillion-market-that-binance-is-now-dominating/",
+     "title": "Hyperliquid’s entry into crypto ETFs reveals who decides which tokens investors own",
+     "link": "https://cryptoslate.com/hype-hashdex-franklin-crypto-etf/",
      "source": "CryptoSlate",
-     "time": "2026-12-11T18:20:07+00:00",
+     "time": "2026-12-12T20:10:50+00:00",
      "s": 0
     }
    ]
