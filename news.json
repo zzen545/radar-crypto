@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T16:54:28.788416+00:00",
+ "updated": "2026-12-16T07:49:58.852574+00:00",
  "window_hours": 48,
- "headlines": 86,
+ "headlines": 96,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -15,9 +15,72 @@
  "coins": {
   "BTC": {
    "pos": 7,
-   "neg": 3,
-   "count": 28,
+   "neg": 6,
+   "count": 26,
    "items": [
+    {
+     "title": "Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more",
+     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
+     "source": "The Block",
+     "time": "2026-12-16T05:40:00+00:00",
+     "s": -1
+    },
+    {
+     "title": "Peter Schiff Predicts Bitcoin Price Crash to $25,000 Before 2027",
+     "link": "https://bitcoinist.com/peter-schiff-bitcoin-price-25000/",
+     "source": "Bitcoinist",
+     "time": "2026-12-16T05:18:19+00:00",
+     "s": -1
+    },
+    {
+     "title": "Kraken warns liquidation alerts for its new Bitcoin loans may come too late",
+     "link": "https://cryptoslate.com/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late/",
+     "source": "CryptoSlate",
+     "time": "2026-12-16T01:50:10+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+     "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-15T22:02:20+00:00",
+     "s": 1
+    },
+    {
+     "title": "A $38,000 Bitcoin price could leave Strive’s common shareholders without residual asset backing",
+     "link": "https://cryptoslate.com/a-38000-bitcoin-price-could-leave-strives-common-shareholders-without-residual-asset-backing/",
+     "source": "CryptoSlate",
+     "time": "2026-12-15T18:20:54+00:00",
+     "s": 0
+    },
+    {
+     "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+     "link": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
+     "source": "Decrypt",
+     "time": "2026-12-15T18:16:03+00:00",
+     "s": 1
+    },
+    {
+     "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+     "link": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-15T18:03:32+00:00",
+     "s": -1
+    },
+    {
+     "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+     "link": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
+     "source": "Decrypt",
+     "time": "2026-12-15T17:29:27+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
+     "link": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
+     "source": "Decrypt",
+     "time": "2026-12-15T17:15:36+00:00",
+     "s": 0
+    },
     {
      "title": "Bitcoin Supply in Loss Hits a Record 12.25 Million BTC After Rally Fails",
      "link": "https://bitcoinist.com/bitcoin-supply-in-loss-record/",
@@ -40,13 +103,6 @@
      "s": 0
     },
     {
-     "title": "Bitcoin fell below $44,000 while Nasdaq’s options on BlackRock’s Bitcoin ETF were closed",
-     "link": "https://cryptoslate.com/bitcoin-fell-below-44000-while-nasdaqs-ibit-options-were-closed/",
-     "source": "CryptoSlate",
-     "time": "2026-12-15T15:00:10+00:00",
-     "s": 0
-    },
-    {
      "title": "Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem",
      "link": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
      "source": "The Block",
@@ -61,75 +117,54 @@
      "s": 0
     },
     {
-     "title": "Bitcoin crashes below $45,000 as Hyperliquid whales bet on further downside",
-     "link": "https://cryptoslate.com/bitcoin-crashes-below-45000-as-hyperliquid-whales-bet-on-further-downside/",
-     "source": "CryptoSlate",
-     "time": "2026-12-15T12:50:06+00:00",
-     "s": -1
-    },
-    {
      "title": "Bitcoin Price Is Down Nearly 50% in a Year. What Went Wrong?",
      "link": "https://bitcoinist.com/bitcoin-price-crash-one-year/",
      "source": "Bitcoinist",
      "time": "2026-12-15T12:15:55+00:00",
      "s": 0
-    },
-    {
-     "title": "Bitcoin’s quantum migration has a 1.7 million BTC problem",
-     "link": "https://cryptoslate.com/bitcoins-quantum-migration-has-a-1-7-million-btc-problem/",
-     "source": "CryptoSlate",
-     "time": "2026-12-15T11:30:48+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-     "link": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
-     "source": "Decrypt",
-     "time": "2026-12-15T10:40:27+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting",
-     "link": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
-     "source": "The Block",
-     "time": "2026-12-15T08:38:32+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
-     "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-15T07:49:13+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin Price Recovery: Is 12 Days Enough After a 30% Crash?",
-     "link": "https://bitcoinist.com/bitcoin-price-recovery-after-crash/",
-     "source": "Bitcoinist",
-     "time": "2026-12-15T05:20:44+00:00",
-     "s": 0
-    },
-    {
-     "title": "Jack Mallers opposes freezing Satoshi’s bitcoin, dormant BTC whale moves $186 million, and more",
-     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359",
-     "source": "The Block",
-     "time": "2026-12-15T05:11:00+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin home miners could bypass mining pools with a new proposal",
-     "link": "https://cryptoslate.com/bitcoin-home-miners-could-bypass-mining-pools-with-a-new-proposal/",
-     "source": "CryptoSlate",
-     "time": "2026-12-15T03:10:25+00:00",
-     "s": 0
     }
    ]
   },
   "ETH": {
-   "pos": 2,
-   "neg": 1,
-   "count": 7,
+   "pos": 3,
+   "neg": 2,
+   "count": 11,
    "items": [
+    {
+     "title": "Stablecoin Adoption: Ethereum Activity Holds Up Despite a 41% Drop in Circulation",
+     "link": "https://bitcoinist.com/stablecoin-adoption-ethereum-activity/",
+     "source": "Bitcoinist",
+     "time": "2026-12-16T05:45:18+00:00",
+     "s": 0
+    },
+    {
+     "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
+     "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-16T01:55:33+00:00",
+     "s": -1
+    },
+    {
+     "title": "Ethereum faces a potential $2 billion supply overhang as staking withdrawals surge nearly 40-fold",
+     "link": "https://cryptoslate.com/ethereum-faces-a-potential-2-billion-supply-overhang-as-staking-withdrawals-surge-nearly-40-fold/",
+     "source": "CryptoSlate",
+     "time": "2026-12-15T19:40:16+00:00",
+     "s": 1
+    },
+    {
+     "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+     "link": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-15T19:10:43+00:00",
+     "s": 0
+    },
+    {
+     "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+     "link": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
+     "source": "Decrypt",
+     "time": "2026-12-15T17:29:27+00:00",
+     "s": 0
+    },
     {
      "title": "RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum",
      "link": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
@@ -159,13 +194,6 @@
      "s": 1
     },
     {
-     "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
-     "link": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
-     "source": "The Block",
-     "time": "2026-12-15T07:20:59+00:00",
-     "s": 0
-    },
-    {
      "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
      "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
@@ -184,23 +212,8 @@
   "SOL": {
    "pos": 0,
    "neg": 0,
-   "count": 2,
-   "items": [
-    {
-     "title": "Solana takes another major step toward quantum resistance ahead of its March 2027 deadline",
-     "link": "https://cryptoslate.com/solana-takes-another-major-step-toward-quantum-resistance-ahead-of-its-march-2027-deadline/",
-     "source": "CryptoSlate",
-     "time": "2026-12-15T14:00:49+00:00",
-     "s": 0
-    },
-    {
-     "title": "Is Solana a Good Investment at $57? A Major Inflation Cut Is Coming",
-     "link": "https://bitcoinist.com/is-solana-a-good-investment/",
-     "source": "Bitcoinist",
-     "time": "2026-12-14T10:44:33+00:00",
-     "s": 0
-    }
-   ]
+   "count": 0,
+   "items": []
   },
   "BNB": {
    "pos": 1,
@@ -217,10 +230,18 @@
    ]
   },
   "XRP": {
-   "pos": 0,
+   "pos": 1,
    "neg": 0,
-   "count": 0,
-   "items": []
+   "count": 1,
+   "items": [
+    {
+     "title": "Nearly 20 million XRP left Franklin Templeton’s ETF holdings and their destination remains unclear",
+     "link": "https://cryptoslate.com/nearly-20-million-xrp-left-franklin-templetons-etf-holdings-and-their-destination-remains-unclear/",
+     "source": "CryptoSlate",
+     "time": "2026-12-15T23:30:28+00:00",
+     "s": 1
+    }
+   ]
   },
   "DOGE": {
    "pos": 0,
@@ -230,31 +251,15 @@
   },
   "TAO": {
    "pos": 0,
-   "neg": 1,
-   "count": 1,
-   "items": [
-    {
-     "title": "Bittensor’s answer to quantum computing creates a new centralization risk for TAO holders",
-     "link": "https://cryptoslate.com/bittensors-answer-to-quantum-computing-creates-a-new-centralization-risk-for-tao-holders/",
-     "source": "CryptoSlate",
-     "time": "2026-12-15T07:30:57+00:00",
-     "s": -1
-    }
-   ]
+   "neg": 0,
+   "count": 0,
+   "items": []
   },
   "HYPE": {
    "pos": 0,
-   "neg": 1,
-   "count": 1,
-   "items": [
-    {
-     "title": "Bitcoin crashes below $45,000 as Hyperliquid whales bet on further downside",
-     "link": "https://cryptoslate.com/bitcoin-crashes-below-45000-as-hyperliquid-whales-bet-on-further-downside/",
-     "source": "CryptoSlate",
-     "time": "2026-12-15T12:50:06+00:00",
-     "s": -1
-    }
-   ]
+   "neg": 0,
+   "count": 0,
+   "items": []
   },
   "ASTER": {
    "pos": 0,
