@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T18:46:55.450601+00:00",
+ "updated": "2026-12-17T22:37:47.634637+00:00",
  "window_hours": 48,
- "headlines": 84,
+ "headlines": 83,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,10 +14,24 @@
  },
  "coins": {
   "BTC": {
-   "pos": 3,
-   "neg": 7,
-   "count": 25,
+   "pos": 2,
+   "neg": 9,
+   "count": 26,
    "items": [
+    {
+     "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
+     "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
+     "source": "The Block",
+     "time": "2026-12-17T20:22:00+00:00",
+     "s": -1
+    },
+    {
+     "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+     "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+     "source": "Decrypt",
+     "time": "2026-12-17T20:05:41+00:00",
+     "s": -1
+    },
     {
      "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
      "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
@@ -108,20 +122,6 @@
      "source": "Cointelegraph",
      "time": "2026-12-17T08:17:35+00:00",
      "s": 1
-    },
-    {
-     "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
-     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
-     "source": "The Block",
-     "time": "2026-12-17T04:35:00+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-     "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-16T21:44:46+00:00",
-     "s": 0
     }
    ]
   },
@@ -130,6 +130,13 @@
    "neg": 3,
    "count": 6,
    "items": [
+    {
+     "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+     "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-17T20:05:06+00:00",
+     "s": -1
+    },
     {
      "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
@@ -164,21 +171,21 @@
      "source": "Bitcoinist",
      "time": "2026-12-16T11:00:18+00:00",
      "s": -1
-    },
-    {
-     "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-     "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-16T01:55:33+00:00",
-     "s": -1
     }
    ]
   },
   "SOL": {
    "pos": 0,
-   "neg": 0,
-   "count": 3,
+   "neg": 1,
+   "count": 4,
    "items": [
+    {
+     "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+     "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-17T20:05:06+00:00",
+     "s": -1
+    },
     {
      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
      "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -211,8 +218,15 @@
   "XRP": {
    "pos": 0,
    "neg": 1,
-   "count": 1,
+   "count": 2,
    "items": [
+    {
+     "title": "Ripple released 3.6 billion XRP during one of the token’s toughest years",
+     "link": "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/",
+     "source": "CryptoSlate",
+     "time": "2026-12-17T19:00:10+00:00",
+     "s": 0
+    },
     {
      "title": "XRP Price Plunges 22.5%: Is Binance’s Selling Pressure Finally Easing?",
      "link": "https://bitcoinist.com/xrp-price-binance-deposit-gap/",
@@ -261,16 +275,8 @@
   "XAU": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
-   "items": [
-    {
-     "title": "Coinbase brings BlackRock’s stock, gold and Treasury ETFs to a market that never closes",
-     "link": "https://cryptoslate.com/coinbase-brings-blackrocks-stock-gold-and-treasury-etfs-to-a-market-that-never-closes/",
-     "source": "CryptoSlate",
-     "time": "2026-12-17T09:30:26+00:00",
-     "s": 0
-    }
-   ]
+   "count": 0,
+   "items": []
   }
  }
 }
