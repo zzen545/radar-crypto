@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T18:33:57.867911+00:00",
+ "updated": "2026-12-17T00:41:38.902555+00:00",
  "window_hours": 48,
- "headlines": 91,
+ "headlines": 90,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -15,9 +15,44 @@
  "coins": {
   "BTC": {
    "pos": 5,
-   "neg": 9,
-   "count": 26,
+   "neg": 8,
+   "count": 28,
    "items": [
+    {
+     "title": "BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs’ $809 million rebound",
+     "link": "https://cryptoslate.com/blackrock-and-fidelity-wipe-out-nearly-all-of-bitcoin-etfs-809-million-rebound/",
+     "source": "CryptoSlate",
+     "time": "2026-12-16T22:30:22+00:00",
+     "s": 1
+    },
+    {
+     "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+     "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-16T21:44:46+00:00",
+     "s": 0
+    },
+    {
+     "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+     "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+     "source": "Decrypt",
+     "time": "2026-12-16T20:36:03+00:00",
+     "s": 0
+    },
+    {
+     "title": "Nearly $6.5 million in Bitcoin exposed by signing errors the network could not detect",
+     "link": "https://cryptoslate.com/nearly-6-5-million-in-bitcoin-exposed-by-signing-errors-the-network-could-not-detect/",
+     "source": "CryptoSlate",
+     "time": "2026-12-16T19:40:22+00:00",
+     "s": 0
+    },
+    {
+     "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+     "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-16T18:54:11+00:00",
+     "s": 0
+    },
     {
      "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
      "link": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
@@ -82,53 +117,18 @@
      "s": 0
     },
     {
-     "title": "Core Lightning urges Bitcoin operators to upgrade but its newest release comes with a catch",
-     "link": "https://cryptoslate.com/core-lightning-urges-bitcoin-operators-to-upgrade-but-its-newest-release-comes-with-a-catch/",
-     "source": "CryptoSlate",
-     "time": "2026-12-16T11:10:20+00:00",
-     "s": 1
-    },
-    {
      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
      "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-16T10:05:34+00:00",
      "s": 0
-    },
-    {
-     "title": "Bitcoin got lower inflation and falling Treasury yields but buyers are still missing",
-     "link": "https://cryptoslate.com/bitcoin-got-lower-inflation-and-falling-treasury-yields-but-buyers-are-still-missing/",
-     "source": "CryptoSlate",
-     "time": "2026-12-16T10:00:09+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-     "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-16T08:43:09+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more",
-     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
-     "source": "The Block",
-     "time": "2026-12-16T05:40:00+00:00",
-     "s": -1
-    },
-    {
-     "title": "Peter Schiff Predicts Bitcoin Price Crash to $25,000 Before 2027",
-     "link": "https://bitcoinist.com/peter-schiff-bitcoin-price-25000/",
-     "source": "Bitcoinist",
-     "time": "2026-12-16T05:18:19+00:00",
-     "s": -1
     }
    ]
   },
   "ETH": {
-   "pos": 2,
+   "pos": 0,
    "neg": 2,
-   "count": 11,
+   "count": 8,
    "items": [
     {
      "title": "Tether overtakes Ethereum even as USDT shrinks",
@@ -143,13 +143,6 @@
      "source": "Cointelegraph",
      "time": "2026-12-16T13:15:00+00:00",
      "s": 0
-    },
-    {
-     "title": "Ethereum’s quantum upgrade could undermine one of the biggest conveniences of crypto payments",
-     "link": "https://cryptoslate.com/ethereums-quantum-upgrade-could-undermine-one-of-the-biggest-conveniences-of-crypto-payments/",
-     "source": "CryptoSlate",
-     "time": "2026-12-16T12:30:13+00:00",
-     "s": 1
     },
     {
      "title": "Ethereum Whale Hit by $300M in Liquidations, Still Owes $115M",
@@ -192,20 +185,6 @@
      "source": "Decrypt",
      "time": "2026-12-15T11:50:46+00:00",
      "s": 0
-    },
-    {
-     "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
-     "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-15T05:38:11+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
-     "link": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
-     "source": "Decrypt",
-     "time": "2026-12-14T19:36:04+00:00",
-     "s": 1
     }
    ]
   },
