@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T13:55:16.019884+00:00",
+ "updated": "2026-12-17T18:46:55.450601+00:00",
  "window_hours": 48,
- "headlines": 86,
+ "headlines": 84,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,10 +14,73 @@
  },
  "coins": {
   "BTC": {
-   "pos": 4,
-   "neg": 5,
+   "pos": 3,
+   "neg": 7,
    "count": 25,
    "items": [
+    {
+     "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+     "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+     "source": "Decrypt",
+     "time": "2026-12-17T18:01:58+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+     "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-17T17:35:38+00:00",
+     "s": 1
+    },
+    {
+     "title": "Bitcoin Price Reclaims $45,000 After $500M Liquidation Wave",
+     "link": "https://bitcoinist.com/bitcoin-price-500m-liquidation-wave/",
+     "source": "Bitcoinist",
+     "time": "2026-12-17T17:05:22+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
+     "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
+     "source": "The Block",
+     "time": "2026-12-17T17:00:00+00:00",
+     "s": -1
+    },
+    {
+     "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+     "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+     "source": "Decrypt",
+     "time": "2026-12-17T16:26:58+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
+     "link": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
+     "source": "The Block",
+     "time": "2026-12-17T16:20:22+00:00",
+     "s": 0
+    },
+    {
+     "title": "CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT",
+     "link": "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953",
+     "source": "The Block",
+     "time": "2026-12-17T16:01:35+00:00",
+     "s": 0
+    },
+    {
+     "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+     "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
+     "source": "Decrypt",
+     "time": "2026-12-17T15:27:34+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin deposits at a loss rose on Binance as 29,077 BTC left exchanges on net",
+     "link": "https://cryptoslate.com/bitcoin-deposits-at-a-loss-rose-on-binance-as-29077-btc-left-exchanges-on-net/",
+     "source": "CryptoSlate",
+     "time": "2026-12-17T14:25:47+00:00",
+     "s": 0
+    },
     {
      "title": "Ledger CTO backs open Bitcoin research after author reports AI account ban",
      "link": "https://cryptoslate.com/ledger-cto-backs-open-bitcoin-research-after-author-reports-ai-account-ban/",
@@ -54,82 +117,33 @@
      "s": 0
     },
     {
-     "title": "BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs’ $809 million rebound",
-     "link": "https://cryptoslate.com/blackrock-and-fidelity-wipe-out-nearly-all-of-bitcoin-etfs-809-million-rebound/",
-     "source": "CryptoSlate",
-     "time": "2026-12-16T22:30:22+00:00",
-     "s": 1
-    },
-    {
      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
      "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-16T21:44:46+00:00",
-     "s": 0
-    },
-    {
-     "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-     "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
-     "source": "Decrypt",
-     "time": "2026-12-16T20:36:03+00:00",
-     "s": 0
-    },
-    {
-     "title": "Nearly $6.5 million in Bitcoin exposed by signing errors the network could not detect",
-     "link": "https://cryptoslate.com/nearly-6-5-million-in-bitcoin-exposed-by-signing-errors-the-network-could-not-detect/",
-     "source": "CryptoSlate",
-     "time": "2026-12-16T19:40:22+00:00",
-     "s": 0
-    },
-    {
-     "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-     "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-16T18:54:11+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
-     "link": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
-     "source": "The Block",
-     "time": "2026-12-16T18:12:13+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-     "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-16T16:24:15+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-     "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
-     "source": "Decrypt",
-     "time": "2026-12-16T16:18:09+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
-     "link": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
-     "source": "The Block",
-     "time": "2026-12-16T15:15:50+00:00",
-     "s": 0
-    },
-    {
-     "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
-     "source": "The Block",
-     "time": "2026-12-16T13:55:46+00:00",
      "s": 0
     }
    ]
   },
   "ETH": {
    "pos": 0,
-   "neg": 2,
+   "neg": 3,
    "count": 6,
    "items": [
+    {
+     "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+     "source": "The Block",
+     "time": "2026-12-17T16:28:17+00:00",
+     "s": -1
+    },
+    {
+     "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+     "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+     "source": "Decrypt",
+     "time": "2026-12-17T16:26:58+00:00",
+     "s": 0
+    },
     {
      "title": "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says",
      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
@@ -152,25 +166,11 @@
      "s": -1
     },
     {
-     "title": "Stablecoin Adoption: Ethereum Activity Holds Up Despite a 41% Drop in Circulation",
-     "link": "https://bitcoinist.com/stablecoin-adoption-ethereum-activity/",
-     "source": "Bitcoinist",
-     "time": "2026-12-16T05:45:18+00:00",
-     "s": 0
-    },
-    {
      "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
      "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-16T01:55:33+00:00",
      "s": -1
-    },
-    {
-     "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
-     "link": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
-     "source": "Decrypt",
-     "time": "2026-12-15T17:29:27+00:00",
-     "s": 0
     }
    ]
   },
