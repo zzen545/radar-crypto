@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:41:38.902555+00:00",
+ "updated": "2026-12-17T06:48:20.547908+00:00",
  "window_hours": 48,
  "headlines": 90,
  "feeds_ok": [
@@ -14,10 +14,17 @@
  },
  "coins": {
   "BTC": {
-   "pos": 5,
+   "pos": 3,
    "neg": 8,
-   "count": 28,
+   "count": 27,
    "items": [
+    {
+     "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
+     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+     "source": "The Block",
+     "time": "2026-12-17T04:35:00+00:00",
+     "s": 0
+    },
     {
      "title": "BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs’ $809 million rebound",
      "link": "https://cryptoslate.com/blackrock-and-fidelity-wipe-out-nearly-all-of-bitcoin-etfs-809-million-rebound/",
@@ -115,13 +122,6 @@
      "source": "Cointelegraph",
      "time": "2026-12-16T13:05:34+00:00",
      "s": 0
-    },
-    {
-     "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-     "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-16T10:05:34+00:00",
-     "s": 0
     }
    ]
   },
@@ -191,8 +191,16 @@
   "SOL": {
    "pos": 0,
    "neg": 0,
-   "count": 0,
-   "items": []
+   "count": 1,
+   "items": [
+    {
+     "title": "Arthur Hayes Seeks a Charity Before His $100K HYPE vs SOL Bet Ends",
+     "link": "https://bitcoinist.com/arthur-hayes-hype-vs-sol-charity-bet/",
+     "source": "Bitcoinist",
+     "time": "2026-12-17T05:41:06+00:00",
+     "s": 0
+    }
+   ]
   },
   "BNB": {
    "pos": 0,
@@ -202,9 +210,17 @@
   },
   "XRP": {
    "pos": 0,
-   "neg": 0,
-   "count": 0,
-   "items": []
+   "neg": 1,
+   "count": 1,
+   "items": [
+    {
+     "title": "XRP Price Plunges 22.5%: Is Binance’s Selling Pressure Finally Easing?",
+     "link": "https://bitcoinist.com/xrp-price-binance-deposit-gap/",
+     "source": "Bitcoinist",
+     "time": "2026-12-17T05:17:18+00:00",
+     "s": -1
+    }
+   ]
   },
   "DOGE": {
    "pos": 0,
