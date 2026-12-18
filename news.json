@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T14:33:08.294685+00:00",
+ "updated": "2026-12-18T19:23:33.993178+00:00",
  "window_hours": 48,
- "headlines": 89,
+ "headlines": 87,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,10 +14,45 @@
  },
  "coins": {
   "BTC": {
-   "pos": 3,
-   "neg": 8,
-   "count": 27,
+   "pos": 5,
+   "neg": 7,
+   "count": 31,
    "items": [
+    {
+     "title": "Traders are shorting BlackRock’s Bitcoin ETF at record levels as its assets shrink by $30 billion",
+     "link": "https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/",
+     "source": "CryptoSlate",
+     "time": "2026-12-18T18:40:46+00:00",
+     "s": 1
+    },
+    {
+     "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+     "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-18T17:40:44+00:00",
+     "s": 1
+    },
+    {
+     "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+     "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+     "source": "Decrypt",
+     "time": "2026-12-18T17:08:44+00:00",
+     "s": 0
+    },
+    {
+     "title": "I’d still keep buying BTC if it fell back to $1. So what scares me about this Bitcoin bear market?",
+     "link": "https://cryptoslate.com/bitcoin-was-also-down-65-this-far-into-the-last-bear-market-why-does-it-feel-so-much-worse-now/",
+     "source": "CryptoSlate",
+     "time": "2026-12-18T16:05:42+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin needs to reclaim $45,250 for some efficient miners to cover electricity costs",
+     "link": "https://cryptoslate.com/bitcoin-needs-to-reclaim-45250-for-some-efficient-miners-to-cover-electricity-costs/",
+     "source": "CryptoSlate",
+     "time": "2026-12-18T15:00:02+00:00",
+     "s": 0
+    },
     {
      "title": "Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital",
      "link": "https://cryptoslate.com/bitcoin-etfs-bleed-1-15-billion-in-six-days-as-ethereum-attracts-fresh-capital/",
@@ -87,49 +122,21 @@
      "source": "The Block",
      "time": "2026-12-18T05:40:00+00:00",
      "s": -1
-    },
-    {
-     "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
-     "source": "The Block",
-     "time": "2026-12-18T04:44:13+00:00",
-     "s": 1
-    },
-    {
-     "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-     "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
-     "source": "Decrypt",
-     "time": "2026-12-17T22:59:41+00:00",
-     "s": 0
-    },
-    {
-     "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
-     "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
-     "source": "The Block",
-     "time": "2026-12-17T20:22:00+00:00",
-     "s": -1
-    },
-    {
-     "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-     "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
-     "source": "Decrypt",
-     "time": "2026-12-17T20:05:41+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-     "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
-     "source": "Decrypt",
-     "time": "2026-12-17T18:01:58+00:00",
-     "s": -1
     }
    ]
   },
   "ETH": {
    "pos": 2,
-   "neg": 2,
-   "count": 8,
+   "neg": 3,
+   "count": 9,
    "items": [
+    {
+     "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+     "source": "The Block",
+     "time": "2026-12-18T16:53:55+00:00",
+     "s": -1
+    },
     {
      "title": "Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital",
      "link": "https://cryptoslate.com/bitcoin-etfs-bleed-1-15-billion-in-six-days-as-ethereum-attracts-fresh-capital/",
@@ -191,20 +198,13 @@
   "SOL": {
    "pos": 0,
    "neg": 1,
-   "count": 5,
+   "count": 4,
    "items": [
     {
      "title": "Solana is racing to protect crypto exchange deposits from future quantum attacks",
      "link": "https://cryptoslate.com/solana-is-racing-to-protect-crypto-exchange-deposits-from-future-quantum-attacks/",
      "source": "CryptoSlate",
      "time": "2026-12-18T11:20:29+00:00",
-     "s": 0
-    },
-    {
-     "title": "Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years",
-     "link": "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/",
-     "source": "CryptoSlate",
-     "time": "2026-12-17T22:40:30+00:00",
      "s": 0
     },
     {
@@ -233,27 +233,28 @@
   "BNB": {
    "pos": 0,
    "neg": 0,
-   "count": 0,
-   "items": []
-  },
-  "XRP": {
-   "pos": 1,
-   "neg": 1,
-   "count": 2,
+   "count": 1,
    "items": [
     {
-     "title": "Uphold’s new XRP yield product could leave users waiting days to recover their tokens",
-     "link": "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/",
-     "source": "CryptoSlate",
-     "time": "2026-12-17T23:50:43+00:00",
-     "s": 1
-    },
-    {
-     "title": "XRP Price Plunges 22.5%: Is Binance’s Selling Pressure Finally Easing?",
-     "link": "https://bitcoinist.com/xrp-price-binance-deposit-gap/",
+     "title": "BNB Chain Wants Hong Kong’s Tokenized Gold to Trade 24/7",
+     "link": "https://bitcoinist.com/bnb-chain-tokenized-gold-hong-kong/",
      "source": "Bitcoinist",
-     "time": "2026-12-17T05:17:18+00:00",
-     "s": -1
+     "time": "2026-12-18T15:17:50+00:00",
+     "s": 0
+    }
+   ]
+  },
+  "XRP": {
+   "pos": 0,
+   "neg": 0,
+   "count": 1,
+   "items": [
+    {
+     "title": "Gemini’s thin XRP order book raises concerns over another potential price spike",
+     "link": "https://cryptoslate.com/geminis-thin-xrp-order-book-raises-concerns-over-another-potential-price-spike/",
+     "source": "CryptoSlate",
+     "time": "2026-12-18T17:25:19+00:00",
+     "s": 0
     }
    ]
   },
@@ -304,8 +305,16 @@
   "XAU": {
    "pos": 0,
    "neg": 0,
-   "count": 0,
-   "items": []
+   "count": 1,
+   "items": [
+    {
+     "title": "BNB Chain Wants Hong Kong’s Tokenized Gold to Trade 24/7",
+     "link": "https://bitcoinist.com/bnb-chain-tokenized-gold-hong-kong/",
+     "source": "Bitcoinist",
+     "time": "2026-12-18T15:17:50+00:00",
+     "s": 0
+    }
+   ]
   }
  }
 }
