@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T07:35:08.742369+00:00",
+ "updated": "2026-12-18T14:33:08.294685+00:00",
  "window_hours": 48,
- "headlines": 85,
+ "headlines": 89,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -16,8 +16,64 @@
   "BTC": {
    "pos": 3,
    "neg": 8,
-   "count": 22,
+   "count": 27,
    "items": [
+    {
+     "title": "Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital",
+     "link": "https://cryptoslate.com/bitcoin-etfs-bleed-1-15-billion-in-six-days-as-ethereum-attracts-fresh-capital/",
+     "source": "CryptoSlate",
+     "time": "2026-12-18T13:50:26+00:00",
+     "s": 0
+    },
+    {
+     "title": "Trump Backed American Bitcoin Could See 70% of Its Mining Rigs Go Dark",
+     "link": "https://bitcoinist.com/american-bitcoin-mining-rigs-shutdown/",
+     "source": "Bitcoinist",
+     "time": "2026-12-18T13:23:04+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin Price Could Be Stuck Near $40,000 Well Into 2027",
+     "link": "https://bitcoinist.com/bitcoin-price-40000-bottom/",
+     "source": "Bitcoinist",
+     "time": "2026-12-18T12:58:12+00:00",
+     "s": 0
+    },
+    {
+     "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
+     "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
+     "source": "Decrypt",
+     "time": "2026-12-18T12:55:58+00:00",
+     "s": 0
+    },
+    {
+     "title": "Japan’s interest rates hit 1.5% but Bitcoin’s bigger risk could be a stronger yen",
+     "link": "https://cryptoslate.com/japans-interest-rates-hit-1-5-but-bitcoins-bigger-risk-could-be-a-stronger-yen/",
+     "source": "CryptoSlate",
+     "time": "2026-12-18T12:30:46+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+     "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+     "source": "Decrypt",
+     "time": "2026-12-18T11:40:30+00:00",
+     "s": 0
+    },
+    {
+     "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
+     "link": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
+     "source": "The Block",
+     "time": "2026-12-18T10:42:08+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+     "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-18T09:54:19+00:00",
+     "s": 0
+    },
     {
      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
      "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -66,70 +122,28 @@
      "source": "Decrypt",
      "time": "2026-12-17T18:01:58+00:00",
      "s": -1
-    },
-    {
-     "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-     "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-17T17:35:38+00:00",
-     "s": 1
-    },
-    {
-     "title": "Bitcoin Price Reclaims $45,000 After $500M Liquidation Wave",
-     "link": "https://bitcoinist.com/bitcoin-price-500m-liquidation-wave/",
-     "source": "Bitcoinist",
-     "time": "2026-12-17T17:05:22+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
-     "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
-     "source": "The Block",
-     "time": "2026-12-17T17:00:00+00:00",
-     "s": -1
-    },
-    {
-     "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-     "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
-     "source": "Decrypt",
-     "time": "2026-12-17T16:26:58+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
-     "link": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
-     "source": "The Block",
-     "time": "2026-12-17T16:20:22+00:00",
-     "s": 0
-    },
-    {
-     "title": "CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT",
-     "link": "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953",
-     "source": "The Block",
-     "time": "2026-12-17T16:01:35+00:00",
-     "s": 0
-    },
-    {
-     "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
-     "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
-     "source": "Decrypt",
-     "time": "2026-12-17T15:27:34+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin Capitulation Deepens: $74.3 Billion in BTC Hits Exchanges",
-     "link": "https://bitcoinist.com/bitcoin-capitulation-exchange-inflows/",
-     "source": "Bitcoinist",
-     "time": "2026-12-17T11:43:42+00:00",
-     "s": 0
     }
    ]
   },
   "ETH": {
    "pos": 2,
-   "neg": 3,
-   "count": 9,
+   "neg": 2,
+   "count": 8,
    "items": [
+    {
+     "title": "Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital",
+     "link": "https://cryptoslate.com/bitcoin-etfs-bleed-1-15-billion-in-six-days-as-ethereum-attracts-fresh-capital/",
+     "source": "CryptoSlate",
+     "time": "2026-12-18T13:50:26+00:00",
+     "s": 0
+    },
+    {
+     "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+     "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-18T12:00:07+00:00",
+     "s": 0
+    },
     {
      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
      "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -171,27 +185,6 @@
      "source": "Decrypt",
      "time": "2026-12-17T16:26:58+00:00",
      "s": 0
-    },
-    {
-     "title": "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
-     "source": "The Block",
-     "time": "2026-12-17T13:31:40+00:00",
-     "s": 0
-    },
-    {
-     "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-     "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-16T13:15:00+00:00",
-     "s": 0
-    },
-    {
-     "title": "Ethereum Whale Hit by $300M in Liquidations, Still Owes $115M",
-     "link": "https://bitcoinist.com/ethereum-whale-liquidation/",
-     "source": "Bitcoinist",
-     "time": "2026-12-16T11:00:18+00:00",
-     "s": -1
     }
    ]
   },
@@ -200,6 +193,13 @@
    "neg": 1,
    "count": 5,
    "items": [
+    {
+     "title": "Solana is racing to protect crypto exchange deposits from future quantum attacks",
+     "link": "https://cryptoslate.com/solana-is-racing-to-protect-crypto-exchange-deposits-from-future-quantum-attacks/",
+     "source": "CryptoSlate",
+     "time": "2026-12-18T11:20:29+00:00",
+     "s": 0
+    },
     {
      "title": "Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years",
      "link": "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/",
@@ -222,13 +222,6 @@
      "s": 0
     },
     {
-     "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
-     "link": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
-     "source": "The Block",
-     "time": "2026-12-17T07:16:27+00:00",
-     "s": 0
-    },
-    {
      "title": "Arthur Hayes Seeks a Charity Before His $100K HYPE vs SOL Bet Ends",
      "link": "https://bitcoinist.com/arthur-hayes-hype-vs-sol-charity-bet/",
      "source": "Bitcoinist",
@@ -246,7 +239,7 @@
   "XRP": {
    "pos": 1,
    "neg": 1,
-   "count": 3,
+   "count": 2,
    "items": [
     {
      "title": "Uphold’s new XRP yield product could leave users waiting days to recover their tokens",
@@ -254,13 +247,6 @@
      "source": "CryptoSlate",
      "time": "2026-12-17T23:50:43+00:00",
      "s": 1
-    },
-    {
-     "title": "Ripple released 3.6 billion XRP during one of the token’s toughest years",
-     "link": "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/",
-     "source": "CryptoSlate",
-     "time": "2026-12-17T19:00:10+00:00",
-     "s": 0
     },
     {
      "title": "XRP Price Plunges 22.5%: Is Binance’s Selling Pressure Finally Easing?",
@@ -280,8 +266,16 @@
   "TAO": {
    "pos": 0,
    "neg": 0,
-   "count": 0,
-   "items": []
+   "count": 1,
+   "items": [
+    {
+     "title": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
+     "source": "The Block",
+     "time": "2026-12-18T14:00:00+00:00",
+     "s": 0
+    }
+   ]
   },
   "HYPE": {
    "pos": 0,
