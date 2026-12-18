@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T22:37:47.634637+00:00",
+ "updated": "2026-12-18T01:52:53.347107+00:00",
  "window_hours": 48,
- "headlines": 83,
+ "headlines": 85,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -15,9 +15,16 @@
  "coins": {
   "BTC": {
    "pos": 2,
-   "neg": 9,
-   "count": 26,
+   "neg": 8,
+   "count": 23,
    "items": [
+    {
+     "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+     "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+     "source": "Decrypt",
+     "time": "2026-12-17T22:59:41+00:00",
+     "s": 0
+    },
     {
      "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
      "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
@@ -96,20 +103,6 @@
      "s": 0
     },
     {
-     "title": "Ledger CTO backs open Bitcoin research after author reports AI account ban",
-     "link": "https://cryptoslate.com/ledger-cto-backs-open-bitcoin-research-after-author-reports-ai-account-ban/",
-     "source": "CryptoSlate",
-     "time": "2026-12-17T13:25:21+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin’s 85-day Coinbase discount may be sending traders the wrong signal",
-     "link": "https://cryptoslate.com/bitcoins-85-day-coinbase-discount-may-be-sending-traders-the-wrong-signal/",
-     "source": "CryptoSlate",
-     "time": "2026-12-17T12:25:46+00:00",
-     "s": 0
-    },
-    {
      "title": "Bitcoin Capitulation Deepens: $74.3 Billion in BTC Hits Exchanges",
      "link": "https://bitcoinist.com/bitcoin-capitulation-exchange-inflows/",
      "source": "Bitcoinist",
@@ -122,6 +115,13 @@
      "source": "Cointelegraph",
      "time": "2026-12-17T08:17:35+00:00",
      "s": 1
+    },
+    {
+     "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
+     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+     "source": "The Block",
+     "time": "2026-12-17T04:35:00+00:00",
+     "s": 0
     }
    ]
   },
@@ -177,8 +177,15 @@
   "SOL": {
    "pos": 0,
    "neg": 1,
-   "count": 4,
+   "count": 5,
    "items": [
+    {
+     "title": "Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years",
+     "link": "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/",
+     "source": "CryptoSlate",
+     "time": "2026-12-17T22:40:30+00:00",
+     "s": 0
+    },
     {
      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
      "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -216,10 +223,17 @@
    "items": []
   },
   "XRP": {
-   "pos": 0,
+   "pos": 1,
    "neg": 1,
-   "count": 2,
+   "count": 3,
    "items": [
+    {
+     "title": "Uphold’s new XRP yield product could leave users waiting days to recover their tokens",
+     "link": "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/",
+     "source": "CryptoSlate",
+     "time": "2026-12-17T23:50:43+00:00",
+     "s": 1
+    },
     {
      "title": "Ripple released 3.6 billion XRP during one of the token’s toughest years",
      "link": "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/",
