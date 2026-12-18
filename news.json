@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:52:53.347107+00:00",
+ "updated": "2026-12-18T07:35:08.742369+00:00",
  "window_hours": 48,
  "headlines": 85,
  "feeds_ok": [
@@ -14,10 +14,31 @@
  },
  "coins": {
   "BTC": {
-   "pos": 2,
+   "pos": 3,
    "neg": 8,
-   "count": 23,
+   "count": 22,
    "items": [
+    {
+     "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+     "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-18T07:24:15+00:00",
+     "s": 0
+    },
+    {
+     "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
+     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+     "source": "The Block",
+     "time": "2026-12-18T05:40:00+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
+     "source": "The Block",
+     "time": "2026-12-18T04:44:13+00:00",
+     "s": 1
+    },
     {
      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
      "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
@@ -96,40 +117,40 @@
      "s": 0
     },
     {
-     "title": "Bitcoin deposits at a loss rose on Binance as 29,077 BTC left exchanges on net",
-     "link": "https://cryptoslate.com/bitcoin-deposits-at-a-loss-rose-on-binance-as-29077-btc-left-exchanges-on-net/",
-     "source": "CryptoSlate",
-     "time": "2026-12-17T14:25:47+00:00",
-     "s": 0
-    },
-    {
      "title": "Bitcoin Capitulation Deepens: $74.3 Billion in BTC Hits Exchanges",
      "link": "https://bitcoinist.com/bitcoin-capitulation-exchange-inflows/",
      "source": "Bitcoinist",
      "time": "2026-12-17T11:43:42+00:00",
      "s": 0
-    },
-    {
-     "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-     "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-17T08:17:35+00:00",
-     "s": 1
-    },
-    {
-     "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
-     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
-     "source": "The Block",
-     "time": "2026-12-17T04:35:00+00:00",
-     "s": 0
     }
    ]
   },
   "ETH": {
-   "pos": 0,
+   "pos": 2,
    "neg": 3,
-   "count": 6,
+   "count": 9,
    "items": [
+    {
+     "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+     "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-18T07:24:15+00:00",
+     "s": 0
+    },
+    {
+     "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+     "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-18T04:43:46+00:00",
+     "s": 1
+    },
+    {
+     "title": "Ethereum’s January upgrade could leave stETH balances temporarily out of sync with staking rewards",
+     "link": "https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards/",
+     "source": "CryptoSlate",
+     "time": "2026-12-18T03:30:54+00:00",
+     "s": 1
+    },
     {
      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
      "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
