@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T19:23:33.993178+00:00",
+ "updated": "2026-12-18T22:56:57.438943+00:00",
  "window_hours": 48,
- "headlines": 87,
+ "headlines": 86,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -15,9 +15,30 @@
  "coins": {
   "BTC": {
    "pos": 5,
-   "neg": 7,
-   "count": 31,
+   "neg": 8,
+   "count": 29,
    "items": [
+    {
+     "title": "Block estimated suspected unemployment fraud accounted for 15.4% of its Bitcoin profits in one quarter",
+     "link": "https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/",
+     "source": "CryptoSlate",
+     "time": "2026-12-18T22:30:12+00:00",
+     "s": -1
+    },
+    {
+     "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+     "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-18T21:09:22+00:00",
+     "s": 1
+    },
+    {
+     "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+     "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+     "source": "Decrypt",
+     "time": "2026-12-18T19:36:02+00:00",
+     "s": 0
+    },
     {
      "title": "Traders are shorting BlackRock’s Bitcoin ETF at record levels as its assets shrink by $30 billion",
      "link": "https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/",
@@ -101,35 +122,21 @@
      "source": "The Block",
      "time": "2026-12-18T10:42:08+00:00",
      "s": 0
-    },
-    {
-     "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-     "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-18T09:54:19+00:00",
-     "s": 0
-    },
-    {
-     "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-     "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-18T07:24:15+00:00",
-     "s": 0
-    },
-    {
-     "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
-     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
-     "source": "The Block",
-     "time": "2026-12-18T05:40:00+00:00",
-     "s": -1
     }
    ]
   },
   "ETH": {
-   "pos": 2,
-   "neg": 3,
+   "pos": 1,
+   "neg": 4,
    "count": 9,
    "items": [
+    {
+     "title": "Aave’s 6,000 ETH windfall from December’s crash could help erase debt from an April exploit",
+     "link": "https://cryptoslate.com/aaves-6000-eth-windfall-from-decembers-crash-could-help-erase-debt-from-an-april-exploit/",
+     "source": "CryptoSlate",
+     "time": "2026-12-18T21:10:16+00:00",
+     "s": -1
+    },
     {
      "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
      "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
@@ -163,13 +170,6 @@
      "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-18T04:43:46+00:00",
-     "s": 1
-    },
-    {
-     "title": "Ethereum’s January upgrade could leave stETH balances temporarily out of sync with staking rewards",
-     "link": "https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards/",
-     "source": "CryptoSlate",
-     "time": "2026-12-18T03:30:54+00:00",
      "s": 1
     },
     {
@@ -265,10 +265,17 @@
    "items": []
   },
   "TAO": {
-   "pos": 0,
+   "pos": 1,
    "neg": 0,
-   "count": 1,
+   "count": 2,
    "items": [
+    {
+     "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+     "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-18T21:31:21+00:00",
+     "s": 1
+    },
     {
      "title": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
      "link": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
@@ -305,8 +312,15 @@
   "XAU": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
+   "count": 2,
    "items": [
+    {
+     "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+     "link": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+     "source": "The Block",
+     "time": "2026-12-18T21:16:29+00:00",
+     "s": 0
+    },
     {
      "title": "BNB Chain Wants Hong Kong’s Tokenized Gold to Trade 24/7",
      "link": "https://bitcoinist.com/bnb-chain-tokenized-gold-hong-kong/",
