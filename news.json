@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T07:16:28.669763+00:00",
+ "updated": "2026-12-19T13:27:25.462007+00:00",
  "window_hours": 48,
- "headlines": 85,
+ "headlines": 78,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -16,7 +16,7 @@
   "BTC": {
    "pos": 5,
    "neg": 8,
-   "count": 28,
+   "count": 26,
    "items": [
     {
      "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
@@ -75,13 +75,6 @@
      "s": 0
     },
     {
-     "title": "I’d still keep buying BTC if it fell back to $1. So what scares me about this Bitcoin bear market?",
-     "link": "https://cryptoslate.com/bitcoin-was-also-down-65-this-far-into-the-last-bear-market-why-does-it-feel-so-much-worse-now/",
-     "source": "CryptoSlate",
-     "time": "2026-12-18T16:05:42+00:00",
-     "s": 0
-    },
-    {
      "title": "Trump Backed American Bitcoin Could See 70% of Its Mining Rigs Go Dark",
      "link": "https://bitcoinist.com/american-bitcoin-mining-rigs-shutdown/",
      "source": "Bitcoinist",
@@ -121,6 +114,13 @@
      "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-18T09:54:19+00:00",
+     "s": 0
+    },
+    {
+     "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+     "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-18T07:24:15+00:00",
      "s": 0
     }
    ]
@@ -184,7 +184,7 @@
   "SOL": {
    "pos": 0,
    "neg": 1,
-   "count": 2,
+   "count": 1,
    "items": [
     {
      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
@@ -192,13 +192,6 @@
      "source": "Cointelegraph",
      "time": "2026-12-17T20:05:06+00:00",
      "s": -1
-    },
-    {
-     "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
-     "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-17T11:39:11+00:00",
-     "s": 0
     }
    ]
   },
@@ -219,8 +212,15 @@
   "XRP": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
+   "count": 2,
    "items": [
+    {
+     "title": "Why Evernorth needed 20 million more XRP just to stand still",
+     "link": "https://cryptoslate.com/why-evernorth-needed-20-million-more-xrp-just-to-stand-still/",
+     "source": "CryptoSlate",
+     "time": "2026-12-19T08:30:39+00:00",
+     "s": 0
+    },
     {
      "title": "Gemini’s thin XRP order book raises concerns over another potential price spike",
      "link": "https://cryptoslate.com/geminis-thin-xrp-order-book-raises-concerns-over-another-potential-price-spike/",
