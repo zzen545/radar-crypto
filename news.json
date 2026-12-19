@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T17:46:04.409973+00:00",
+ "updated": "2026-12-19T20:45:12.856217+00:00",
  "window_hours": 48,
- "headlines": 69,
+ "headlines": 62,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -15,9 +15,23 @@
  "coins": {
   "BTC": {
    "pos": 3,
-   "neg": 6,
-   "count": 21,
+   "neg": 2,
+   "count": 18,
    "items": [
+    {
+     "title": "Japan could allow Bitcoin ETFs and still leave them out of NISA’s growth allowance",
+     "link": "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/",
+     "source": "CryptoSlate",
+     "time": "2026-12-19T19:30:12+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin options expire 16 hours apart this Christmas. When does your hedge end?",
+     "link": "https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/",
+     "source": "CryptoSlate",
+     "time": "2026-12-19T18:30:43+00:00",
+     "s": 0
+    },
     {
      "title": "Why Bitcoin miner TeraWulf is offering $100 million toward Kentucky power bills",
      "link": "https://cryptoslate.com/bitcoin-miner-terawulf-100-million-electricity-bills/",
@@ -30,20 +44,6 @@
      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
      "source": "The Block",
      "time": "2026-12-19T05:30:00+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin users may need custodians to prove their wallets have quantum protection",
-     "link": "https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/",
-     "source": "CryptoSlate",
-     "time": "2026-12-18T23:40:53+00:00",
-     "s": 0
-    },
-    {
-     "title": "Block estimated suspected unemployment fraud accounted for 15.4% of its Bitcoin profits in one quarter",
-     "link": "https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/",
-     "source": "CryptoSlate",
-     "time": "2026-12-18T22:30:12+00:00",
      "s": -1
     },
     {
@@ -127,16 +127,9 @@
   },
   "ETH": {
    "pos": 1,
-   "neg": 3,
-   "count": 6,
+   "neg": 1,
+   "count": 4,
    "items": [
-    {
-     "title": "Aave’s 6,000 ETH windfall from December’s crash could help erase debt from an April exploit",
-     "link": "https://cryptoslate.com/aaves-6000-eth-windfall-from-decembers-crash-could-help-erase-debt-from-an-april-exploit/",
-     "source": "CryptoSlate",
-     "time": "2026-12-18T21:10:16+00:00",
-     "s": -1
-    },
     {
      "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
      "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
@@ -164,27 +157,20 @@
      "source": "Cointelegraph",
      "time": "2026-12-18T04:43:46+00:00",
      "s": 1
-    },
-    {
-     "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-     "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-17T20:05:06+00:00",
-     "s": -1
     }
    ]
   },
   "SOL": {
    "pos": 0,
-   "neg": 1,
+   "neg": 0,
    "count": 1,
    "items": [
     {
-     "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-     "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-17T20:05:06+00:00",
-     "s": -1
+     "title": "How Solana lost market share even as its tokenized stock trading grew 28-fold",
+     "link": "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/",
+     "source": "CryptoSlate",
+     "time": "2026-12-19T20:30:04+00:00",
+     "s": 0
     }
    ]
   },
