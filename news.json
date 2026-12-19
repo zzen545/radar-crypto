@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T13:27:25.462007+00:00",
+ "updated": "2026-12-19T17:46:04.409973+00:00",
  "window_hours": 48,
- "headlines": 78,
+ "headlines": 69,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,10 +14,17 @@
  },
  "coins": {
   "BTC": {
-   "pos": 5,
-   "neg": 8,
-   "count": 26,
+   "pos": 3,
+   "neg": 6,
+   "count": 21,
    "items": [
+    {
+     "title": "Why Bitcoin miner TeraWulf is offering $100 million toward Kentucky power bills",
+     "link": "https://cryptoslate.com/bitcoin-miner-terawulf-100-million-electricity-bills/",
+     "source": "CryptoSlate",
+     "time": "2026-12-19T15:53:29+00:00",
+     "s": 0
+    },
     {
      "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
@@ -52,13 +59,6 @@
      "source": "Decrypt",
      "time": "2026-12-18T19:36:02+00:00",
      "s": 0
-    },
-    {
-     "title": "Traders are shorting BlackRock’s Bitcoin ETF at record levels as its assets shrink by $30 billion",
-     "link": "https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/",
-     "source": "CryptoSlate",
-     "time": "2026-12-18T18:40:46+00:00",
-     "s": 1
     },
     {
      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
@@ -128,7 +128,7 @@
   "ETH": {
    "pos": 1,
    "neg": 3,
-   "count": 7,
+   "count": 6,
    "items": [
     {
      "title": "Aave’s 6,000 ETH windfall from December’s crash could help erase debt from an April exploit",
@@ -171,13 +171,6 @@
      "source": "Cointelegraph",
      "time": "2026-12-17T20:05:06+00:00",
      "s": -1
-    },
-    {
-     "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-     "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
-     "source": "Decrypt",
-     "time": "2026-12-17T16:26:58+00:00",
-     "s": 0
     }
    ]
   },
@@ -215,17 +208,17 @@
    "count": 2,
    "items": [
     {
+     "title": "Flare is retiring two XRP payment routes at year-end. Which addresses change?",
+     "link": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change/",
+     "source": "CryptoSlate",
+     "time": "2026-12-19T14:53:26+00:00",
+     "s": 0
+    },
+    {
      "title": "Why Evernorth needed 20 million more XRP just to stand still",
      "link": "https://cryptoslate.com/why-evernorth-needed-20-million-more-xrp-just-to-stand-still/",
      "source": "CryptoSlate",
      "time": "2026-12-19T08:30:39+00:00",
-     "s": 0
-    },
-    {
-     "title": "Gemini’s thin XRP order book raises concerns over another potential price spike",
-     "link": "https://cryptoslate.com/geminis-thin-xrp-order-book-raises-concerns-over-another-potential-price-spike/",
-     "source": "CryptoSlate",
-     "time": "2026-12-18T17:25:19+00:00",
      "s": 0
     }
    ]
