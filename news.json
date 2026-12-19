@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T20:45:12.856217+00:00",
+ "updated": "2026-12-19T23:40:02.393284+00:00",
  "window_hours": 48,
- "headlines": 62,
+ "headlines": 58,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -16,7 +16,7 @@
   "BTC": {
    "pos": 3,
    "neg": 2,
-   "count": 18,
+   "count": 17,
    "items": [
     {
      "title": "Japan could allow Bitcoin ETFs and still leave them out of NISA’s growth allowance",
