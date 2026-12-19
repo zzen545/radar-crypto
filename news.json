@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T01:52:49.348853+00:00",
+ "updated": "2026-12-19T07:16:28.669763+00:00",
  "window_hours": 48,
- "headlines": 86,
+ "headlines": 85,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -15,9 +15,16 @@
  "coins": {
   "BTC": {
    "pos": 5,
-   "neg": 7,
-   "count": 29,
+   "neg": 8,
+   "count": 28,
    "items": [
+    {
+     "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+     "source": "The Block",
+     "time": "2026-12-19T05:30:00+00:00",
+     "s": -1
+    },
     {
      "title": "Bitcoin users may need custodians to prove their wallets have quantum protection",
      "link": "https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/",
@@ -75,20 +82,6 @@
      "s": 0
     },
     {
-     "title": "Bitcoin needs to reclaim $45,250 for some efficient miners to cover electricity costs",
-     "link": "https://cryptoslate.com/bitcoin-needs-to-reclaim-45250-for-some-efficient-miners-to-cover-electricity-costs/",
-     "source": "CryptoSlate",
-     "time": "2026-12-18T15:00:02+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital",
-     "link": "https://cryptoslate.com/bitcoin-etfs-bleed-1-15-billion-in-six-days-as-ethereum-attracts-fresh-capital/",
-     "source": "CryptoSlate",
-     "time": "2026-12-18T13:50:26+00:00",
-     "s": 0
-    },
-    {
      "title": "Trump Backed American Bitcoin Could See 70% of Its Mining Rigs Go Dark",
      "link": "https://bitcoinist.com/american-bitcoin-mining-rigs-shutdown/",
      "source": "Bitcoinist",
@@ -122,13 +115,20 @@
      "source": "The Block",
      "time": "2026-12-18T10:42:08+00:00",
      "s": 0
+    },
+    {
+     "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+     "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-18T09:54:19+00:00",
+     "s": 0
     }
    ]
   },
   "ETH": {
    "pos": 1,
-   "neg": 4,
-   "count": 9,
+   "neg": 3,
+   "count": 7,
    "items": [
     {
      "title": "Aave’s 6,000 ETH windfall from December’s crash could help erase debt from an April exploit",
@@ -143,13 +143,6 @@
      "source": "The Block",
      "time": "2026-12-18T16:53:55+00:00",
      "s": -1
-    },
-    {
-     "title": "Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital",
-     "link": "https://cryptoslate.com/bitcoin-etfs-bleed-1-15-billion-in-six-days-as-ethereum-attracts-fresh-capital/",
-     "source": "CryptoSlate",
-     "time": "2026-12-18T13:50:26+00:00",
-     "s": 0
     },
     {
      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
@@ -180,13 +173,6 @@
      "s": -1
     },
     {
-     "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
-     "source": "The Block",
-     "time": "2026-12-17T16:28:17+00:00",
-     "s": -1
-    },
-    {
      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
      "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
      "source": "Decrypt",
@@ -198,7 +184,7 @@
   "SOL": {
    "pos": 0,
    "neg": 1,
-   "count": 3,
+   "count": 2,
    "items": [
     {
      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
@@ -212,13 +198,6 @@
      "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-17T11:39:11+00:00",
-     "s": 0
-    },
-    {
-     "title": "Arthur Hayes Seeks a Charity Before His $100K HYPE vs SOL Bet Ends",
-     "link": "https://bitcoinist.com/arthur-hayes-hype-vs-sol-charity-bet/",
-     "source": "Bitcoinist",
-     "time": "2026-12-17T05:41:06+00:00",
      "s": 0
     }
    ]
