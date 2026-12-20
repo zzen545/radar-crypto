@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T09:09:16.974785+00:00",
+ "updated": "2026-12-20T15:22:32.807746+00:00",
  "window_hours": 48,
- "headlines": 52,
+ "headlines": 42,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,10 +14,38 @@
  },
  "coins": {
   "BTC": {
-   "pos": 3,
-   "neg": 3,
-   "count": 17,
+   "pos": 4,
+   "neg": 4,
+   "count": 13,
    "items": [
+    {
+     "title": "Bitcoin slips below $47,000 as weekend spot buying fades",
+     "link": "https://cryptoslate.com/bitcoin-slips-below-47000-as-weekend-spot-buying-fades/",
+     "source": "CryptoSlate",
+     "time": "2026-12-20T15:00:50+00:00",
+     "s": 1
+    },
+    {
+     "title": "Can Bitcoin Hit $50,000 Again? Why the 50% Odds Are Hard to Verify",
+     "link": "https://bitcoinist.com/bitcoin-price-50000-year-end-odds/",
+     "source": "Bitcoinist",
+     "time": "2026-12-20T14:15:06+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin Lost 31% in 3 Days. Then Came the Bank Collapse Warning",
+     "link": "https://bitcoinist.com/bitcoin-bank-collapse-warning/",
+     "source": "Bitcoinist",
+     "time": "2026-12-20T13:45:50+00:00",
+     "s": -1
+    },
+    {
+     "title": "BlackRock’s Bitcoin ETF drew $19 million. The other 11 had $6 million in net outflows",
+     "link": "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
+     "source": "CryptoSlate",
+     "time": "2026-12-20T11:12:09+00:00",
+     "s": 0
+    },
     {
      "title": "Coinbase could withhold 24% of your Bitcoin sale even if you sell at a loss",
      "link": "https://cryptoslate.com/coinbase-could-block-your-first-bitcoin-sale-of-2027/",
@@ -44,20 +72,6 @@
      "link": "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/",
      "source": "CryptoSlate",
      "time": "2026-12-19T19:30:12+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin options expire 16 hours apart this Christmas. When does your hedge end?",
-     "link": "https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/",
-     "source": "CryptoSlate",
-     "time": "2026-12-19T18:30:43+00:00",
-     "s": 0
-    },
-    {
-     "title": "Why Bitcoin miner TeraWulf is offering $100 million toward Kentucky power bills",
-     "link": "https://cryptoslate.com/bitcoin-miner-terawulf-100-million-electricity-bills/",
-     "source": "CryptoSlate",
-     "time": "2026-12-19T15:53:29+00:00",
      "s": 0
     },
     {
@@ -94,34 +108,6 @@
      "source": "Decrypt",
      "time": "2026-12-18T17:08:44+00:00",
      "s": 0
-    },
-    {
-     "title": "Trump Backed American Bitcoin Could See 70% of Its Mining Rigs Go Dark",
-     "link": "https://bitcoinist.com/american-bitcoin-mining-rigs-shutdown/",
-     "source": "Bitcoinist",
-     "time": "2026-12-18T13:23:04+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin Price Could Be Stuck Near $40,000 Well Into 2027",
-     "link": "https://bitcoinist.com/bitcoin-price-40000-bottom/",
-     "source": "Bitcoinist",
-     "time": "2026-12-18T12:58:12+00:00",
-     "s": 0
-    },
-    {
-     "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-     "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
-     "source": "Decrypt",
-     "time": "2026-12-18T12:55:58+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-     "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-     "source": "Decrypt",
-     "time": "2026-12-18T11:40:30+00:00",
-     "s": 0
     }
    ]
   },
@@ -131,18 +117,18 @@
    "count": 2,
    "items": [
     {
+     "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+     "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-20T09:05:00+00:00",
+     "s": 0
+    },
+    {
      "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
      "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
      "source": "The Block",
      "time": "2026-12-18T16:53:55+00:00",
      "s": -1
-    },
-    {
-     "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-     "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-18T12:00:07+00:00",
-     "s": 0
     }
    ]
   },
@@ -163,30 +149,14 @@
   "BNB": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
-   "items": [
-    {
-     "title": "BNB Chain Wants Hong Kong’s Tokenized Gold to Trade 24/7",
-     "link": "https://bitcoinist.com/bnb-chain-tokenized-gold-hong-kong/",
-     "source": "Bitcoinist",
-     "time": "2026-12-18T15:17:50+00:00",
-     "s": 0
-    }
-   ]
+   "count": 0,
+   "items": []
   },
   "XRP": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
-   "items": [
-    {
-     "title": "Flare is retiring two XRP payment routes at year-end. Which addresses change?",
-     "link": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change/",
-     "source": "CryptoSlate",
-     "time": "2026-12-19T14:53:26+00:00",
-     "s": 0
-    }
-   ]
+   "count": 0,
+   "items": []
   },
   "DOGE": {
    "pos": 0,
@@ -197,7 +167,7 @@
   "TAO": {
    "pos": 1,
    "neg": 0,
-   "count": 2,
+   "count": 1,
    "items": [
     {
      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
@@ -205,13 +175,6 @@
      "source": "Cointelegraph",
      "time": "2026-12-18T21:31:21+00:00",
      "s": 1
-    },
-    {
-     "title": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121",
-     "source": "The Block",
-     "time": "2026-12-18T14:00:00+00:00",
-     "s": 0
     }
    ]
   },
@@ -242,20 +205,13 @@
   "XAU": {
    "pos": 0,
    "neg": 0,
-   "count": 2,
+   "count": 1,
    "items": [
     {
      "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
      "link": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
      "source": "The Block",
      "time": "2026-12-18T21:16:29+00:00",
-     "s": 0
-    },
-    {
-     "title": "BNB Chain Wants Hong Kong’s Tokenized Gold to Trade 24/7",
-     "link": "https://bitcoinist.com/bnb-chain-tokenized-gold-hong-kong/",
-     "source": "Bitcoinist",
-     "time": "2026-12-18T15:17:50+00:00",
      "s": 0
     }
    ]
