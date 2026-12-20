@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T15:22:32.807746+00:00",
+ "updated": "2026-12-20T19:26:17.905867+00:00",
  "window_hours": 48,
- "headlines": 42,
+ "headlines": 39,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,10 +14,31 @@
  },
  "coins": {
   "BTC": {
-   "pos": 4,
-   "neg": 4,
+   "pos": 3,
+   "neg": 5,
    "count": 13,
    "items": [
+    {
+     "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+     "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-20T19:00:00+00:00",
+     "s": 0
+    },
+    {
+     "title": "When can France’s tax rules block a Bitcoin withdrawal?",
+     "link": "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/",
+     "source": "CryptoSlate",
+     "time": "2026-12-20T18:18:22+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+     "source": "The Block",
+     "time": "2026-12-20T18:12:08+00:00",
+     "s": -1
+    },
     {
      "title": "Bitcoin slips below $47,000 as weekend spot buying fades",
      "link": "https://cryptoslate.com/bitcoin-slips-below-47000-as-weekend-spot-buying-fades/",
@@ -68,13 +89,6 @@
      "s": -1
     },
     {
-     "title": "Japan could allow Bitcoin ETFs and still leave them out of NISA’s growth allowance",
-     "link": "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/",
-     "source": "CryptoSlate",
-     "time": "2026-12-19T19:30:12+00:00",
-     "s": 0
-    },
-    {
      "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
      "source": "The Block",
@@ -94,27 +108,13 @@
      "source": "Decrypt",
      "time": "2026-12-18T19:36:02+00:00",
      "s": 0
-    },
-    {
-     "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-     "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-18T17:40:44+00:00",
-     "s": 1
-    },
-    {
-     "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-     "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
-     "source": "Decrypt",
-     "time": "2026-12-18T17:08:44+00:00",
-     "s": 0
     }
    ]
   },
   "ETH": {
    "pos": 0,
-   "neg": 1,
-   "count": 2,
+   "neg": 0,
+   "count": 1,
    "items": [
     {
      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
@@ -122,29 +122,14 @@
      "source": "Cointelegraph",
      "time": "2026-12-20T09:05:00+00:00",
      "s": 0
-    },
-    {
-     "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
-     "source": "The Block",
-     "time": "2026-12-18T16:53:55+00:00",
-     "s": -1
     }
    ]
   },
   "SOL": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
-   "items": [
-    {
-     "title": "How Solana lost market share even as its tokenized stock trading grew 28-fold",
-     "link": "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/",
-     "source": "CryptoSlate",
-     "time": "2026-12-19T20:30:04+00:00",
-     "s": 0
-    }
-   ]
+   "count": 0,
+   "items": []
   },
   "BNB": {
    "pos": 0,
@@ -155,8 +140,16 @@
   "XRP": {
    "pos": 0,
    "neg": 0,
-   "count": 0,
-   "items": []
+   "count": 1,
+   "items": [
+    {
+     "title": "Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?",
+     "link": "https://cryptoslate.com/a-4-84-million-base-pool-offers-xrp-holders-another-route-to-rlusd/",
+     "source": "CryptoSlate",
+     "time": "2026-12-20T17:18:17+00:00",
+     "s": 0
+    }
+   ]
   },
   "DOGE": {
    "pos": 0,
