@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T03:00:06.224304+00:00",
+ "updated": "2026-12-20T09:09:16.974785+00:00",
  "window_hours": 48,
- "headlines": 55,
+ "headlines": 52,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -15,9 +15,30 @@
  "coins": {
   "BTC": {
    "pos": 3,
-   "neg": 2,
+   "neg": 3,
    "count": 17,
    "items": [
+    {
+     "title": "Coinbase could withhold 24% of your Bitcoin sale even if you sell at a loss",
+     "link": "https://cryptoslate.com/coinbase-could-block-your-first-bitcoin-sale-of-2027/",
+     "source": "CryptoSlate",
+     "time": "2026-12-20T08:30:31+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin’s 7% Rebound Has a Problem: Binance Futures Are Going Quiet",
+     "link": "https://bitcoinist.com/bitcoin-futures-binance-momentum/",
+     "source": "Bitcoinist",
+     "time": "2026-12-20T06:53:00+00:00",
+     "s": 1
+    },
+    {
+     "title": "Bitcoin Exchange Outflows: Just 10 Transfers Moved 63,288 BTC",
+     "link": "https://bitcoinist.com/bitcoin-exchange-outflows-63288-btc/",
+     "source": "Bitcoinist",
+     "time": "2026-12-20T06:28:08+00:00",
+     "s": -1
+    },
     {
      "title": "Japan could allow Bitcoin ETFs and still leave them out of NISA’s growth allowance",
      "link": "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/",
@@ -101,34 +122,13 @@
      "source": "Decrypt",
      "time": "2026-12-18T11:40:30+00:00",
      "s": 0
-    },
-    {
-     "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
-     "link": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
-     "source": "The Block",
-     "time": "2026-12-18T10:42:08+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-     "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-18T09:54:19+00:00",
-     "s": 0
-    },
-    {
-     "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-     "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-18T07:24:15+00:00",
-     "s": 0
     }
    ]
   },
   "ETH": {
-   "pos": 1,
+   "pos": 0,
    "neg": 1,
-   "count": 4,
+   "count": 2,
    "items": [
     {
      "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
@@ -143,20 +143,6 @@
      "source": "Cointelegraph",
      "time": "2026-12-18T12:00:07+00:00",
      "s": 0
-    },
-    {
-     "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-     "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-18T07:24:15+00:00",
-     "s": 0
-    },
-    {
-     "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-     "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-18T04:43:46+00:00",
-     "s": 1
     }
    ]
   },
@@ -191,20 +177,13 @@
   "XRP": {
    "pos": 0,
    "neg": 0,
-   "count": 2,
+   "count": 1,
    "items": [
     {
      "title": "Flare is retiring two XRP payment routes at year-end. Which addresses change?",
      "link": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change/",
      "source": "CryptoSlate",
      "time": "2026-12-19T14:53:26+00:00",
-     "s": 0
-    },
-    {
-     "title": "Why Evernorth needed 20 million more XRP just to stand still",
-     "link": "https://cryptoslate.com/why-evernorth-needed-20-million-more-xrp-just-to-stand-still/",
-     "source": "CryptoSlate",
-     "time": "2026-12-19T08:30:39+00:00",
      "s": 0
     }
    ]
