@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T19:26:17.905867+00:00",
+ "updated": "2026-12-20T22:38:59.469231+00:00",
  "window_hours": 48,
- "headlines": 39,
+ "headlines": 31,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,9 +14,9 @@
  },
  "coins": {
   "BTC": {
-   "pos": 3,
+   "pos": 2,
    "neg": 5,
-   "count": 13,
+   "count": 11,
    "items": [
     {
      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
@@ -94,20 +94,6 @@
      "source": "The Block",
      "time": "2026-12-19T05:30:00+00:00",
      "s": -1
-    },
-    {
-     "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-     "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-18T21:09:22+00:00",
-     "s": 1
-    },
-    {
-     "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-     "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
-     "source": "Decrypt",
-     "time": "2026-12-18T19:36:02+00:00",
-     "s": 0
     }
    ]
   },
@@ -154,22 +140,22 @@
   "DOGE": {
    "pos": 0,
    "neg": 0,
-   "count": 0,
-   "items": []
-  },
-  "TAO": {
-   "pos": 1,
-   "neg": 0,
    "count": 1,
    "items": [
     {
-     "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-     "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-18T21:31:21+00:00",
-     "s": 1
+     "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+     "link": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+     "source": "The Block",
+     "time": "2026-12-20T21:13:10+00:00",
+     "s": 0
     }
    ]
+  },
+  "TAO": {
+   "pos": 0,
+   "neg": 0,
+   "count": 0,
+   "items": []
   },
   "HYPE": {
    "pos": 0,
@@ -198,16 +184,8 @@
   "XAU": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
-   "items": [
-    {
-     "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
-     "link": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
-     "source": "The Block",
-     "time": "2026-12-18T21:16:29+00:00",
-     "s": 0
-    }
-   ]
+   "count": 0,
+   "items": []
   }
  }
 }
