@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T01:44:37.862126+00:00",
+ "updated": "2026-12-21T08:11:26.734282+00:00",
  "window_hours": 48,
- "headlines": 32,
+ "headlines": 35,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -16,8 +16,22 @@
   "BTC": {
    "pos": 2,
    "neg": 5,
-   "count": 11,
+   "count": 12,
    "items": [
+    {
+     "title": "Bitcoin Could Double From Its December Low and Still End 2026 in the Red",
+     "link": "https://bitcoinist.com/bitcoin-back-to-back-annual-losses/",
+     "source": "Bitcoinist",
+     "time": "2026-12-21T07:41:48+00:00",
+     "s": -1
+    },
+    {
+     "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+     "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-21T03:52:03+00:00",
+     "s": 0
+    },
     {
      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
      "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -87,13 +101,6 @@
      "source": "Bitcoinist",
      "time": "2026-12-20T06:28:08+00:00",
      "s": -1
-    },
-    {
-     "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
-     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
-     "source": "The Block",
-     "time": "2026-12-19T05:30:00+00:00",
-     "s": -1
     }
    ]
   },
@@ -126,8 +133,15 @@
   "XRP": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
+   "count": 2,
    "items": [
+    {
+     "title": "XRP Whales Send the Least to Binance in 6 Years. Why Is XRP Still Falling?",
+     "link": "https://bitcoinist.com/xrp-whale-inflows-binance-six-year-low/",
+     "source": "Bitcoinist",
+     "time": "2026-12-21T05:05:26+00:00",
+     "s": 0
+    },
     {
      "title": "Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?",
      "link": "https://cryptoslate.com/a-4-84-million-base-pool-offers-xrp-holders-another-route-to-rlusd/",
