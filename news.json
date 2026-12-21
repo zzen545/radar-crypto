@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T08:11:26.734282+00:00",
+ "updated": "2026-12-21T18:02:53.259196+00:00",
  "window_hours": 48,
- "headlines": 35,
+ "headlines": 59,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,10 +14,94 @@
  },
  "coins": {
   "BTC": {
-   "pos": 2,
+   "pos": 6,
    "neg": 5,
-   "count": 12,
+   "count": 18,
    "items": [
+    {
+     "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+     "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-21T17:42:56+00:00",
+     "s": -1
+    },
+    {
+     "title": "Adam Back thinks Satoshi will move his Bitcoin. What would that actually prove?",
+     "link": "https://cryptoslate.com/adam-back-thinks-satoshi-will-move-his-bitcoin-what-would-that-actually-prove/",
+     "source": "CryptoSlate",
+     "time": "2026-12-21T17:00:10+00:00",
+     "s": 0
+    },
+    {
+     "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
+     "link": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
+     "source": "The Block",
+     "time": "2026-12-21T15:57:35+00:00",
+     "s": 1
+    },
+    {
+     "title": "Strategy bought 1,500 BTC and spent nearly five times as much buying back STRC",
+     "link": "https://cryptoslate.com/strategys-biggest-bitcoin-purchase-of-q4-is-overshadowed-by-growing-strc-repurchases/",
+     "source": "CryptoSlate",
+     "time": "2026-12-21T15:30:40+00:00",
+     "s": 1
+    },
+    {
+     "title": "Bitcoin Demand Tops 500,000 BTC. Why Is the Price Still Falling?",
+     "link": "https://bitcoinist.com/bitcoin-demand-futures-whales/",
+     "source": "Bitcoinist",
+     "time": "2026-12-21T15:05:36+00:00",
+     "s": 0
+    },
+    {
+     "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+     "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
+     "source": "Decrypt",
+     "time": "2026-12-21T13:35:36+00:00",
+     "s": 0
+    },
+    {
+     "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+     "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-21T13:28:07+00:00",
+     "s": 1
+    },
+    {
+     "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+     "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
+     "source": "Decrypt",
+     "time": "2026-12-21T13:27:48+00:00",
+     "s": 1
+    },
+    {
+     "title": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
+     "source": "The Block",
+     "time": "2026-12-21T13:01:10+00:00",
+     "s": 1
+    },
+    {
+     "title": "How a gold loss can push Bitcoin futures closer to liquidation on Binance",
+     "link": "https://cryptoslate.com/a-gold-loss-can-squeeze-a-bitcoin-futures-position-on-binance/",
+     "source": "CryptoSlate",
+     "time": "2026-12-21T12:40:13+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+     "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-21T10:08:20+00:00",
+     "s": 0
+    },
+    {
+     "title": "HYPE/BTC Hits a Record on Hyperliquid After a 14.55% Jump in 7 Days",
+     "link": "https://bitcoinist.com/hype-btc-record-hyperliquid-open-interest/",
+     "source": "Bitcoinist",
+     "time": "2026-12-21T08:18:50+00:00",
+     "s": 1
+    },
     {
      "title": "Bitcoin Could Double From Its December Low and Still End 2026 in the Red",
      "link": "https://bitcoinist.com/bitcoin-back-to-back-annual-losses/",
@@ -38,77 +122,42 @@
      "source": "Cointelegraph",
      "time": "2026-12-20T19:00:00+00:00",
      "s": 0
-    },
-    {
-     "title": "When can France’s tax rules block a Bitcoin withdrawal?",
-     "link": "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/",
-     "source": "CryptoSlate",
-     "time": "2026-12-20T18:18:22+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
-     "source": "The Block",
-     "time": "2026-12-20T18:12:08+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin slips below $47,000 as weekend spot buying fades",
-     "link": "https://cryptoslate.com/bitcoin-slips-below-47000-as-weekend-spot-buying-fades/",
-     "source": "CryptoSlate",
-     "time": "2026-12-20T15:00:50+00:00",
-     "s": 1
-    },
-    {
-     "title": "Can Bitcoin Hit $50,000 Again? Why the 50% Odds Are Hard to Verify",
-     "link": "https://bitcoinist.com/bitcoin-price-50000-year-end-odds/",
-     "source": "Bitcoinist",
-     "time": "2026-12-20T14:15:06+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin Lost 31% in 3 Days. Then Came the Bank Collapse Warning",
-     "link": "https://bitcoinist.com/bitcoin-bank-collapse-warning/",
-     "source": "Bitcoinist",
-     "time": "2026-12-20T13:45:50+00:00",
-     "s": -1
-    },
-    {
-     "title": "BlackRock’s Bitcoin ETF drew $19 million. The other 11 had $6 million in net outflows",
-     "link": "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
-     "source": "CryptoSlate",
-     "time": "2026-12-20T11:12:09+00:00",
-     "s": 0
-    },
-    {
-     "title": "Coinbase could withhold 24% of your Bitcoin sale even if you sell at a loss",
-     "link": "https://cryptoslate.com/coinbase-could-block-your-first-bitcoin-sale-of-2027/",
-     "source": "CryptoSlate",
-     "time": "2026-12-20T08:30:31+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin’s 7% Rebound Has a Problem: Binance Futures Are Going Quiet",
-     "link": "https://bitcoinist.com/bitcoin-futures-binance-momentum/",
-     "source": "Bitcoinist",
-     "time": "2026-12-20T06:53:00+00:00",
-     "s": 1
-    },
-    {
-     "title": "Bitcoin Exchange Outflows: Just 10 Transfers Moved 63,288 BTC",
-     "link": "https://bitcoinist.com/bitcoin-exchange-outflows-63288-btc/",
-     "source": "Bitcoinist",
-     "time": "2026-12-20T06:28:08+00:00",
-     "s": -1
     }
    ]
   },
   "ETH": {
-   "pos": 0,
+   "pos": 1,
    "neg": 0,
-   "count": 1,
+   "count": 5,
    "items": [
+    {
+     "title": "Zilliqa has frozen its blockchain. Who can claim ZIL on Ethereum?",
+     "link": "https://cryptoslate.com/zilliqas-blockchain-has-frozen-how-can-holders-get-their-zil-back/",
+     "source": "CryptoSlate",
+     "time": "2026-12-21T14:40:40+00:00",
+     "s": 0
+    },
+    {
+     "title": "Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
+     "link": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
+     "source": "The Block",
+     "time": "2026-12-21T14:40:32+00:00",
+     "s": 1
+    },
+    {
+     "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
+     "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
+     "source": "Decrypt",
+     "time": "2026-12-21T14:28:41+00:00",
+     "s": 0
+    },
+    {
+     "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
+     "link": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+     "source": "The Block",
+     "time": "2026-12-21T08:26:17+00:00",
+     "s": 0
+    },
     {
      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
      "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -120,9 +169,17 @@
   },
   "SOL": {
    "pos": 0,
-   "neg": 0,
-   "count": 0,
-   "items": []
+   "neg": 1,
+   "count": 1,
+   "items": [
+    {
+     "title": "Gala Games warns against trading GALA on Solana as Kraken and Bitget report transfer disruptions",
+     "link": "https://cryptoslate.com/gala-games-warns-against-trading-gala-on-solana-as-kraken-and-bitget-report-transfer-disruptions/",
+     "source": "CryptoSlate",
+     "time": "2026-12-21T10:20:44+00:00",
+     "s": -1
+    }
+   ]
   },
   "BNB": {
    "pos": 0,
@@ -136,17 +193,17 @@
    "count": 2,
    "items": [
     {
+     "title": "Does Ripple’s $3 Billion Stablecoin Really Drive XRP Demand?",
+     "link": "https://bitcoinist.com/xrp-demand-ripple-rlusd-payments/",
+     "source": "Bitcoinist",
+     "time": "2026-12-21T16:40:30+00:00",
+     "s": 0
+    },
+    {
      "title": "XRP Whales Send the Least to Binance in 6 Years. Why Is XRP Still Falling?",
      "link": "https://bitcoinist.com/xrp-whale-inflows-binance-six-year-low/",
      "source": "Bitcoinist",
      "time": "2026-12-21T05:05:26+00:00",
-     "s": 0
-    },
-    {
-     "title": "Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?",
-     "link": "https://cryptoslate.com/a-4-84-million-base-pool-offers-xrp-holders-another-route-to-rlusd/",
-     "source": "CryptoSlate",
-     "time": "2026-12-20T17:18:17+00:00",
      "s": 0
     }
    ]
@@ -172,10 +229,18 @@
    "items": []
   },
   "HYPE": {
-   "pos": 0,
+   "pos": 1,
    "neg": 0,
-   "count": 0,
-   "items": []
+   "count": 1,
+   "items": [
+    {
+     "title": "HYPE/BTC Hits a Record on Hyperliquid After a 14.55% Jump in 7 Days",
+     "link": "https://bitcoinist.com/hype-btc-record-hyperliquid-open-interest/",
+     "source": "Bitcoinist",
+     "time": "2026-12-21T08:18:50+00:00",
+     "s": 1
+    }
+   ]
   },
   "ASTER": {
    "pos": 0,
@@ -197,9 +262,17 @@
   },
   "XAU": {
    "pos": 0,
-   "neg": 0,
-   "count": 0,
-   "items": []
+   "neg": 1,
+   "count": 1,
+   "items": [
+    {
+     "title": "How a gold loss can push Bitcoin futures closer to liquidation on Binance",
+     "link": "https://cryptoslate.com/a-gold-loss-can-squeeze-a-bitcoin-futures-position-on-binance/",
+     "source": "CryptoSlate",
+     "time": "2026-12-21T12:40:13+00:00",
+     "s": -1
+    }
+   ]
   }
  }
 }
