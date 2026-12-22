@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T00:54:37.224685+00:00",
+ "updated": "2026-12-22T07:13:00.982422+00:00",
  "window_hours": 48,
- "headlines": 67,
+ "headlines": 69,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,23 +14,37 @@
  },
  "coins": {
   "BTC": {
-   "pos": 5,
+   "pos": 4,
    "neg": 3,
    "count": 15,
    "items": [
+    {
+     "title": "Bitcoin Selling Pressure Eases but Sellers Still Lead by $85M a Day",
+     "link": "https://bitcoinist.com/bitcoin-selling-pressure-coinbase-binance/",
+     "source": "Bitcoinist",
+     "time": "2026-12-22T07:01:11+00:00",
+     "s": 0
+    },
+    {
+     "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+     "source": "The Block",
+     "time": "2026-12-22T04:45:00+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin holders move 1.6 million BTC away from addresses with exposed public keys",
+     "link": "https://cryptoslate.com/bitcoin-holders-move-1-6-million-btc-away-from-addresses-with-exposed-public-keys/",
+     "source": "CryptoSlate",
+     "time": "2026-12-22T02:30:14+00:00",
+     "s": 0
+    },
     {
      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
      "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-22T00:25:54+00:00",
      "s": -1
-    },
-    {
-     "title": "CFTC gives Bitcoin traders a new window into Wall Street’s futures positions",
-     "link": "https://cryptoslate.com/bitcoin-traders-now-get-two-cme-positioning-snapshots-a-week/",
-     "source": "CryptoSlate",
-     "time": "2026-12-21T18:10:41+00:00",
-     "s": 0
     },
     {
      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
@@ -40,24 +54,10 @@
      "s": -1
     },
     {
-     "title": "Adam Back thinks Satoshi will move his Bitcoin. What would that actually prove?",
-     "link": "https://cryptoslate.com/adam-back-thinks-satoshi-will-move-his-bitcoin-what-would-that-actually-prove/",
-     "source": "CryptoSlate",
-     "time": "2026-12-21T17:00:10+00:00",
-     "s": 0
-    },
-    {
      "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
      "link": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
      "source": "The Block",
      "time": "2026-12-21T15:57:35+00:00",
-     "s": 1
-    },
-    {
-     "title": "Strategy bought 1,500 BTC and spent nearly five times as much buying back STRC",
-     "link": "https://cryptoslate.com/strategys-biggest-bitcoin-purchase-of-q4-is-overshadowed-by-growing-strc-repurchases/",
-     "source": "CryptoSlate",
-     "time": "2026-12-21T15:30:40+00:00",
      "s": 1
     },
     {
@@ -131,6 +131,13 @@
    "count": 7,
    "items": [
     {
+     "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+     "source": "The Block",
+     "time": "2026-12-22T04:45:00+00:00",
+     "s": 0
+    },
+    {
      "title": "BitMine has $9.3 billion in Ethereum but just $211 million in cash and marketable securities",
      "link": "https://cryptoslate.com/bitmine-has-9-3-billion-in-ethereum-but-just-211-million-in-cash-and-marketable-securities/",
      "source": "CryptoSlate",
@@ -143,13 +150,6 @@
      "source": "Cointelegraph",
      "time": "2026-12-21T18:26:41+00:00",
      "s": -1
-    },
-    {
-     "title": "Zilliqa has frozen its blockchain. Who can claim ZIL on Ethereum?",
-     "link": "https://cryptoslate.com/zilliqas-blockchain-has-frozen-how-can-holders-get-their-zil-back/",
-     "source": "CryptoSlate",
-     "time": "2026-12-21T14:40:40+00:00",
-     "s": 0
     },
     {
      "title": "Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
@@ -184,8 +184,15 @@
   "SOL": {
    "pos": 0,
    "neg": 1,
-   "count": 3,
+   "count": 4,
    "items": [
+    {
+     "title": "Solana Price Falls 4.56% in 24 Hours, Erasing 74% of a 6 Day Gain",
+     "link": "https://bitcoinist.com/solana-price-six-day-gain-december/",
+     "source": "Bitcoinist",
+     "time": "2026-12-22T06:02:41+00:00",
+     "s": 0
+    },
     {
      "title": "Solana validators need 108,000 SOL in stake just to cover their voting fees",
      "link": "https://cryptoslate.com/solana-validators-need-108000-sol-in-stake-just-to-cover-their-voting-fees/",
