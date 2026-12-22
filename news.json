@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T18:02:53.259196+00:00",
+ "updated": "2026-12-22T00:54:37.224685+00:00",
  "window_hours": 48,
- "headlines": 59,
+ "headlines": 67,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,13 +14,27 @@
  },
  "coins": {
   "BTC": {
-   "pos": 6,
-   "neg": 5,
-   "count": 18,
+   "pos": 5,
+   "neg": 3,
+   "count": 15,
    "items": [
     {
+     "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+     "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-22T00:25:54+00:00",
+     "s": -1
+    },
+    {
+     "title": "CFTC gives Bitcoin traders a new window into Wall Street’s futures positions",
+     "link": "https://cryptoslate.com/bitcoin-traders-now-get-two-cme-positioning-snapshots-a-week/",
+     "source": "CryptoSlate",
+     "time": "2026-12-21T18:10:41+00:00",
+     "s": 0
+    },
+    {
      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-     "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-21T17:42:56+00:00",
      "s": -1
@@ -82,32 +96,11 @@
      "s": 1
     },
     {
-     "title": "How a gold loss can push Bitcoin futures closer to liquidation on Binance",
-     "link": "https://cryptoslate.com/a-gold-loss-can-squeeze-a-bitcoin-futures-position-on-binance/",
-     "source": "CryptoSlate",
-     "time": "2026-12-21T12:40:13+00:00",
-     "s": -1
-    },
-    {
      "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
      "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-21T10:08:20+00:00",
      "s": 0
-    },
-    {
-     "title": "HYPE/BTC Hits a Record on Hyperliquid After a 14.55% Jump in 7 Days",
-     "link": "https://bitcoinist.com/hype-btc-record-hyperliquid-open-interest/",
-     "source": "Bitcoinist",
-     "time": "2026-12-21T08:18:50+00:00",
-     "s": 1
-    },
-    {
-     "title": "Bitcoin Could Double From Its December Low and Still End 2026 in the Red",
-     "link": "https://bitcoinist.com/bitcoin-back-to-back-annual-losses/",
-     "source": "Bitcoinist",
-     "time": "2026-12-21T07:41:48+00:00",
-     "s": -1
     },
     {
      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
@@ -122,14 +115,35 @@
      "source": "Cointelegraph",
      "time": "2026-12-20T19:00:00+00:00",
      "s": 0
+    },
+    {
+     "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+     "source": "The Block",
+     "time": "2026-12-20T18:12:08+00:00",
+     "s": -1
     }
    ]
   },
   "ETH": {
    "pos": 1,
-   "neg": 0,
-   "count": 5,
+   "neg": 1,
+   "count": 7,
    "items": [
+    {
+     "title": "BitMine has $9.3 billion in Ethereum but just $211 million in cash and marketable securities",
+     "link": "https://cryptoslate.com/bitmine-has-9-3-billion-in-ethereum-but-just-211-million-in-cash-and-marketable-securities/",
+     "source": "CryptoSlate",
+     "time": "2026-12-21T21:30:18+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+     "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-21T18:26:41+00:00",
+     "s": -1
+    },
     {
      "title": "Zilliqa has frozen its blockchain. Who can claim ZIL on Ethereum?",
      "link": "https://cryptoslate.com/zilliqas-blockchain-has-frozen-how-can-holders-get-their-zil-back/",
@@ -170,14 +184,28 @@
   "SOL": {
    "pos": 0,
    "neg": 1,
-   "count": 1,
+   "count": 3,
    "items": [
     {
-     "title": "Gala Games warns against trading GALA on Solana as Kraken and Bitget report transfer disruptions",
-     "link": "https://cryptoslate.com/gala-games-warns-against-trading-gala-on-solana-as-kraken-and-bitget-report-transfer-disruptions/",
+     "title": "Solana validators need 108,000 SOL in stake just to cover their voting fees",
+     "link": "https://cryptoslate.com/solana-validators-need-108000-sol-in-stake-just-to-cover-their-voting-fees/",
      "source": "CryptoSlate",
-     "time": "2026-12-21T10:20:44+00:00",
+     "time": "2026-12-21T22:40:55+00:00",
+     "s": 0
+    },
+    {
+     "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+     "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-21T19:25:26+00:00",
      "s": -1
+    },
+    {
+     "title": "Solana Has Lost $60 Three Times. Can SOL Hold It by Year End?",
+     "link": "https://bitcoinist.com/solana-price-prediction-60-december/",
+     "source": "Bitcoinist",
+     "time": "2026-12-21T18:13:09+00:00",
+     "s": 0
     }
    ]
   },
@@ -190,20 +218,13 @@
   "XRP": {
    "pos": 0,
    "neg": 0,
-   "count": 2,
+   "count": 1,
    "items": [
     {
      "title": "Does Ripple’s $3 Billion Stablecoin Really Drive XRP Demand?",
      "link": "https://bitcoinist.com/xrp-demand-ripple-rlusd-payments/",
      "source": "Bitcoinist",
      "time": "2026-12-21T16:40:30+00:00",
-     "s": 0
-    },
-    {
-     "title": "XRP Whales Send the Least to Binance in 6 Years. Why Is XRP Still Falling?",
-     "link": "https://bitcoinist.com/xrp-whale-inflows-binance-six-year-low/",
-     "source": "Bitcoinist",
-     "time": "2026-12-21T05:05:26+00:00",
      "s": 0
     }
    ]
@@ -229,18 +250,10 @@
    "items": []
   },
   "HYPE": {
-   "pos": 1,
+   "pos": 0,
    "neg": 0,
-   "count": 1,
-   "items": [
-    {
-     "title": "HYPE/BTC Hits a Record on Hyperliquid After a 14.55% Jump in 7 Days",
-     "link": "https://bitcoinist.com/hype-btc-record-hyperliquid-open-interest/",
-     "source": "Bitcoinist",
-     "time": "2026-12-21T08:18:50+00:00",
-     "s": 1
-    }
-   ]
+   "count": 0,
+   "items": []
   },
   "ASTER": {
    "pos": 0,
@@ -262,17 +275,9 @@
   },
   "XAU": {
    "pos": 0,
-   "neg": 1,
-   "count": 1,
-   "items": [
-    {
-     "title": "How a gold loss can push Bitcoin futures closer to liquidation on Binance",
-     "link": "https://cryptoslate.com/a-gold-loss-can-squeeze-a-bitcoin-futures-position-on-binance/",
-     "source": "CryptoSlate",
-     "time": "2026-12-21T12:40:13+00:00",
-     "s": -1
-    }
-   ]
+   "neg": 0,
+   "count": 0,
+   "items": []
   }
  }
 }
