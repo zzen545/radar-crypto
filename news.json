@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T07:13:00.982422+00:00",
+ "updated": "2026-12-22T15:10:57.724664+00:00",
  "window_hours": 48,
- "headlines": 69,
+ "headlines": 75,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -15,9 +15,65 @@
  "coins": {
   "BTC": {
    "pos": 4,
-   "neg": 3,
-   "count": 15,
+   "neg": 5,
+   "count": 20,
    "items": [
+    {
+     "title": "Bitcoin’s lending market faces a $319 million liquidation cliff",
+     "link": "https://cryptoslate.com/bitcoins-lending-market-faces-a-319-million-liquidation-cliff/",
+     "source": "CryptoSlate",
+     "time": "2026-12-22T13:30:34+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
+     "link": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-22T13:00:00+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin Lightning is modernizing its wallet infrastructure but the transition comes with a catch",
+     "link": "https://cryptoslate.com/bitcoin-lightning-is-modernizing-its-wallet-infrastructure-but-the-transition-comes-with-a-catch/",
+     "source": "CryptoSlate",
+     "time": "2026-12-22T12:10:42+00:00",
+     "s": 0
+    },
+    {
+     "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+     "link": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-22T11:40:44+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+     "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-22T10:14:15+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce",
+     "link": "https://cryptoslate.com/bitcoin-etfs-are-losing-billions-in-a-reversal-even-the-dot-com-crash-failed-to-produce/",
+     "source": "CryptoSlate",
+     "time": "2026-12-22T09:50:59+00:00",
+     "s": -1
+    },
+    {
+     "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+     "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-22T09:27:56+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin Exchange Inflows Fell 58% Last Christmas but the Network Got Busier",
+     "link": "https://bitcoinist.com/bitcoin-exchange-inflows-christmas/",
+     "source": "Bitcoinist",
+     "time": "2026-12-22T08:15:52+00:00",
+     "s": 0
+    },
     {
      "title": "Bitcoin Selling Pressure Eases but Sellers Still Lead by $85M a Day",
      "link": "https://bitcoinist.com/bitcoin-selling-pressure-coinbase-binance/",
@@ -61,87 +117,45 @@
      "s": 1
     },
     {
-     "title": "Bitcoin Demand Tops 500,000 BTC. Why Is the Price Still Falling?",
-     "link": "https://bitcoinist.com/bitcoin-demand-futures-whales/",
-     "source": "Bitcoinist",
-     "time": "2026-12-21T15:05:36+00:00",
-     "s": 0
-    },
-    {
      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
      "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
      "source": "Decrypt",
      "time": "2026-12-21T13:35:36+00:00",
      "s": 0
-    },
-    {
-     "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-     "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-21T13:28:07+00:00",
-     "s": 1
-    },
-    {
-     "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
-     "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
-     "source": "Decrypt",
-     "time": "2026-12-21T13:27:48+00:00",
-     "s": 1
-    },
-    {
-     "title": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
-     "source": "The Block",
-     "time": "2026-12-21T13:01:10+00:00",
-     "s": 1
-    },
-    {
-     "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-     "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-21T10:08:20+00:00",
-     "s": 0
-    },
-    {
-     "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
-     "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-21T03:52:03+00:00",
-     "s": 0
-    },
-    {
-     "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-     "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-20T19:00:00+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
-     "source": "The Block",
-     "time": "2026-12-20T18:12:08+00:00",
-     "s": -1
     }
    ]
   },
   "ETH": {
    "pos": 1,
    "neg": 1,
-   "count": 7,
+   "count": 8,
    "items": [
+    {
+     "title": "Metis says its Ethereum bridge is back online but a 12,025-token funding gap remains",
+     "link": "https://cryptoslate.com/metis-says-its-ethereum-bridge-is-back-online-but-a-12025-token-funding-gap-remains/",
+     "source": "CryptoSlate",
+     "time": "2026-12-22T14:40:38+00:00",
+     "s": 0
+    },
+    {
+     "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
+     "link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
+     "source": "Decrypt",
+     "time": "2026-12-22T13:06:49+00:00",
+     "s": 0
+    },
+    {
+     "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+     "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-22T09:27:56+00:00",
+     "s": 0
+    },
     {
      "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
      "source": "The Block",
      "time": "2026-12-22T04:45:00+00:00",
-     "s": 0
-    },
-    {
-     "title": "BitMine has $9.3 billion in Ethereum but just $211 million in cash and marketable securities",
-     "link": "https://cryptoslate.com/bitmine-has-9-3-billion-in-ethereum-but-just-211-million-in-cash-and-marketable-securities/",
-     "source": "CryptoSlate",
-     "time": "2026-12-21T21:30:18+00:00",
      "s": 0
     },
     {
@@ -171,20 +185,13 @@
      "source": "The Block",
      "time": "2026-12-21T08:26:17+00:00",
      "s": 0
-    },
-    {
-     "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-     "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-20T09:05:00+00:00",
-     "s": 0
     }
    ]
   },
   "SOL": {
    "pos": 0,
    "neg": 1,
-   "count": 4,
+   "count": 2,
    "items": [
     {
      "title": "Solana Price Falls 4.56% in 24 Hours, Erasing 74% of a 6 Day Gain",
@@ -194,25 +201,11 @@
      "s": 0
     },
     {
-     "title": "Solana validators need 108,000 SOL in stake just to cover their voting fees",
-     "link": "https://cryptoslate.com/solana-validators-need-108000-sol-in-stake-just-to-cover-their-voting-fees/",
-     "source": "CryptoSlate",
-     "time": "2026-12-21T22:40:55+00:00",
-     "s": 0
-    },
-    {
      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
      "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-21T19:25:26+00:00",
      "s": -1
-    },
-    {
-     "title": "Solana Has Lost $60 Three Times. Can SOL Hold It by Year End?",
-     "link": "https://bitcoinist.com/solana-price-prediction-60-december/",
-     "source": "Bitcoinist",
-     "time": "2026-12-21T18:13:09+00:00",
-     "s": 0
     }
    ]
   },
@@ -225,16 +218,8 @@
   "XRP": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
-   "items": [
-    {
-     "title": "Does Ripple’s $3 Billion Stablecoin Really Drive XRP Demand?",
-     "link": "https://bitcoinist.com/xrp-demand-ripple-rlusd-payments/",
-     "source": "Bitcoinist",
-     "time": "2026-12-21T16:40:30+00:00",
-     "s": 0
-    }
-   ]
+   "count": 0,
+   "items": []
   },
   "DOGE": {
    "pos": 0,
