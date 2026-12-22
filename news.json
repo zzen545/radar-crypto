@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T15:10:57.724664+00:00",
+ "updated": "2026-12-22T20:55:46.766862+00:00",
  "window_hours": 48,
- "headlines": 75,
+ "headlines": 79,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,10 +14,52 @@
  },
  "coins": {
   "BTC": {
-   "pos": 4,
+   "pos": 6,
    "neg": 5,
-   "count": 20,
+   "count": 23,
    "items": [
+    {
+     "title": "South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale",
+     "link": "https://cryptoslate.com/south-korea-could-lose-40-of-its-publicly-listed-corporate-bitcoin-holdings-in-one-sale/",
+     "source": "CryptoSlate",
+     "time": "2026-12-22T20:10:22+00:00",
+     "s": 1
+    },
+    {
+     "title": "Altcoins Are Beating Bitcoin for All the Wrong Reasons. Is Altseason Still Coming?",
+     "link": "https://bitcoinist.com/altcoin-season-bitcoin-rally/",
+     "source": "Bitcoinist",
+     "time": "2026-12-22T19:40:09+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+     "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-22T17:15:35+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin reclaims $45,000 as massive wallet reshuffling distorts market signals",
+     "link": "https://cryptoslate.com/bitcoin-reclaims-45000-as-massive-wallet-reshuffling-distorts-market-signals/",
+     "source": "CryptoSlate",
+     "time": "2026-12-22T16:00:34+00:00",
+     "s": 0
+    },
+    {
+     "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+     "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+     "source": "Decrypt",
+     "time": "2026-12-22T15:18:13+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin ETF Holders Need a 67% Rally to Erase a 40% Loss",
+     "link": "https://bitcoinist.com/bitcoin-etf-holders-40-percent-loss/",
+     "source": "Bitcoinist",
+     "time": "2026-12-22T15:12:49+00:00",
+     "s": 1
+    },
     {
      "title": "Bitcoin’s lending market faces a $319 million liquidation cliff",
      "link": "https://cryptoslate.com/bitcoins-lending-market-faces-a-319-million-liquidation-cliff/",
@@ -79,48 +121,6 @@
      "link": "https://bitcoinist.com/bitcoin-selling-pressure-coinbase-binance/",
      "source": "Bitcoinist",
      "time": "2026-12-22T07:01:11+00:00",
-     "s": 0
-    },
-    {
-     "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
-     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
-     "source": "The Block",
-     "time": "2026-12-22T04:45:00+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin holders move 1.6 million BTC away from addresses with exposed public keys",
-     "link": "https://cryptoslate.com/bitcoin-holders-move-1-6-million-btc-away-from-addresses-with-exposed-public-keys/",
-     "source": "CryptoSlate",
-     "time": "2026-12-22T02:30:14+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-     "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-22T00:25:54+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-     "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-21T17:42:56+00:00",
-     "s": -1
-    },
-    {
-     "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
-     "link": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
-     "source": "The Block",
-     "time": "2026-12-21T15:57:35+00:00",
-     "s": 1
-    },
-    {
-     "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-     "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
-     "source": "Decrypt",
-     "time": "2026-12-21T13:35:36+00:00",
      "s": 0
     }
    ]
@@ -191,15 +191,8 @@
   "SOL": {
    "pos": 0,
    "neg": 1,
-   "count": 2,
+   "count": 1,
    "items": [
-    {
-     "title": "Solana Price Falls 4.56% in 24 Hours, Erasing 74% of a 6 Day Gain",
-     "link": "https://bitcoinist.com/solana-price-six-day-gain-december/",
-     "source": "Bitcoinist",
-     "time": "2026-12-22T06:02:41+00:00",
-     "s": 0
-    },
     {
      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
      "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -218,8 +211,16 @@
   "XRP": {
    "pos": 0,
    "neg": 0,
-   "count": 0,
-   "items": []
+   "count": 1,
+   "items": [
+    {
+     "title": "XRP Price Prediction: Is $0.72 Next After Two Failed Runs at $0.80?",
+     "link": "https://bitcoinist.com/xrp-price-prediction-072-080/",
+     "source": "Bitcoinist",
+     "time": "2026-12-22T18:45:57+00:00",
+     "s": 0
+    }
+   ]
   },
   "DOGE": {
    "pos": 0,
