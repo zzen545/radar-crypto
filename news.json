@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T00:56:54.765672+00:00",
+ "updated": "2026-12-23T06:51:57.477117+00:00",
  "window_hours": 48,
- "headlines": 78,
+ "headlines": 79,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,10 +14,38 @@
  },
  "coins": {
   "BTC": {
-   "pos": 7,
-   "neg": 4,
-   "count": 22,
+   "pos": 9,
+   "neg": 3,
+   "count": 21,
    "items": [
+    {
+     "title": "Why Two Bitcoin Whales Want Out Just Above $48,000",
+     "link": "https://bitcoinist.com/bitcoin-whales-sell-orders-48000/",
+     "source": "Bitcoinist",
+     "time": "2026-12-23T06:21:43+00:00",
+     "s": 0
+    },
+    {
+     "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
+     "source": "The Block",
+     "time": "2026-12-23T06:00:00+00:00",
+     "s": 1
+    },
+    {
+     "title": "Bitcoin’s 6.6% Rally Can’t End a 48 Day Losing Streak for Short Term Holders",
+     "link": "https://bitcoinist.com/bitcoin-short-term-holders-loss-streak/",
+     "source": "Bitcoinist",
+     "time": "2026-12-23T04:45:12+00:00",
+     "s": 1
+    },
+    {
+     "title": "BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million",
+     "link": "https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/",
+     "source": "CryptoSlate",
+     "time": "2026-12-23T01:10:05+00:00",
+     "s": 1
+    },
     {
      "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
      "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
@@ -47,13 +75,6 @@
      "s": -1
     },
     {
-     "title": "Bitcoin reclaims $45,000 as massive wallet reshuffling distorts market signals",
-     "link": "https://cryptoslate.com/bitcoin-reclaims-45000-as-massive-wallet-reshuffling-distorts-market-signals/",
-     "source": "CryptoSlate",
-     "time": "2026-12-22T16:00:34+00:00",
-     "s": 0
-    },
-    {
      "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
      "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
      "source": "Decrypt",
@@ -66,13 +87,6 @@
      "source": "Bitcoinist",
      "time": "2026-12-22T15:12:49+00:00",
      "s": 1
-    },
-    {
-     "title": "Bitcoin’s lending market faces a $319 million liquidation cliff",
-     "link": "https://cryptoslate.com/bitcoins-lending-market-faces-a-319-million-liquidation-cliff/",
-     "source": "CryptoSlate",
-     "time": "2026-12-22T13:30:34+00:00",
-     "s": -1
     },
     {
      "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
@@ -103,20 +117,6 @@
      "s": 0
     },
     {
-     "title": "Bitcoin Exchange Inflows Fell 58% Last Christmas but the Network Got Busier",
-     "link": "https://bitcoinist.com/bitcoin-exchange-inflows-christmas/",
-     "source": "Bitcoinist",
-     "time": "2026-12-22T08:15:52+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin Selling Pressure Eases but Sellers Still Lead by $85M a Day",
-     "link": "https://bitcoinist.com/bitcoin-selling-pressure-coinbase-binance/",
-     "source": "Bitcoinist",
-     "time": "2026-12-22T07:01:11+00:00",
-     "s": 0
-    },
-    {
      "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
      "source": "The Block",
@@ -126,22 +126,22 @@
    ]
   },
   "ETH": {
-   "pos": 1,
+   "pos": 2,
    "neg": 1,
    "count": 9,
    "items": [
+    {
+     "title": "BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million",
+     "link": "https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/",
+     "source": "CryptoSlate",
+     "time": "2026-12-23T01:10:05+00:00",
+     "s": 1
+    },
     {
      "title": "Ethereum’s layer-2 shakeout deepens as Eclipse becomes the latest blockchain to shut down",
      "link": "https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/",
      "source": "CryptoSlate",
      "time": "2026-12-22T21:30:07+00:00",
-     "s": 0
-    },
-    {
-     "title": "Metis says its Ethereum bridge is back online but a 12,025-token funding gap remains",
-     "link": "https://cryptoslate.com/metis-says-its-ethereum-bridge-is-back-online-but-a-12025-token-funding-gap-remains/",
-     "source": "CryptoSlate",
-     "time": "2026-12-22T14:40:38+00:00",
      "s": 0
     },
     {
