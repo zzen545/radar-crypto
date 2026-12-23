@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T20:55:46.766862+00:00",
+ "updated": "2026-12-23T00:56:54.765672+00:00",
  "window_hours": 48,
- "headlines": 79,
+ "headlines": 78,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,10 +14,17 @@
  },
  "coins": {
   "BTC": {
-   "pos": 6,
-   "neg": 5,
-   "count": 23,
+   "pos": 7,
+   "neg": 4,
+   "count": 22,
    "items": [
+    {
+     "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+     "source": "The Block",
+     "time": "2026-12-22T21:25:07+00:00",
+     "s": 1
+    },
     {
      "title": "South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale",
      "link": "https://cryptoslate.com/south-korea-could-lose-40-of-its-publicly-listed-corporate-bitcoin-holdings-in-one-sale/",
@@ -75,13 +82,6 @@
      "s": 0
     },
     {
-     "title": "Bitcoin Lightning is modernizing its wallet infrastructure but the transition comes with a catch",
-     "link": "https://cryptoslate.com/bitcoin-lightning-is-modernizing-its-wallet-infrastructure-but-the-transition-comes-with-a-catch/",
-     "source": "CryptoSlate",
-     "time": "2026-12-22T12:10:42+00:00",
-     "s": 0
-    },
-    {
      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
      "link": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
@@ -94,13 +94,6 @@
      "source": "Cointelegraph",
      "time": "2026-12-22T10:14:15+00:00",
      "s": 0
-    },
-    {
-     "title": "Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce",
-     "link": "https://cryptoslate.com/bitcoin-etfs-are-losing-billions-in-a-reversal-even-the-dot-com-crash-failed-to-produce/",
-     "source": "CryptoSlate",
-     "time": "2026-12-22T09:50:59+00:00",
-     "s": -1
     },
     {
      "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
@@ -122,14 +115,28 @@
      "source": "Bitcoinist",
      "time": "2026-12-22T07:01:11+00:00",
      "s": 0
+    },
+    {
+     "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+     "source": "The Block",
+     "time": "2026-12-22T04:45:00+00:00",
+     "s": 0
     }
    ]
   },
   "ETH": {
    "pos": 1,
    "neg": 1,
-   "count": 8,
+   "count": 9,
    "items": [
+    {
+     "title": "Ethereum’s layer-2 shakeout deepens as Eclipse becomes the latest blockchain to shut down",
+     "link": "https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/",
+     "source": "CryptoSlate",
+     "time": "2026-12-22T21:30:07+00:00",
+     "s": 0
+    },
     {
      "title": "Metis says its Ethereum bridge is back online but a 12,025-token funding gap remains",
      "link": "https://cryptoslate.com/metis-says-its-ethereum-bridge-is-back-online-but-a-12025-token-funding-gap-remains/",
@@ -211,8 +218,15 @@
   "XRP": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
+   "count": 2,
    "items": [
+    {
+     "title": "Flare’s 148 million XRP vault reveals why backing and liquidity are different",
+     "link": "https://cryptoslate.com/flares-148-million-xrp-vault-reveals-why-backing-and-liquidity-are-different/",
+     "source": "CryptoSlate",
+     "time": "2026-12-22T22:40:49+00:00",
+     "s": 0
+    },
     {
      "title": "XRP Price Prediction: Is $0.72 Next After Two Failed Runs at $0.80?",
      "link": "https://bitcoinist.com/xrp-price-prediction-072-080/",
@@ -225,16 +239,8 @@
   "DOGE": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
-   "items": [
-    {
-     "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
-     "link": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
-     "source": "The Block",
-     "time": "2026-12-20T21:13:10+00:00",
-     "s": 0
-    }
-   ]
+   "count": 0,
+   "items": []
   },
   "TAO": {
    "pos": 0,
