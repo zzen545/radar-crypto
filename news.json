@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T06:51:57.477117+00:00",
+ "updated": "2026-12-23T14:33:18.362098+00:00",
  "window_hours": 48,
- "headlines": 79,
+ "headlines": 74,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,10 +14,45 @@
  },
  "coins": {
   "BTC": {
-   "pos": 9,
-   "neg": 3,
-   "count": 21,
+   "pos": 7,
+   "neg": 2,
+   "count": 20,
    "items": [
+    {
+     "title": "Bitcoin has nearly 93,000 pending transactions but miners are seeing little relief",
+     "link": "https://cryptoslate.com/bitcoin-has-nearly-93000-pending-transactions-but-miners-are-seeing-little-relief/",
+     "source": "CryptoSlate",
+     "time": "2026-12-23T12:50:38+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin short squeeze faded as spot sellers took the lead",
+     "link": "https://cryptoslate.com/bitcoin-short-squeeze-faded-as-spot-sellers-took-the-lead/",
+     "source": "CryptoSlate",
+     "time": "2026-12-23T12:14:53+00:00",
+     "s": 0
+    },
+    {
+     "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+     "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+     "source": "Decrypt",
+     "time": "2026-12-23T10:43:50+00:00",
+     "s": 1
+    },
+    {
+     "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+     "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-23T09:38:14+00:00",
+     "s": 1
+    },
+    {
+     "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+     "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-23T09:00:17+00:00",
+     "s": 0
+    },
     {
      "title": "Why Two Bitcoin Whales Want Out Just Above $48,000",
      "link": "https://bitcoinist.com/bitcoin-whales-sell-orders-48000/",
@@ -54,13 +89,6 @@
      "s": 1
     },
     {
-     "title": "South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale",
-     "link": "https://cryptoslate.com/south-korea-could-lose-40-of-its-publicly-listed-corporate-bitcoin-holdings-in-one-sale/",
-     "source": "CryptoSlate",
-     "time": "2026-12-22T20:10:22+00:00",
-     "s": 1
-    },
-    {
      "title": "Altcoins Are Beating Bitcoin for All the Wrong Reasons. Is Altseason Still Coming?",
      "link": "https://bitcoinist.com/altcoin-season-bitcoin-rally/",
      "source": "Bitcoinist",
@@ -82,13 +110,6 @@
      "s": 0
     },
     {
-     "title": "Bitcoin ETF Holders Need a 67% Rally to Erase a 40% Loss",
-     "link": "https://bitcoinist.com/bitcoin-etf-holders-40-percent-loss/",
-     "source": "Bitcoinist",
-     "time": "2026-12-22T15:12:49+00:00",
-     "s": 1
-    },
-    {
      "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
      "link": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
@@ -101,48 +122,34 @@
      "source": "Cointelegraph",
      "time": "2026-12-22T11:40:44+00:00",
      "s": 0
-    },
-    {
-     "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
-     "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-22T10:14:15+00:00",
-     "s": 0
-    },
-    {
-     "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
-     "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-22T09:27:56+00:00",
-     "s": 0
-    },
-    {
-     "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
-     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
-     "source": "The Block",
-     "time": "2026-12-22T04:45:00+00:00",
-     "s": 0
     }
    ]
   },
   "ETH": {
-   "pos": 2,
-   "neg": 1,
-   "count": 9,
+   "pos": 3,
+   "neg": 0,
+   "count": 7,
    "items": [
+    {
+     "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+     "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-23T12:30:44+00:00",
+     "s": 1
+    },
+    {
+     "title": "Ethereum Perpetuals Dominate Binance With 92% of Trading Volume",
+     "link": "https://bitcoinist.com/ethereum-perpetuals-binance-spot-volume/",
+     "source": "Bitcoinist",
+     "time": "2026-12-23T07:36:47+00:00",
+     "s": 0
+    },
     {
      "title": "BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million",
      "link": "https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/",
      "source": "CryptoSlate",
      "time": "2026-12-23T01:10:05+00:00",
      "s": 1
-    },
-    {
-     "title": "Ethereum’s layer-2 shakeout deepens as Eclipse becomes the latest blockchain to shut down",
-     "link": "https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/",
-     "source": "CryptoSlate",
-     "time": "2026-12-22T21:30:07+00:00",
-     "s": 0
     },
     {
      "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
@@ -166,46 +173,32 @@
      "s": 0
     },
     {
-     "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-     "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-21T18:26:41+00:00",
-     "s": -1
-    },
-    {
      "title": "Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
      "link": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
      "source": "The Block",
      "time": "2026-12-21T14:40:32+00:00",
      "s": 1
-    },
-    {
-     "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-     "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
-     "source": "Decrypt",
-     "time": "2026-12-21T14:28:41+00:00",
-     "s": 0
-    },
-    {
-     "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
-     "link": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
-     "source": "The Block",
-     "time": "2026-12-21T08:26:17+00:00",
-     "s": 0
     }
    ]
   },
   "SOL": {
-   "pos": 0,
-   "neg": 1,
-   "count": 1,
+   "pos": 1,
+   "neg": 0,
+   "count": 2,
    "items": [
     {
-     "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-     "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-21T19:25:26+00:00",
-     "s": -1
+     "title": "SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price",
+     "link": "https://cryptoslate.com/sol-strategies-borrowed-millions-to-buy-solana-and-is-now-selling-it-at-a-fraction-of-the-price/",
+     "source": "CryptoSlate",
+     "time": "2026-12-23T10:10:52+00:00",
+     "s": 1
+    },
+    {
+     "title": "Circle’s USDC infrastructure gives Solana an edge in funding cross-chain payments",
+     "link": "https://cryptoslate.com/circles-usdc-infrastructure-gives-solana-an-edge-in-funding-cross-chain-payments/",
+     "source": "CryptoSlate",
+     "time": "2026-12-23T08:55:04+00:00",
+     "s": 0
     }
    ]
   },
@@ -249,10 +242,18 @@
    "items": []
   },
   "HYPE": {
-   "pos": 0,
+   "pos": 1,
    "neg": 0,
-   "count": 0,
-   "items": []
+   "count": 1,
+   "items": [
+    {
+     "title": "Hyperliquid Fees Jump 51%. How Much Goes Back Into HYPE?",
+     "link": "https://bitcoinist.com/hyperliquid-fees-hype-buybacks/",
+     "source": "Bitcoinist",
+     "time": "2026-12-23T14:12:04+00:00",
+     "s": 1
+    }
+   ]
   },
   "ASTER": {
    "pos": 0,
