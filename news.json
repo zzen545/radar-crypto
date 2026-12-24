@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T06:55:55.144384+00:00",
+ "updated": "2026-12-24T14:35:34.477240+00:00",
  "window_hours": 48,
- "headlines": 73,
+ "headlines": 69,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -15,9 +15,30 @@
  "coins": {
   "BTC": {
    "pos": 4,
-   "neg": 4,
-   "count": 19,
+   "neg": 3,
+   "count": 18,
    "items": [
+    {
+     "title": "Bitcoin Buyers Paid $2,200 Extra in South Korea While Coinbase Offered a Discount",
+     "link": "https://bitcoinist.com/bitcoin-premium-korea-coinbase-discount/",
+     "source": "Bitcoinist",
+     "time": "2026-12-24T13:45:17+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin enters Christmas caught between a $51,600 recovery target and renewed sub-$40,000 fears",
+     "link": "https://cryptoslate.com/bitcoin-enters-christmas-caught-between-a-51600-recovery-target-and-renewed-sub-40000-fears/",
+     "source": "CryptoSlate",
+     "time": "2026-12-24T11:20:56+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+     "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-24T09:08:08+00:00",
+     "s": 0
+    },
     {
      "title": "China wants to classify repairing and storing Bitcoin mining rigs as mining itself",
      "link": "https://cryptoslate.com/china-wants-to-classify-repairing-and-storing-bitcoin-mining-rigs-as-mining-itself/",
@@ -61,20 +82,6 @@
      "s": 0
     },
     {
-     "title": "Bitcoin’s inflation selloff was twice as severe as usual despite few surprises in the data",
-     "link": "https://cryptoslate.com/bitcoins-inflation-selloff-was-twice-as-severe-as-usual-despite-few-surprises-in-the-data/",
-     "source": "CryptoSlate",
-     "time": "2026-12-23T19:30:01+00:00",
-     "s": -1
-    },
-    {
-     "title": "Claude estimates just over 300 Bitcoin payments per block with a quantum backup",
-     "link": "https://cryptoslate.com/claude-estimates-just-over-300-bitcoin-payments-per-block-with-a-quantum-backup/",
-     "source": "CryptoSlate",
-     "time": "2026-12-23T19:00:33+00:00",
-     "s": 0
-    },
-    {
      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
      "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
@@ -115,33 +122,19 @@
      "source": "The Block",
      "time": "2026-12-23T06:00:00+00:00",
      "s": 1
-    },
-    {
-     "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
-     "source": "The Block",
-     "time": "2026-12-22T21:25:07+00:00",
-     "s": 1
     }
    ]
   },
   "ETH": {
    "pos": 2,
    "neg": 0,
-   "count": 6,
+   "count": 4,
    "items": [
     {
      "title": "Ethereum plans to suspend a key staking penalty in its January 26 upgrade",
      "link": "https://cryptoslate.com/ethereum-plans-to-suspend-a-key-staking-penalty-in-its-jan-26-upgrade/",
      "source": "CryptoSlate",
      "time": "2026-12-24T03:30:59+00:00",
-     "s": 0
-    },
-    {
-     "title": "Ethereum has 20% more ETH waiting to move between validators than to exit staking",
-     "link": "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking/",
-     "source": "CryptoSlate",
-     "time": "2026-12-23T21:10:00+00:00",
      "s": 0
     },
     {
@@ -164,21 +157,22 @@
      "source": "Cointelegraph",
      "time": "2026-12-23T12:30:44+00:00",
      "s": 1
-    },
-    {
-     "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
-     "link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
-     "source": "Decrypt",
-     "time": "2026-12-22T13:06:49+00:00",
-     "s": 0
     }
    ]
   },
   "SOL": {
    "pos": 0,
    "neg": 0,
-   "count": 0,
-   "items": []
+   "count": 1,
+   "items": [
+    {
+     "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+     "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+     "source": "Decrypt",
+     "time": "2026-12-24T14:01:03+00:00",
+     "s": 0
+    }
+   ]
   },
   "BNB": {
    "pos": 0,
@@ -189,13 +183,20 @@
   "XRP": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
+   "count": 2,
    "items": [
     {
-     "title": "XRP has $52 million in Christmas options and just $206,000 for New Year’s Day",
-     "link": "https://cryptoslate.com/xrp-has-52-million-in-christmas-options-and-just-206000-for-new-years-day/",
+     "title": "Ripple brings forward XRP’s quantum security plans by a year",
+     "link": "https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/",
      "source": "CryptoSlate",
-     "time": "2026-12-23T20:00:56+00:00",
+     "time": "2026-12-24T10:00:58+00:00",
+     "s": 0
+    },
+    {
+     "title": "Ripple’s RLUSD issuer could qualify for a one-year GENIUS Act stablecoin exemption",
+     "link": "https://cryptoslate.com/ripples-rlusd-issuer-could-qualify-for-a-one-year-genius-act-stablecoin-exemption/",
+     "source": "CryptoSlate",
+     "time": "2026-12-24T08:50:50+00:00",
      "s": 0
     }
    ]
@@ -213,18 +214,10 @@
    "items": []
   },
   "HYPE": {
-   "pos": 1,
+   "pos": 0,
    "neg": 0,
-   "count": 1,
-   "items": [
-    {
-     "title": "Hyperliquid Fees Jump 51%. How Much Goes Back Into HYPE?",
-     "link": "https://bitcoinist.com/hyperliquid-fees-hype-buybacks/",
-     "source": "Bitcoinist",
-     "time": "2026-12-23T14:12:04+00:00",
-     "s": 1
-    }
-   ]
+   "count": 0,
+   "items": []
   },
   "ASTER": {
    "pos": 0,
