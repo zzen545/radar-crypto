@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T19:59:29.848347+00:00",
+ "updated": "2026-12-25T23:46:50.372779+00:00",
  "window_hours": 48,
- "headlines": 53,
+ "headlines": 50,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -15,8 +15,8 @@
  "coins": {
   "BTC": {
    "pos": 2,
-   "neg": 4,
-   "count": 15,
+   "neg": 3,
+   "count": 13,
    "items": [
     {
      "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
@@ -96,13 +96,6 @@
      "s": 0
     },
     {
-     "title": "Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules",
-     "link": "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/",
-     "source": "CryptoSlate",
-     "time": "2026-12-24T21:30:14+00:00",
-     "s": -1
-    },
-    {
      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
      "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
@@ -115,34 +108,27 @@
      "source": "Cointelegraph",
      "time": "2026-12-24T09:08:08+00:00",
      "s": 0
-    },
-    {
-     "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-     "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-     "source": "Decrypt",
-     "time": "2026-12-23T20:01:02+00:00",
-     "s": 0
     }
    ]
   },
   "ETH": {
-   "pos": 2,
-   "neg": 0,
-   "count": 5,
+   "pos": 1,
+   "neg": 1,
+   "count": 4,
    "items": [
+    {
+     "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+     "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-25T21:50:46+00:00",
+     "s": -1
+    },
     {
      "title": "Arthur Hayes’ Ethereum Bull Case Has a Hyperliquid Problem",
      "link": "https://bitcoinist.com/arthur-hayes-ethereum-hyperliquid-defi/",
      "source": "Bitcoinist",
      "time": "2026-12-25T06:14:16+00:00",
      "s": 0
-    },
-    {
-     "title": "Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation",
-     "link": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/",
-     "source": "CryptoSlate",
-     "time": "2026-12-24T22:40:48+00:00",
-     "s": 1
     },
     {
      "title": "Ethereum Price Gains 15%. The Road Back to $2,200 Is Longer Than It Looks",
@@ -156,13 +142,6 @@
      "link": "https://bitcoinist.com/hyperliquid-revenue-ethereum-solana-bnb-chain/",
      "source": "Bitcoinist",
      "time": "2026-12-24T15:31:33+00:00",
-     "s": 0
-    },
-    {
-     "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-     "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-     "source": "Decrypt",
-     "time": "2026-12-23T21:01:03+00:00",
      "s": 0
     }
    ]
@@ -212,8 +191,15 @@
   "XRP": {
    "pos": 2,
    "neg": 0,
-   "count": 2,
+   "count": 3,
    "items": [
+    {
+     "title": "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings",
+     "link": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/",
+     "source": "CryptoSlate",
+     "time": "2026-12-25T22:00:12+00:00",
+     "s": 0
+    },
     {
      "title": "XRP Open Interest Jumps $80M Before a 12 Hour Selling Streak on Binance",
      "link": "https://bitcoinist.com/xrp-open-interest-binance-80-million/",
