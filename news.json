@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T20:24:29.983815+00:00",
+ "updated": "2026-12-25T00:29:20.309739+00:00",
  "window_hours": 48,
- "headlines": 67,
+ "headlines": 64,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,10 +14,24 @@
  },
  "coins": {
   "BTC": {
-   "pos": 5,
-   "neg": 0,
-   "count": 16,
+   "pos": 4,
+   "neg": 1,
+   "count": 15,
    "items": [
+    {
+     "title": "Bitcoin’s $9.5 billion Christmas options expiry may be the wrong thing to worry about",
+     "link": "https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/",
+     "source": "CryptoSlate",
+     "time": "2026-12-24T23:50:54+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules",
+     "link": "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/",
+     "source": "CryptoSlate",
+     "time": "2026-12-24T21:30:14+00:00",
+     "s": -1
+    },
     {
      "title": "The Bitcoin you bought first could determine your taxable gains even if you transferred it last",
      "link": "https://cryptoslate.com/the-bitcoin-you-bought-first-could-determine-your-taxable-gains-even-if-you-transferred-it-last/",
@@ -54,24 +68,10 @@
      "s": 0
     },
     {
-     "title": "Bitcoin enters Christmas caught between a $51,600 recovery target and renewed sub-$40,000 fears",
-     "link": "https://cryptoslate.com/bitcoin-enters-christmas-caught-between-a-51600-recovery-target-and-renewed-sub-40000-fears/",
-     "source": "CryptoSlate",
-     "time": "2026-12-24T11:20:56+00:00",
-     "s": 0
-    },
-    {
      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
      "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-24T09:08:08+00:00",
-     "s": 0
-    },
-    {
-     "title": "Starknet Beats Bitcoin by 6 to 1 in a Week. Is There More to Come?",
-     "link": "https://bitcoinist.com/starknet-price-prediction-strk-006/",
-     "source": "Bitcoinist",
-     "time": "2026-12-24T06:20:30+00:00",
      "s": 0
     },
     {
@@ -126,10 +126,24 @@
    ]
   },
   "ETH": {
-   "pos": 2,
+   "pos": 4,
    "neg": 0,
-   "count": 5,
+   "count": 7,
    "items": [
+    {
+     "title": "Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation",
+     "link": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/",
+     "source": "CryptoSlate",
+     "time": "2026-12-24T22:40:48+00:00",
+     "s": 1
+    },
+    {
+     "title": "Ethereum Price Gains 15%. The Road Back to $2,200 Is Longer Than It Looks",
+     "link": "https://bitcoinist.com/ethereum-price-binance-withdrawals-2200/",
+     "source": "Bitcoinist",
+     "time": "2026-12-24T20:21:00+00:00",
+     "s": 1
+    },
     {
      "title": "Ethereum added nearly 1 million ETH. How much did that dilute holders?",
      "link": "https://cryptoslate.com/ethereum-added-nearly-1-million-eth-how-much-did-that-dilute-holders/",
@@ -212,7 +226,7 @@
   "XRP": {
    "pos": 2,
    "neg": 0,
-   "count": 3,
+   "count": 2,
    "items": [
     {
      "title": "XRP ETF split could cash out investors with fewer than 10 shares",
@@ -227,13 +241,6 @@
      "source": "The Block",
      "time": "2026-12-24T17:01:02+00:00",
      "s": 1
-    },
-    {
-     "title": "Ripple brings forward XRP’s quantum security plans by a year",
-     "link": "https://cryptoslate.com/ripple-brings-forward-xrps-quantum-security-plans-by-a-year/",
-     "source": "CryptoSlate",
-     "time": "2026-12-24T10:00:58+00:00",
-     "s": 0
     }
    ]
   },
