@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T14:26:53.096045+00:00",
+ "updated": "2026-12-25T19:59:29.848347+00:00",
  "window_hours": 48,
- "headlines": 55,
+ "headlines": 53,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -15,9 +15,44 @@
  "coins": {
   "BTC": {
    "pos": 2,
-   "neg": 2,
-   "count": 13,
+   "neg": 4,
+   "count": 15,
    "items": [
+    {
+     "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+     "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+     "source": "The Block",
+     "time": "2026-12-25T19:01:02+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+     "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-25T18:00:00+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin could cut its quantum exposure by 27% without touching its oldest coins",
+     "link": "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/",
+     "source": "CryptoSlate",
+     "time": "2026-12-25T17:30:19+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+     "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-25T16:04:58+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus",
+     "link": "https://cryptoslate.com/bitcoins-christmas-rebound-above-50000-brings-56500-into-focus/",
+     "source": "CryptoSlate",
+     "time": "2026-12-25T15:00:50+00:00",
+     "s": 1
+    },
     {
      "title": "Michael Saylor’s Bitcoin security prediction faces a billion-dollar question long before 2140",
      "link": "https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140/",
@@ -68,13 +103,6 @@
      "s": -1
     },
     {
-     "title": "The Bitcoin you bought first could determine your taxable gains even if you transferred it last",
-     "link": "https://cryptoslate.com/the-bitcoin-you-bought-first-could-determine-your-taxable-gains-even-if-you-transferred-it-last/",
-     "source": "CryptoSlate",
-     "time": "2026-12-24T20:20:02+00:00",
-     "s": 1
-    },
-    {
      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
      "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
@@ -94,27 +122,13 @@
      "source": "Decrypt",
      "time": "2026-12-23T20:01:02+00:00",
      "s": 0
-    },
-    {
-     "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-     "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-23T17:40:18+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin’s Attention Vacuum",
-     "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
-     "source": "The Block",
-     "time": "2026-12-23T17:27:00+00:00",
-     "s": 0
     }
    ]
   },
   "ETH": {
-   "pos": 3,
+   "pos": 2,
    "neg": 0,
-   "count": 7,
+   "count": 5,
    "items": [
     {
      "title": "Arthur Hayes’ Ethereum Bull Case Has a Hyperliquid Problem",
@@ -138,13 +152,6 @@
      "s": 1
     },
     {
-     "title": "Ethereum added nearly 1 million ETH. How much did that dilute holders?",
-     "link": "https://cryptoslate.com/ethereum-added-nearly-1-million-eth-how-much-did-that-dilute-holders/",
-     "source": "CryptoSlate",
-     "time": "2026-12-24T18:00:31+00:00",
-     "s": 0
-    },
-    {
      "title": "Hyperliquid Revenue Beat Ethereum, Solana and BNB Chain Combined by $9M",
      "link": "https://bitcoinist.com/hyperliquid-revenue-ethereum-solana-bnb-chain/",
      "source": "Bitcoinist",
@@ -157,13 +164,6 @@
      "source": "Decrypt",
      "time": "2026-12-23T21:01:03+00:00",
      "s": 0
-    },
-    {
-     "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
-     "source": "The Block",
-     "time": "2026-12-23T14:55:49+00:00",
-     "s": 1
     }
    ]
   },
@@ -210,22 +210,15 @@
    ]
   },
   "XRP": {
-   "pos": 3,
+   "pos": 2,
    "neg": 0,
-   "count": 3,
+   "count": 2,
    "items": [
     {
      "title": "XRP Open Interest Jumps $80M Before a 12 Hour Selling Streak on Binance",
      "link": "https://bitcoinist.com/xrp-open-interest-binance-80-million/",
      "source": "Bitcoinist",
      "time": "2026-12-25T05:59:24+00:00",
-     "s": 1
-    },
-    {
-     "title": "XRP ETF split could cash out investors with fewer than 10 shares",
-     "link": "https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
-     "source": "CryptoSlate",
-     "time": "2026-12-24T19:00:37+00:00",
      "s": 1
     },
     {
