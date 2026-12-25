@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T00:29:20.309739+00:00",
+ "updated": "2026-12-25T06:47:51.080302+00:00",
  "window_hours": 48,
- "headlines": 64,
+ "headlines": 63,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,9 +14,9 @@
  },
  "coins": {
   "BTC": {
-   "pos": 4,
+   "pos": 3,
    "neg": 1,
-   "count": 15,
+   "count": 14,
    "items": [
     {
      "title": "Bitcoin’s $9.5 billion Christmas options expiry may be the wrong thing to worry about",
@@ -115,21 +115,21 @@
      "source": "Cointelegraph",
      "time": "2026-12-23T09:00:17+00:00",
      "s": 0
-    },
-    {
-     "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
-     "link": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
-     "source": "The Block",
-     "time": "2026-12-23T06:00:00+00:00",
-     "s": 1
     }
    ]
   },
   "ETH": {
    "pos": 4,
    "neg": 0,
-   "count": 7,
+   "count": 8,
    "items": [
+    {
+     "title": "Arthur Hayes’ Ethereum Bull Case Has a Hyperliquid Problem",
+     "link": "https://bitcoinist.com/arthur-hayes-ethereum-hyperliquid-defi/",
+     "source": "Bitcoinist",
+     "time": "2026-12-25T06:14:16+00:00",
+     "s": 0
+    },
     {
      "title": "Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation",
      "link": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/",
@@ -224,10 +224,17 @@
    ]
   },
   "XRP": {
-   "pos": 2,
+   "pos": 3,
    "neg": 0,
-   "count": 2,
+   "count": 3,
    "items": [
+    {
+     "title": "XRP Open Interest Jumps $80M Before a 12 Hour Selling Streak on Binance",
+     "link": "https://bitcoinist.com/xrp-open-interest-binance-80-million/",
+     "source": "Bitcoinist",
+     "time": "2026-12-25T05:59:24+00:00",
+     "s": 1
+    },
     {
      "title": "XRP ETF split could cash out investors with fewer than 10 shares",
      "link": "https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
@@ -259,8 +266,15 @@
   "HYPE": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
+   "count": 2,
    "items": [
+    {
+     "title": "Arthur Hayes’ Ethereum Bull Case Has a Hyperliquid Problem",
+     "link": "https://bitcoinist.com/arthur-hayes-ethereum-hyperliquid-defi/",
+     "source": "Bitcoinist",
+     "time": "2026-12-25T06:14:16+00:00",
+     "s": 0
+    },
     {
      "title": "Hyperliquid Revenue Beat Ethereum, Solana and BNB Chain Combined by $9M",
      "link": "https://bitcoinist.com/hyperliquid-revenue-ethereum-solana-bnb-chain/",
