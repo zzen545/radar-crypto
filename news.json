@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T10:50:42.460064+00:00",
+ "updated": "2026-12-26T16:44:04.460850+00:00",
  "window_hours": 48,
- "headlines": 44,
+ "headlines": 40,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -16,8 +16,43 @@
   "BTC": {
    "pos": 2,
    "neg": 3,
-   "count": 12,
+   "count": 14,
    "items": [
+    {
+     "title": "Bitcoin Halving Returns Flip From a 143% Gain to a 23% Loss",
+     "link": "https://bitcoinist.com/bitcoin-halving-returns/",
+     "source": "Bitcoinist",
+     "time": "2026-12-26T15:28:36+00:00",
+     "s": 0
+    },
+    {
+     "title": "Crypto’s biggest buyback tokens all beat Bitcoin in 2026 but most still lost money",
+     "link": "https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/",
+     "source": "CryptoSlate",
+     "time": "2026-12-26T15:06:44+00:00",
+     "s": 0
+    },
+    {
+     "title": "Firms clearing CME Bitcoin futures must fund weekend trades by New Year’s Eve",
+     "link": "https://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/",
+     "source": "CryptoSlate",
+     "time": "2026-12-26T14:06:51+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin rose toward $50,000, yet long-term holders recorded $212 million in net losses",
+     "link": "https://cryptoslate.com/bitcoin-rose-toward-50000-yet-long-term-holders-recorded-212-million-in-net-losses/",
+     "source": "CryptoSlate",
+     "time": "2026-12-26T13:06:15+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT",
+     "link": "https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/",
+     "source": "CryptoSlate",
+     "time": "2026-12-26T12:00:31+00:00",
+     "s": 1
+    },
     {
      "title": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
      "link": "https://cryptoslate.com/blackrock-controls-nearly-nine-out-of-every-ten-dollars-traded-in-bitcoin-etfs-overnight/",
@@ -54,20 +89,6 @@
      "s": -1
     },
     {
-     "title": "Bitcoin’s Christmas rebound above $50,000 brings $56,500 into focus",
-     "link": "https://cryptoslate.com/bitcoins-christmas-rebound-above-50000-brings-56500-into-focus/",
-     "source": "CryptoSlate",
-     "time": "2026-12-25T15:00:50+00:00",
-     "s": 1
-    },
-    {
-     "title": "Michael Saylor’s Bitcoin security prediction faces a billion-dollar question long before 2140",
-     "link": "https://cryptoslate.com/michael-saylors-bitcoin-security-prediction-faces-a-billion-dollar-question-long-before-2140/",
-     "source": "CryptoSlate",
-     "time": "2026-12-25T13:30:13+00:00",
-     "s": 0
-    },
-    {
      "title": "Bitcoin Price Breaks $50,000. Did Whales Really Spend $4 Billion?",
      "link": "https://bitcoinist.com/bitcoin-price-50000-whale-accumulation/",
      "source": "Bitcoinist",
@@ -94,20 +115,13 @@
      "source": "Cointelegraph",
      "time": "2026-12-25T08:44:07+00:00",
      "s": -1
-    },
-    {
-     "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-     "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-24T16:26:00+00:00",
-     "s": 0
     }
    ]
   },
   "ETH": {
    "pos": 1,
    "neg": 1,
-   "count": 4,
+   "count": 3,
    "items": [
     {
      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
@@ -129,57 +143,35 @@
      "source": "Bitcoinist",
      "time": "2026-12-24T20:21:00+00:00",
      "s": 1
-    },
-    {
-     "title": "Hyperliquid Revenue Beat Ethereum, Solana and BNB Chain Combined by $9M",
-     "link": "https://bitcoinist.com/hyperliquid-revenue-ethereum-solana-bnb-chain/",
-     "source": "Bitcoinist",
-     "time": "2026-12-24T15:31:33+00:00",
-     "s": 0
     }
    ]
   },
   "SOL": {
    "pos": 1,
    "neg": 0,
-   "count": 3,
+   "count": 2,
    "items": [
+    {
+     "title": "Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half",
+     "link": "https://cryptoslate.com/circles-usdc-went-from-controlling-70-of-solanas-stablecoin-market-to-less-than-half/",
+     "source": "CryptoSlate",
+     "time": "2026-12-26T16:30:55+00:00",
+     "s": 0
+    },
     {
      "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
      "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
      "source": "The Block",
      "time": "2026-12-24T17:01:02+00:00",
      "s": 1
-    },
-    {
-     "title": "Hyperliquid Revenue Beat Ethereum, Solana and BNB Chain Combined by $9M",
-     "link": "https://bitcoinist.com/hyperliquid-revenue-ethereum-solana-bnb-chain/",
-     "source": "Bitcoinist",
-     "time": "2026-12-24T15:31:33+00:00",
-     "s": 0
-    },
-    {
-     "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
-     "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
-     "source": "Decrypt",
-     "time": "2026-12-24T14:01:03+00:00",
-     "s": 0
     }
    ]
   },
   "BNB": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
-   "items": [
-    {
-     "title": "Hyperliquid Revenue Beat Ethereum, Solana and BNB Chain Combined by $9M",
-     "link": "https://bitcoinist.com/hyperliquid-revenue-ethereum-solana-bnb-chain/",
-     "source": "Bitcoinist",
-     "time": "2026-12-24T15:31:33+00:00",
-     "s": 0
-    }
-   ]
+   "count": 0,
+   "items": []
   },
   "XRP": {
    "pos": 2,
@@ -232,20 +224,13 @@
   "HYPE": {
    "pos": 0,
    "neg": 0,
-   "count": 2,
+   "count": 1,
    "items": [
     {
      "title": "Arthur Hayes’ Ethereum Bull Case Has a Hyperliquid Problem",
      "link": "https://bitcoinist.com/arthur-hayes-ethereum-hyperliquid-defi/",
      "source": "Bitcoinist",
      "time": "2026-12-25T06:14:16+00:00",
-     "s": 0
-    },
-    {
-     "title": "Hyperliquid Revenue Beat Ethereum, Solana and BNB Chain Combined by $9M",
-     "link": "https://bitcoinist.com/hyperliquid-revenue-ethereum-solana-bnb-chain/",
-     "source": "Bitcoinist",
-     "time": "2026-12-24T15:31:33+00:00",
      "s": 0
     }
    ]
