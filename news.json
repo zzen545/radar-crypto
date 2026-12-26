@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T16:44:04.460850+00:00",
+ "updated": "2026-12-26T20:35:34.905236+00:00",
  "window_hours": 48,
- "headlines": 40,
+ "headlines": 37,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -16,7 +16,7 @@
   "BTC": {
    "pos": 2,
    "neg": 3,
-   "count": 14,
+   "count": 13,
    "items": [
     {
      "title": "Bitcoin Halving Returns Flip From a 143% Gain to a 23% Loss",
@@ -75,13 +75,6 @@
      "s": 0
     },
     {
-     "title": "Bitcoin could cut its quantum exposure by 27% without touching its oldest coins",
-     "link": "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/",
-     "source": "CryptoSlate",
-     "time": "2026-12-25T17:30:19+00:00",
-     "s": 0
-    },
-    {
      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
@@ -119,9 +112,9 @@
    ]
   },
   "ETH": {
-   "pos": 1,
+   "pos": 0,
    "neg": 1,
-   "count": 3,
+   "count": 2,
    "items": [
     {
      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
@@ -136,34 +129,27 @@
      "source": "Bitcoinist",
      "time": "2026-12-25T06:14:16+00:00",
      "s": 0
-    },
-    {
-     "title": "Ethereum Price Gains 15%. The Road Back to $2,200 Is Longer Than It Looks",
-     "link": "https://bitcoinist.com/ethereum-price-binance-withdrawals-2200/",
-     "source": "Bitcoinist",
-     "time": "2026-12-24T20:21:00+00:00",
-     "s": 1
     }
    ]
   },
   "SOL": {
-   "pos": 1,
+   "pos": 0,
    "neg": 0,
    "count": 2,
    "items": [
+    {
+     "title": "Solana Price Tests $60. What Are 2.2 Million VPN Users Worth to SOL?",
+     "link": "https://bitcoinist.com/solana-price-sentinel-vpn/",
+     "source": "Bitcoinist",
+     "time": "2026-12-26T17:29:39+00:00",
+     "s": 0
+    },
     {
      "title": "Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half",
      "link": "https://cryptoslate.com/circles-usdc-went-from-controlling-70-of-solanas-stablecoin-market-to-less-than-half/",
      "source": "CryptoSlate",
      "time": "2026-12-26T16:30:55+00:00",
      "s": 0
-    },
-    {
-     "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
-     "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
-     "source": "The Block",
-     "time": "2026-12-24T17:01:02+00:00",
-     "s": 1
     }
    ]
   },
@@ -174,10 +160,24 @@
    "items": []
   },
   "XRP": {
-   "pos": 2,
+   "pos": 1,
    "neg": 0,
-   "count": 3,
+   "count": 4,
    "items": [
+    {
+     "title": "Two XRP Ledger pools earned 36.7% of weekly AMM fees with under 1% of liquidity",
+     "link": "https://cryptoslate.com/two-xrp-ledger-pools-earned-36-7-of-weekly-amm-fees-with-under-1-of-liquidity/",
+     "source": "CryptoSlate",
+     "time": "2026-12-26T17:30:27+00:00",
+     "s": 0
+    },
+    {
+     "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+     "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+     "source": "Decrypt",
+     "time": "2026-12-26T17:01:03+00:00",
+     "s": 0
+    },
     {
      "title": "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings",
      "link": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/",
@@ -190,13 +190,6 @@
      "link": "https://bitcoinist.com/xrp-open-interest-binance-80-million/",
      "source": "Bitcoinist",
      "time": "2026-12-25T05:59:24+00:00",
-     "s": 1
-    },
-    {
-     "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
-     "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
-     "source": "The Block",
-     "time": "2026-12-24T17:01:02+00:00",
      "s": 1
     }
    ]
