@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T03:58:52.085611+00:00",
+ "updated": "2026-12-26T10:50:42.460064+00:00",
  "window_hours": 48,
- "headlines": 47,
+ "headlines": 44,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -16,8 +16,15 @@
   "BTC": {
    "pos": 2,
    "neg": 3,
-   "count": 13,
+   "count": 12,
    "items": [
+    {
+     "title": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
+     "link": "https://cryptoslate.com/blackrock-controls-nearly-nine-out-of-every-ten-dollars-traded-in-bitcoin-etfs-overnight/",
+     "source": "CryptoSlate",
+     "time": "2026-12-26T10:45:38+00:00",
+     "s": 0
+    },
     {
      "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
      "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
@@ -89,24 +96,10 @@
      "s": -1
     },
     {
-     "title": "Bitcoin’s $9.5 billion Christmas options expiry may be the wrong thing to worry about",
-     "link": "https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/",
-     "source": "CryptoSlate",
-     "time": "2026-12-24T23:50:54+00:00",
-     "s": 0
-    },
-    {
      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
      "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-24T16:26:00+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-     "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-24T09:08:08+00:00",
      "s": 0
     }
    ]
