@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:39:57.302562+00:00",
+ "updated": "2026-12-27T22:43:49.302463+00:00",
  "window_hours": 48,
  "headlines": 32,
  "feeds_ok": [
@@ -14,10 +14,38 @@
  },
  "coins": {
   "BTC": {
-   "pos": 2,
-   "neg": 2,
-   "count": 6,
+   "pos": 4,
+   "neg": 1,
+   "count": 8,
    "items": [
+    {
+     "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+     "source": "The Block",
+     "time": "2026-12-27T21:20:35+00:00",
+     "s": -1
+    },
+    {
+     "title": "Nine major altcoins rallied during Christmas week but Bitcoin beat seven of them",
+     "link": "https://cryptoslate.com/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-beat-seven-of-them/",
+     "source": "CryptoSlate",
+     "time": "2026-12-27T20:04:16+00:00",
+     "s": 1
+    },
+    {
+     "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+     "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+     "source": "The Block",
+     "time": "2026-12-27T18:59:19+00:00",
+     "s": 1
+    },
+    {
+     "title": "Bitcoin Has 176,000 Transactions Waiting. Why Does Priority Cost Just 18 Cents?",
+     "link": "https://bitcoinist.com/bitcoin-transaction-fees-mempool-backlog/",
+     "source": "Bitcoinist",
+     "time": "2026-12-27T18:37:43+00:00",
+     "s": 0
+    },
     {
      "title": "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday",
      "link": "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/",
@@ -45,68 +73,40 @@
      "source": "CryptoSlate",
      "time": "2026-12-27T11:04:18+00:00",
      "s": 1
-    },
-    {
-     "title": "Bitcoin Realized Price Hits 363 Day Low. Even $49,528 Is Too Much for BTC",
-     "link": "https://bitcoinist.com/bitcoin-realized-price-49528/",
-     "source": "Bitcoinist",
-     "time": "2026-12-27T05:58:28+00:00",
-     "s": -1
-    },
-    {
-     "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
-     "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
-     "source": "The Block",
-     "time": "2026-12-25T19:01:02+00:00",
-     "s": -1
     }
    ]
   },
   "ETH": {
    "pos": 0,
-   "neg": 2,
-   "count": 3,
+   "neg": 0,
+   "count": 2,
    "items": [
+    {
+     "title": "Ethereum Open Interest on Binance Hits $7.18B in Just Two Contracts",
+     "link": "https://bitcoinist.com/ethereum-open-interest-binance-usdt-usdc/",
+     "source": "Bitcoinist",
+     "time": "2026-12-27T20:12:10+00:00",
+     "s": 0
+    },
     {
      "title": "Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?",
      "link": "https://cryptoslate.com/lido-is-moving-259596-eth-after-a-security-incident-who-covers-missed-rewards/",
      "source": "CryptoSlate",
      "time": "2026-12-27T12:04:40+00:00",
      "s": 0
-    },
-    {
-     "title": "Ethereum Staking Exit Queue Falls 17%. Validators Still Face a 22 Day Wait",
-     "link": "https://bitcoinist.com/ethereum-staking-exit-queue-shrinks/",
-     "source": "Bitcoinist",
-     "time": "2026-12-27T07:25:22+00:00",
-     "s": -1
-    },
-    {
-     "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-     "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-25T21:50:46+00:00",
-     "s": -1
     }
    ]
   },
   "SOL": {
    "pos": 0,
    "neg": 0,
-   "count": 2,
+   "count": 1,
    "items": [
     {
      "title": "Solana Traders Swapped $8.08 Billion in a Week. SOL Still Struggles to Hold $60",
      "link": "https://bitcoinist.com/solana-price-dex-volume-60/",
      "source": "Bitcoinist",
      "time": "2026-12-27T12:22:07+00:00",
-     "s": 0
-    },
-    {
-     "title": "Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half",
-     "link": "https://cryptoslate.com/circles-usdc-went-from-controlling-70-of-solanas-stablecoin-market-to-less-than-half/",
-     "source": "CryptoSlate",
-     "time": "2026-12-26T16:30:55+00:00",
      "s": 0
     }
    ]
@@ -131,10 +131,10 @@
    "count": 2,
    "items": [
     {
-     "title": "Two XRP Ledger pools earned 36.7% of weekly AMM fees with under 1% of liquidity",
-     "link": "https://cryptoslate.com/two-xrp-ledger-pools-earned-36-7-of-weekly-amm-fees-with-under-1-of-liquidity/",
-     "source": "CryptoSlate",
-     "time": "2026-12-26T17:30:27+00:00",
+     "title": "XRP Ledger Sees More RLUSD Payments. Where Did $193 Million in Volume Go?",
+     "link": "https://bitcoinist.com/xrp-ledger-rlusd-payments-value/",
+     "source": "Bitcoinist",
+     "time": "2026-12-27T19:42:46+00:00",
      "s": 0
     },
     {
@@ -152,10 +152,10 @@
    "count": 1,
    "items": [
     {
-     "title": "LEO Token Outranks Dogecoin by $505 Million on Just $763K in Trades",
-     "link": "https://bitcoinist.com/leo-token-dogecoin-market-cap-volume/",
+     "title": "How 3.4 Seconds Could Cut Annual Dogecoin Supply Growth by 280 Million DOGE",
+     "link": "https://bitcoinist.com/dogecoin-supply-annual-issuance-block-time/",
      "source": "Bitcoinist",
-     "time": "2026-12-27T12:06:50+00:00",
+     "time": "2026-12-27T19:39:36+00:00",
      "s": 0
     }
    ]
@@ -169,16 +169,8 @@
   "HYPE": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
-   "items": [
-    {
-     "title": "One Platform Holds 98% of Hyperliquid’s $4.68 Billion in HIP-3 Bets",
-     "link": "https://bitcoinist.com/hyperliquid-hip3-open-interest-trade-xyz/",
-     "source": "Bitcoinist",
-     "time": "2026-12-27T09:32:38+00:00",
-     "s": 0
-    }
-   ]
+   "count": 0,
+   "items": []
   },
   "ASTER": {
    "pos": 0,
