@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T06:13:03.338448+00:00",
+ "updated": "2026-12-27T13:46:09.406152+00:00",
  "window_hours": 48,
- "headlines": 36,
+ "headlines": 33,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -15,9 +15,30 @@
  "coins": {
   "BTC": {
    "pos": 2,
-   "neg": 4,
-   "count": 14,
+   "neg": 3,
+   "count": 11,
    "items": [
+    {
+     "title": "Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve",
+     "link": "https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/",
+     "source": "CryptoSlate",
+     "time": "2026-12-27T13:04:56+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+     "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-27T12:00:00+00:00",
+     "s": 1
+    },
+    {
+     "title": "How Bitcoin ETF holders can realize a taxable gain without selling a share",
+     "link": "https://cryptoslate.com/how-bitcoin-etf-holders-can-realize-a-taxable-gain-without-selling-a-share/",
+     "source": "CryptoSlate",
+     "time": "2026-12-27T11:04:18+00:00",
+     "s": 1
+    },
     {
      "title": "Bitcoin Realized Price Hits 363 Day Low. Even $49,528 Is Too Much for BTC",
      "link": "https://bitcoinist.com/bitcoin-realized-price-49528/",
@@ -54,20 +75,6 @@
      "s": 0
     },
     {
-     "title": "Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT",
-     "link": "https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/",
-     "source": "CryptoSlate",
-     "time": "2026-12-26T12:00:31+00:00",
-     "s": 1
-    },
-    {
-     "title": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
-     "link": "https://cryptoslate.com/blackrock-controls-nearly-nine-out-of-every-ten-dollars-traded-in-bitcoin-etfs-overnight/",
-     "source": "CryptoSlate",
-     "time": "2026-12-26T10:45:38+00:00",
-     "s": 0
-    },
-    {
      "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
      "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
      "source": "The Block",
@@ -87,63 +94,49 @@
      "source": "Cointelegraph",
      "time": "2026-12-25T16:04:58+00:00",
      "s": -1
-    },
-    {
-     "title": "Bitcoin Price Breaks $50,000. Did Whales Really Spend $4 Billion?",
-     "link": "https://bitcoinist.com/bitcoin-price-50000-whale-accumulation/",
-     "source": "Bitcoinist",
-     "time": "2026-12-25T12:37:12+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-     "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-25T09:42:25+00:00",
-     "s": 1
-    },
-    {
-     "title": "35,864 Dormant Bitcoin Moved in 15 Days. Just 2.3% Hit Exchanges",
-     "link": "https://bitcoinist.com/dormant-bitcoin-exchange-deposits/",
-     "source": "Bitcoinist",
-     "time": "2026-12-25T09:21:52+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-     "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-25T08:44:07+00:00",
-     "s": -1
     }
    ]
   },
   "ETH": {
    "pos": 0,
-   "neg": 1,
-   "count": 2,
+   "neg": 2,
+   "count": 3,
    "items": [
+    {
+     "title": "Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?",
+     "link": "https://cryptoslate.com/lido-is-moving-259596-eth-after-a-security-incident-who-covers-missed-rewards/",
+     "source": "CryptoSlate",
+     "time": "2026-12-27T12:04:40+00:00",
+     "s": 0
+    },
+    {
+     "title": "Ethereum Staking Exit Queue Falls 17%. Validators Still Face a 22 Day Wait",
+     "link": "https://bitcoinist.com/ethereum-staking-exit-queue-shrinks/",
+     "source": "Bitcoinist",
+     "time": "2026-12-27T07:25:22+00:00",
+     "s": -1
+    },
     {
      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-25T21:50:46+00:00",
      "s": -1
-    },
-    {
-     "title": "Arthur Hayes’ Ethereum Bull Case Has a Hyperliquid Problem",
-     "link": "https://bitcoinist.com/arthur-hayes-ethereum-hyperliquid-defi/",
-     "source": "Bitcoinist",
-     "time": "2026-12-25T06:14:16+00:00",
-     "s": 0
     }
    ]
   },
   "SOL": {
    "pos": 0,
    "neg": 0,
-   "count": 2,
+   "count": 3,
    "items": [
+    {
+     "title": "Solana Traders Swapped $8.08 Billion in a Week. SOL Still Struggles to Hold $60",
+     "link": "https://bitcoinist.com/solana-price-dex-volume-60/",
+     "source": "Bitcoinist",
+     "time": "2026-12-27T12:22:07+00:00",
+     "s": 0
+    },
     {
      "title": "Solana Price Tests $60. What Are 2.2 Million VPN Users Worth to SOL?",
      "link": "https://bitcoinist.com/solana-price-sentinel-vpn/",
@@ -169,7 +162,7 @@
   "XRP": {
    "pos": 0,
    "neg": 0,
-   "count": 3,
+   "count": 2,
    "items": [
     {
      "title": "Two XRP Ledger pools earned 36.7% of weekly AMM fees with under 1% of liquidity",
@@ -184,21 +177,21 @@
      "source": "Decrypt",
      "time": "2026-12-26T17:01:03+00:00",
      "s": 0
-    },
-    {
-     "title": "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings",
-     "link": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/",
-     "source": "CryptoSlate",
-     "time": "2026-12-25T22:00:12+00:00",
-     "s": 0
     }
    ]
   },
   "DOGE": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
+   "count": 2,
    "items": [
+    {
+     "title": "LEO Token Outranks Dogecoin by $505 Million on Just $763K in Trades",
+     "link": "https://bitcoinist.com/leo-token-dogecoin-market-cap-volume/",
+     "source": "Bitcoinist",
+     "time": "2026-12-27T12:06:50+00:00",
+     "s": 0
+    },
     {
      "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
      "link": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
@@ -220,10 +213,10 @@
    "count": 1,
    "items": [
     {
-     "title": "Arthur Hayes’ Ethereum Bull Case Has a Hyperliquid Problem",
-     "link": "https://bitcoinist.com/arthur-hayes-ethereum-hyperliquid-defi/",
+     "title": "One Platform Holds 98% of Hyperliquid’s $4.68 Billion in HIP-3 Bets",
+     "link": "https://bitcoinist.com/hyperliquid-hip3-open-interest-trade-xyz/",
      "source": "Bitcoinist",
-     "time": "2026-12-25T06:14:16+00:00",
+     "time": "2026-12-27T09:32:38+00:00",
      "s": 0
     }
    ]
