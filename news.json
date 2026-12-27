@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T00:16:17.952293+00:00",
+ "updated": "2026-12-27T06:13:03.338448+00:00",
  "window_hours": 48,
- "headlines": 38,
+ "headlines": 36,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -15,9 +15,16 @@
  "coins": {
   "BTC": {
    "pos": 2,
-   "neg": 3,
-   "count": 13,
+   "neg": 4,
+   "count": 14,
    "items": [
+    {
+     "title": "Bitcoin Realized Price Hits 363 Day Low. Even $49,528 Is Too Much for BTC",
+     "link": "https://bitcoinist.com/bitcoin-realized-price-49528/",
+     "source": "Bitcoinist",
+     "time": "2026-12-27T05:58:28+00:00",
+     "s": -1
+    },
     {
      "title": "Bitcoin Halving Returns Flip From a 143% Gain to a 23% Loss",
      "link": "https://bitcoinist.com/bitcoin-halving-returns/",
@@ -160,9 +167,9 @@
    "items": []
   },
   "XRP": {
-   "pos": 1,
+   "pos": 0,
    "neg": 0,
-   "count": 4,
+   "count": 3,
    "items": [
     {
      "title": "Two XRP Ledger pools earned 36.7% of weekly AMM fees with under 1% of liquidity",
@@ -184,13 +191,6 @@
      "source": "CryptoSlate",
      "time": "2026-12-25T22:00:12+00:00",
      "s": 0
-    },
-    {
-     "title": "XRP Open Interest Jumps $80M Before a 12 Hour Selling Streak on Binance",
-     "link": "https://bitcoinist.com/xrp-open-interest-binance-80-million/",
-     "source": "Bitcoinist",
-     "time": "2026-12-25T05:59:24+00:00",
-     "s": 1
     }
    ]
   },
