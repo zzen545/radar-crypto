@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T10:41:02.698045+00:00",
+ "updated": "2026-12-28T21:17:22.166166+00:00",
  "window_hours": 48,
- "headlines": 42,
+ "headlines": 57,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,85 +14,148 @@
  },
  "coins": {
   "BTC": {
-   "pos": 4,
-   "neg": 1,
-   "count": 9,
+   "pos": 9,
+   "neg": 3,
+   "count": 22,
    "items": [
     {
-     "title": "Mt. Gox Breaks Months of Silence With $1.66 Billion Bitcoin Transfer",
-     "link": "https://bitcoinist.com/mt-gox-bitcoin-transfer-34358-btc/",
+     "title": "Strategy Raised $300 Million and Didn’t Buy a Single Bitcoin",
+     "link": "https://bitcoinist.com/strategy-bitcoin-buying-streak/",
      "source": "Bitcoinist",
-     "time": "2026-12-28T09:19:29+00:00",
-     "s": 0
-    },
-    {
-     "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
-     "link": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
-     "source": "The Block",
-     "time": "2026-12-28T07:01:42+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
-     "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-28T03:28:24+00:00",
+     "time": "2026-12-28T20:35:29+00:00",
      "s": 1
     },
     {
-     "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
-     "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-28T01:41:23+00:00",
+     "title": "How losses on less than half of Bitcoin can erase gains across the rest",
+     "link": "https://cryptoslate.com/how-losses-on-less-than-half-of-bitcoin-can-erase-gains-across-the-rest/",
+     "source": "CryptoSlate",
+     "time": "2026-12-28T20:30:22+00:00",
      "s": 0
     },
     {
-     "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
-     "source": "The Block",
-     "time": "2026-12-27T21:20:35+00:00",
+     "title": "Strategy pauses Bitcoin purchases after eight weeks and buys back $243 million of preferred stock",
+     "link": "https://cryptoslate.com/strategy-pauses-bitcoin-purchases-after-eight-weeks-and-buys-back-243-million-of-preferred-stock/",
+     "source": "CryptoSlate",
+     "time": "2026-12-28T20:04:22+00:00",
+     "s": 1
+    },
+    {
+     "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+     "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-28T19:17:10+00:00",
      "s": -1
     },
     {
-     "title": "Nine major altcoins rallied during Christmas week but Bitcoin beat seven of them",
-     "link": "https://cryptoslate.com/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-beat-seven-of-them/",
+     "title": "Bitcoin mining difficulty ends the year lower for the first time as miners struggle to cover power costs",
+     "link": "https://cryptoslate.com/bitcoin-mining-difficulty-ends-the-year-lower-for-the-first-time-as-miners-struggle-to-cover-power-costs/",
      "source": "CryptoSlate",
-     "time": "2026-12-27T20:04:16+00:00",
-     "s": 1
-    },
-    {
-     "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
-     "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
-     "source": "The Block",
-     "time": "2026-12-27T18:59:19+00:00",
-     "s": 1
-    },
-    {
-     "title": "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday",
-     "link": "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/",
-     "source": "CryptoSlate",
-     "time": "2026-12-27T17:51:14+00:00",
+     "time": "2026-12-28T19:00:49+00:00",
      "s": 0
     },
     {
-     "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-     "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-27T12:00:00+00:00",
+     "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+     "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+     "source": "Decrypt",
+     "time": "2026-12-28T17:50:47+00:00",
+     "s": -1
+    },
+    {
+     "title": "Why the IRS can count a Bitcoin futures gain before you close the trade",
+     "link": "https://cryptoslate.com/why-the-irs-can-count-a-bitcoin-futures-gain-before-you-close-the-trade/",
+     "source": "CryptoSlate",
+     "time": "2026-12-28T17:40:36+00:00",
      "s": 1
+    },
+    {
+     "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+     "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+     "source": "Decrypt",
+     "time": "2026-12-28T16:58:01+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+     "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-28T16:43:29+00:00",
+     "s": 0
+    },
+    {
+     "title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
+     "link": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
+     "source": "Decrypt",
+     "time": "2026-12-28T16:22:15+00:00",
+     "s": 1
+    },
+    {
+     "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
+     "link": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+     "source": "The Block",
+     "time": "2026-12-28T15:58:28+00:00",
+     "s": 0
+    },
+    {
+     "title": "How a Bitcoin ETF dividend could delay part of your tax deduction without you placing an order",
+     "link": "https://cryptoslate.com/how-a-bitcoin-etf-dividend-could-delay-part-of-your-tax-deduction-without-you-placing-an-order/",
+     "source": "CryptoSlate",
+     "time": "2026-12-28T14:40:10+00:00",
+     "s": 1
+    },
+    {
+     "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+     "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-28T14:17:03+00:00",
+     "s": 1
+    },
+    {
+     "title": "Bitcoin’s $53 billion mystery deepens as hidden whitepaper fingerprints reveal no trace of Satoshi Nakamoto",
+     "link": "https://cryptoslate.com/bitcoins-53-billion-mystery-deepens-as-hidden-whitepaper-fingerprints-reveal-no-trace-of-satoshi-nakamoto/",
+     "source": "CryptoSlate",
+     "time": "2026-12-28T12:20:02+00:00",
+     "s": 0
+    },
+    {
+     "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+     "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-28T10:36:35+00:00",
+     "s": 0
     }
    ]
   },
   "ETH": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
+   "count": 4,
    "items": [
     {
-     "title": "Ethereum Open Interest on Binance Hits $7.18B in Just Two Contracts",
-     "link": "https://bitcoinist.com/ethereum-open-interest-binance-usdt-usdc/",
-     "source": "Bitcoinist",
-     "time": "2026-12-27T20:12:10+00:00",
+     "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+     "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-28T20:56:12+00:00",
+     "s": 0
+    },
+    {
+     "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+     "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-28T19:40:06+00:00",
+     "s": 0
+    },
+    {
+     "title": "Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less",
+     "link": "https://cryptoslate.com/solana-apps-earned-more-than-ethereum-apps-in-christmas-week-even-as-users-paid-8-million-less/",
+     "source": "CryptoSlate",
+     "time": "2026-12-28T16:40:32+00:00",
+     "s": 0
+    },
+    {
+     "title": "An empty Ethereum wallet could still give an old app access to your next Dai deposit",
+     "link": "https://cryptoslate.com/an-empty-ethereum-wallet-could-still-give-an-old-app-access-to-your-next-dai-deposit/",
+     "source": "CryptoSlate",
+     "time": "2026-12-28T15:40:34+00:00",
      "s": 0
     }
    ]
@@ -100,8 +163,23 @@
   "SOL": {
    "pos": 0,
    "neg": 0,
-   "count": 0,
-   "items": []
+   "count": 2,
+   "items": [
+    {
+     "title": "Coinbase closes third Solana transfer alert since Christmas Day",
+     "link": "https://cryptoslate.com/coinbase-closes-third-solana-transfer-alert-since-christmas-day/",
+     "source": "CryptoSlate",
+     "time": "2026-12-28T21:00:50+00:00",
+     "s": 0
+    },
+    {
+     "title": "Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less",
+     "link": "https://cryptoslate.com/solana-apps-earned-more-than-ethereum-apps-in-christmas-week-even-as-users-paid-8-million-less/",
+     "source": "CryptoSlate",
+     "time": "2026-12-28T16:40:32+00:00",
+     "s": 0
+    }
+   ]
   },
   "BNB": {
    "pos": 0,
@@ -112,30 +190,8 @@
   "XRP": {
    "pos": 0,
    "neg": 0,
-   "count": 3,
-   "items": [
-    {
-     "title": "Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger",
-     "link": "https://cryptoslate.com/ripples-rlusd-stablecoin-success-is-increasingly-happening-outside-the-xrp-ledger/",
-     "source": "CryptoSlate",
-     "time": "2026-12-28T09:40:44+00:00",
-     "s": 0
-    },
-    {
-     "title": "XRP Ledger Sees More RLUSD Payments. Where Did $193 Million in Volume Go?",
-     "link": "https://bitcoinist.com/xrp-ledger-rlusd-payments-value/",
-     "source": "Bitcoinist",
-     "time": "2026-12-27T19:42:46+00:00",
-     "s": 0
-    },
-    {
-     "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
-     "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
-     "source": "Decrypt",
-     "time": "2026-12-26T17:01:03+00:00",
-     "s": 0
-    }
-   ]
+   "count": 0,
+   "items": []
   },
   "DOGE": {
    "pos": 0,
@@ -175,15 +231,15 @@
   },
   "XAU": {
    "pos": 0,
-   "neg": 0,
+   "neg": 1,
    "count": 1,
    "items": [
     {
-     "title": "Tokenized gold kept trading over Christmas as the price gap between Tether and Paxos widened 61%",
-     "link": "https://cryptoslate.com/tokenized-gold-kept-trading-over-christmas-as-the-price-gap-between-tether-and-paxos-widened-61/",
-     "source": "CryptoSlate",
-     "time": "2026-12-27T15:04:45+00:00",
-     "s": 0
+     "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+     "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-28T19:17:10+00:00",
+     "s": -1
     }
    ]
   }
