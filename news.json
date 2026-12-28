@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T02:34:04.761970+00:00",
+ "updated": "2026-12-28T10:41:02.698045+00:00",
  "window_hours": 48,
- "headlines": 34,
+ "headlines": 42,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,10 +14,31 @@
  },
  "coins": {
   "BTC": {
-   "pos": 3,
+   "pos": 4,
    "neg": 1,
-   "count": 8,
+   "count": 9,
    "items": [
+    {
+     "title": "Mt. Gox Breaks Months of Silence With $1.66 Billion Bitcoin Transfer",
+     "link": "https://bitcoinist.com/mt-gox-bitcoin-transfer-34358-btc/",
+     "source": "Bitcoinist",
+     "time": "2026-12-28T09:19:29+00:00",
+     "s": 0
+    },
+    {
+     "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
+     "link": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+     "source": "The Block",
+     "time": "2026-12-28T07:01:42+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+     "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-28T03:28:24+00:00",
+     "s": 1
+    },
     {
      "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
      "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -47,24 +68,10 @@
      "s": 1
     },
     {
-     "title": "Bitcoin Has 176,000 Transactions Waiting. Why Does Priority Cost Just 18 Cents?",
-     "link": "https://bitcoinist.com/bitcoin-transaction-fees-mempool-backlog/",
-     "source": "Bitcoinist",
-     "time": "2026-12-27T18:37:43+00:00",
-     "s": 0
-    },
-    {
      "title": "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday",
      "link": "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/",
      "source": "CryptoSlate",
      "time": "2026-12-27T17:51:14+00:00",
-     "s": 0
-    },
-    {
-     "title": "Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve",
-     "link": "https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/",
-     "source": "CryptoSlate",
-     "time": "2026-12-27T13:04:56+00:00",
      "s": 0
     },
     {
@@ -79,7 +86,7 @@
   "ETH": {
    "pos": 0,
    "neg": 0,
-   "count": 2,
+   "count": 1,
    "items": [
     {
      "title": "Ethereum Open Interest on Binance Hits $7.18B in Just Two Contracts",
@@ -87,49 +94,33 @@
      "source": "Bitcoinist",
      "time": "2026-12-27T20:12:10+00:00",
      "s": 0
-    },
-    {
-     "title": "Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?",
-     "link": "https://cryptoslate.com/lido-is-moving-259596-eth-after-a-security-incident-who-covers-missed-rewards/",
-     "source": "CryptoSlate",
-     "time": "2026-12-27T12:04:40+00:00",
-     "s": 0
     }
    ]
   },
   "SOL": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
-   "items": [
-    {
-     "title": "Solana Traders Swapped $8.08 Billion in a Week. SOL Still Struggles to Hold $60",
-     "link": "https://bitcoinist.com/solana-price-dex-volume-60/",
-     "source": "Bitcoinist",
-     "time": "2026-12-27T12:22:07+00:00",
-     "s": 0
-    }
-   ]
+   "count": 0,
+   "items": []
   },
   "BNB": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
-   "items": [
-    {
-     "title": "Three PancakeSwap Markets Lost 99.9% of Their Lead on BNB Chain in a Week",
-     "link": "https://bitcoinist.com/bnb-chain-pancakeswap-dex-volume-share/",
-     "source": "Bitcoinist",
-     "time": "2026-12-27T15:03:18+00:00",
-     "s": 0
-    }
-   ]
+   "count": 0,
+   "items": []
   },
   "XRP": {
    "pos": 0,
    "neg": 0,
-   "count": 2,
+   "count": 3,
    "items": [
+    {
+     "title": "Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger",
+     "link": "https://cryptoslate.com/ripples-rlusd-stablecoin-success-is-increasingly-happening-outside-the-xrp-ledger/",
+     "source": "CryptoSlate",
+     "time": "2026-12-28T09:40:44+00:00",
+     "s": 0
+    },
     {
      "title": "XRP Ledger Sees More RLUSD Payments. Where Did $193 Million in Volume Go?",
      "link": "https://bitcoinist.com/xrp-ledger-rlusd-payments-value/",
@@ -149,16 +140,8 @@
   "DOGE": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
-   "items": [
-    {
-     "title": "How 3.4 Seconds Could Cut Annual Dogecoin Supply Growth by 280 Million DOGE",
-     "link": "https://bitcoinist.com/dogecoin-supply-annual-issuance-block-time/",
-     "source": "Bitcoinist",
-     "time": "2026-12-27T19:39:36+00:00",
-     "s": 0
-    }
-   ]
+   "count": 0,
+   "items": []
   },
   "TAO": {
    "pos": 0,
