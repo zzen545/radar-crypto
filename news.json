@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T22:43:49.302463+00:00",
+ "updated": "2026-12-28T02:34:04.761970+00:00",
  "window_hours": 48,
- "headlines": 32,
+ "headlines": 34,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,10 +14,17 @@
  },
  "coins": {
   "BTC": {
-   "pos": 4,
+   "pos": 3,
    "neg": 1,
    "count": 8,
    "items": [
+    {
+     "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+     "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-28T01:41:23+00:00",
+     "s": 0
+    },
     {
      "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
      "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
@@ -65,13 +72,6 @@
      "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-27T12:00:00+00:00",
-     "s": 1
-    },
-    {
-     "title": "How Bitcoin ETF holders can realize a taxable gain without selling a share",
-     "link": "https://cryptoslate.com/how-bitcoin-etf-holders-can-realize-a-taxable-gain-without-selling-a-share/",
-     "source": "CryptoSlate",
-     "time": "2026-12-27T11:04:18+00:00",
      "s": 1
     }
    ]
