@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T11:53:06.436924+00:00",
+ "updated": "2026-12-29T19:28:02.783432+00:00",
  "window_hours": 48,
- "headlines": 68,
+ "headlines": 74,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,10 +14,73 @@
  },
  "coins": {
   "BTC": {
-   "pos": 9,
-   "neg": 6,
-   "count": 23,
+   "pos": 6,
+   "neg": 8,
+   "count": 24,
    "items": [
+    {
+     "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+     "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+     "source": "Decrypt",
+     "time": "2026-12-29T19:16:03+00:00",
+     "s": 0
+    },
+    {
+     "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+     "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-29T17:41:49+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+     "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-29T16:52:31+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin ETFs drew $449 million in three trading days, but only two funds saw inflows every day",
+     "link": "https://cryptoslate.com/bitcoin-etfs-drew-449-million-in-three-trading-days-but-only-two-funds-saw-inflows-every-day/",
+     "source": "CryptoSlate",
+     "time": "2026-12-29T16:25:57+00:00",
+     "s": 1
+    },
+    {
+     "title": "Bitcoin bears could predict the selloff correctly and still lose money",
+     "link": "https://cryptoslate.com/bitcoin-bears-could-predict-the-selloff-correctly-and-still-lose-money/",
+     "source": "CryptoSlate",
+     "time": "2026-12-29T15:25:32+00:00",
+     "s": -1
+    },
+    {
+     "title": "$8 Billion in Bitcoin Trades and Buyers Are Back to Square One",
+     "link": "https://bitcoinist.com/bitcoin-price-48288-rally/",
+     "source": "Bitcoinist",
+     "time": "2026-12-29T14:27:07+00:00",
+     "s": 0
+    },
+    {
+     "title": "How a one-cent move in BlackRock’s Bitcoin ETF could cost JPMorgan investors $300",
+     "link": "https://cryptoslate.com/how-a-one-cent-move-in-blackrocks-bitcoin-etf-could-cost-jpmorgan-investors-300/",
+     "source": "CryptoSlate",
+     "time": "2026-12-29T14:00:03+00:00",
+     "s": 1
+    },
+    {
+     "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+     "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-29T13:46:45+00:00",
+     "s": 0
+    },
+    {
+     "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+     "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-29T12:11:54+00:00",
+     "s": 0
+    },
     {
      "title": "Bitcoin buyers returned over Christmas but one crucial warning signal got worse",
      "link": "https://cryptoslate.com/bitcoin-buyers-returned-over-christmas-but-one-crucial-warning-signal-got-worse/",
@@ -54,82 +117,33 @@
      "s": 1
     },
     {
-     "title": "Bitcoin holders can trigger two EU tax reporting fields without selling a single satoshi",
-     "link": "https://cryptoslate.com/bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single-satoshi/",
-     "source": "CryptoSlate",
-     "time": "2026-12-29T03:10:43+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin rallies 6% as active addresses hit their lowest level since 2020",
-     "link": "https://cryptoslate.com/bitcoin-rallies-6-as-active-addresses-hit-their-lowest-level-since-2020/",
-     "source": "CryptoSlate",
-     "time": "2026-12-29T01:00:01+00:00",
-     "s": 1
-    },
-    {
-     "title": "Bitcoin holders could pay twice to solve a problem they never face",
-     "link": "https://cryptoslate.com/bitcoin-holders-could-pay-twice-to-solve-a-problem-they-never-face/",
-     "source": "CryptoSlate",
-     "time": "2026-12-29T00:30:31+00:00",
-     "s": 0
-    },
-    {
-     "title": "Strategy Raised $300 Million and Didn’t Buy a Single Bitcoin",
-     "link": "https://bitcoinist.com/strategy-bitcoin-buying-streak/",
-     "source": "Bitcoinist",
-     "time": "2026-12-28T20:35:29+00:00",
-     "s": 1
-    },
-    {
      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
      "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-28T19:17:10+00:00",
      "s": -1
-    },
-    {
-     "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
-     "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
-     "source": "Decrypt",
-     "time": "2026-12-28T17:50:47+00:00",
-     "s": -1
-    },
-    {
-     "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
-     "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
-     "source": "Decrypt",
-     "time": "2026-12-28T16:58:01+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-     "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-28T16:43:29+00:00",
-     "s": 0
-    },
-    {
-     "title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
-     "link": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
-     "source": "Decrypt",
-     "time": "2026-12-28T16:22:15+00:00",
-     "s": 1
-    },
-    {
-     "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
-     "link": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
-     "source": "The Block",
-     "time": "2026-12-28T15:58:28+00:00",
-     "s": 0
     }
    ]
   },
   "ETH": {
-   "pos": 0,
+   "pos": 1,
    "neg": 0,
-   "count": 4,
+   "count": 6,
    "items": [
+    {
+     "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+     "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+     "source": "Decrypt",
+     "time": "2026-12-29T16:34:37+00:00",
+     "s": 1
+    },
+    {
+     "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+     "source": "The Block",
+     "time": "2026-12-29T16:17:58+00:00",
+     "s": 0
+    },
     {
      "title": "Vitalik Wants Ethereum to Move Faster. Small Stakers Could Pay the Price",
      "link": "https://bitcoinist.com/ethereum-quantum-upgrade-validator-votes/",
@@ -163,8 +177,15 @@
   "SOL": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
+   "count": 2,
    "items": [
+    {
+     "title": "Solana could double from today’s price and still leave a 2025 year-end buyer underwater",
+     "link": "https://cryptoslate.com/solana-could-double-from-todays-price-and-still-leave-a-2025-year-end-buyer-underwater/",
+     "source": "CryptoSlate",
+     "time": "2026-12-29T17:25:18+00:00",
+     "s": 0
+    },
     {
      "title": "Solana Users Paid $48,500 Less to Skip the Line. Who Lost Out?",
      "link": "https://bitcoinist.com/solana-fees-burn-priority/",
@@ -182,17 +203,9 @@
   },
   "XRP": {
    "pos": 0,
-   "neg": 1,
-   "count": 1,
-   "items": [
-    {
-     "title": "XRP Price Fell 2%. How Did Buyers Lose After Leading 19 of 24 Hours?",
-     "link": "https://bitcoinist.com/xrp-price-binance-buyers/",
-     "source": "Bitcoinist",
-     "time": "2026-12-29T05:51:17+00:00",
-     "s": -1
-    }
-   ]
+   "neg": 0,
+   "count": 0,
+   "items": []
   },
   "DOGE": {
    "pos": 0,
