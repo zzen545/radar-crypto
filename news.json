@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T21:17:22.166166+00:00",
+ "updated": "2026-12-29T03:50:00.933774+00:00",
  "window_hours": 48,
- "headlines": 57,
+ "headlines": 59,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -16,8 +16,36 @@
   "BTC": {
    "pos": 9,
    "neg": 3,
-   "count": 22,
+   "count": 23,
    "items": [
+    {
+     "title": "Bitcoin holders can trigger two EU tax reporting fields without selling a single satoshi",
+     "link": "https://cryptoslate.com/bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single-satoshi/",
+     "source": "CryptoSlate",
+     "time": "2026-12-29T03:10:43+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin rallies 6% as active addresses hit their lowest level since 2020",
+     "link": "https://cryptoslate.com/bitcoin-rallies-6-as-active-addresses-hit-their-lowest-level-since-2020/",
+     "source": "CryptoSlate",
+     "time": "2026-12-29T01:00:01+00:00",
+     "s": 1
+    },
+    {
+     "title": "Bitcoin holders could pay twice to solve a problem they never face",
+     "link": "https://cryptoslate.com/bitcoin-holders-could-pay-twice-to-solve-a-problem-they-never-face/",
+     "source": "CryptoSlate",
+     "time": "2026-12-29T00:30:31+00:00",
+     "s": 0
+    },
+    {
+     "title": "One day of Zcash ETF net inflows beat a whole Christmas week for Bitcoin ETFs",
+     "link": "https://cryptoslate.com/one-day-of-zcash-etf-net-inflows-beat-a-whole-christmas-week-for-bitcoin-etfs/",
+     "source": "CryptoSlate",
+     "time": "2026-12-28T23:00:15+00:00",
+     "s": 1
+    },
     {
      "title": "Strategy Raised $300 Million and Didn’t Buy a Single Bitcoin",
      "link": "https://bitcoinist.com/strategy-bitcoin-buying-streak/",
@@ -61,13 +89,6 @@
      "s": -1
     },
     {
-     "title": "Why the IRS can count a Bitcoin futures gain before you close the trade",
-     "link": "https://cryptoslate.com/why-the-irs-can-count-a-bitcoin-futures-gain-before-you-close-the-trade/",
-     "source": "CryptoSlate",
-     "time": "2026-12-28T17:40:36+00:00",
-     "s": 1
-    },
-    {
      "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
      "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
      "source": "Decrypt",
@@ -96,40 +117,26 @@
      "s": 0
     },
     {
-     "title": "How a Bitcoin ETF dividend could delay part of your tax deduction without you placing an order",
-     "link": "https://cryptoslate.com/how-a-bitcoin-etf-dividend-could-delay-part-of-your-tax-deduction-without-you-placing-an-order/",
-     "source": "CryptoSlate",
-     "time": "2026-12-28T14:40:10+00:00",
-     "s": 1
-    },
-    {
      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
      "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-28T14:17:03+00:00",
      "s": 1
-    },
-    {
-     "title": "Bitcoin’s $53 billion mystery deepens as hidden whitepaper fingerprints reveal no trace of Satoshi Nakamoto",
-     "link": "https://cryptoslate.com/bitcoins-53-billion-mystery-deepens-as-hidden-whitepaper-fingerprints-reveal-no-trace-of-satoshi-nakamoto/",
-     "source": "CryptoSlate",
-     "time": "2026-12-28T12:20:02+00:00",
-     "s": 0
-    },
-    {
-     "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
-     "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-28T10:36:35+00:00",
-     "s": 0
     }
    ]
   },
   "ETH": {
    "pos": 0,
    "neg": 0,
-   "count": 4,
+   "count": 3,
    "items": [
+    {
+     "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+     "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-29T00:20:45+00:00",
+     "s": 0
+    },
     {
      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
      "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -143,40 +150,19 @@
      "source": "Cointelegraph",
      "time": "2026-12-28T19:40:06+00:00",
      "s": 0
-    },
-    {
-     "title": "Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less",
-     "link": "https://cryptoslate.com/solana-apps-earned-more-than-ethereum-apps-in-christmas-week-even-as-users-paid-8-million-less/",
-     "source": "CryptoSlate",
-     "time": "2026-12-28T16:40:32+00:00",
-     "s": 0
-    },
-    {
-     "title": "An empty Ethereum wallet could still give an old app access to your next Dai deposit",
-     "link": "https://cryptoslate.com/an-empty-ethereum-wallet-could-still-give-an-old-app-access-to-your-next-dai-deposit/",
-     "source": "CryptoSlate",
-     "time": "2026-12-28T15:40:34+00:00",
-     "s": 0
     }
    ]
   },
   "SOL": {
    "pos": 0,
    "neg": 0,
-   "count": 2,
+   "count": 1,
    "items": [
     {
      "title": "Coinbase closes third Solana transfer alert since Christmas Day",
      "link": "https://cryptoslate.com/coinbase-closes-third-solana-transfer-alert-since-christmas-day/",
      "source": "CryptoSlate",
      "time": "2026-12-28T21:00:50+00:00",
-     "s": 0
-    },
-    {
-     "title": "Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less",
-     "link": "https://cryptoslate.com/solana-apps-earned-more-than-ethereum-apps-in-christmas-week-even-as-users-paid-8-million-less/",
-     "source": "CryptoSlate",
-     "time": "2026-12-28T16:40:32+00:00",
      "s": 0
     }
    ]
@@ -190,8 +176,16 @@
   "XRP": {
    "pos": 0,
    "neg": 0,
-   "count": 0,
-   "items": []
+   "count": 1,
+   "items": [
+    {
+     "title": "Bitwise accounted for 99% of the XRP five ETFs added over Christmas week",
+     "link": "https://cryptoslate.com/bitwise-accounted-for-99-of-the-xrp-five-etfs-added-over-christmas-week/",
+     "source": "CryptoSlate",
+     "time": "2026-12-28T22:00:16+00:00",
+     "s": 0
+    }
+   ]
   },
   "DOGE": {
    "pos": 0,
