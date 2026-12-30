@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T00:54:53.869644+00:00",
+ "updated": "2026-12-30T07:31:08.532219+00:00",
  "window_hours": 48,
- "headlines": 76,
+ "headlines": 75,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,10 +14,17 @@
  },
  "coins": {
   "BTC": {
-   "pos": 5,
-   "neg": 7,
-   "count": 21,
+   "pos": 4,
+   "neg": 6,
+   "count": 19,
    "items": [
+    {
+     "title": "Aave restricts Chainlink deposits while expanding capacity for Coinbase’s wrapped Bitcoin",
+     "link": "https://cryptoslate.com/aave-restricts-chainlink-deposits-while-expanding-capacity-for-coinbases-wrapped-bitcoin/",
+     "source": "CryptoSlate",
+     "time": "2026-12-30T03:10:35+00:00",
+     "s": 0
+    },
     {
      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
      "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -61,25 +68,11 @@
      "s": 1
     },
     {
-     "title": "Bitcoin bears could predict the selloff correctly and still lose money",
-     "link": "https://cryptoslate.com/bitcoin-bears-could-predict-the-selloff-correctly-and-still-lose-money/",
-     "source": "CryptoSlate",
-     "time": "2026-12-29T15:25:32+00:00",
-     "s": -1
-    },
-    {
      "title": "$8 Billion in Bitcoin Trades and Buyers Are Back to Square One",
      "link": "https://bitcoinist.com/bitcoin-price-48288-rally/",
      "source": "Bitcoinist",
      "time": "2026-12-29T14:27:07+00:00",
      "s": 0
-    },
-    {
-     "title": "How a one-cent move in BlackRock’s Bitcoin ETF could cost JPMorgan investors $300",
-     "link": "https://cryptoslate.com/how-a-one-cent-move-in-blackrocks-bitcoin-etf-could-cost-jpmorgan-investors-300/",
-     "source": "CryptoSlate",
-     "time": "2026-12-29T14:00:03+00:00",
-     "s": 1
     },
     {
      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
@@ -122,13 +115,20 @@
      "source": "Decrypt",
      "time": "2026-12-28T17:50:47+00:00",
      "s": -1
+    },
+    {
+     "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+     "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+     "source": "Decrypt",
+     "time": "2026-12-28T16:58:01+00:00",
+     "s": 0
     }
    ]
   },
   "ETH": {
    "pos": 2,
    "neg": 1,
-   "count": 9,
+   "count": 8,
    "items": [
     {
      "title": "Aave proposal could expose $139.6 million Ethereum staking strategy to premature liquidations",
@@ -163,13 +163,6 @@
      "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
      "source": "The Block",
      "time": "2026-12-29T16:17:58+00:00",
-     "s": 0
-    },
-    {
-     "title": "Vitalik Wants Ethereum to Move Faster. Small Stakers Could Pay the Price",
-     "link": "https://bitcoinist.com/ethereum-quantum-upgrade-validator-votes/",
-     "source": "Bitcoinist",
-     "time": "2026-12-29T10:54:12+00:00",
      "s": 0
     },
     {
