@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T19:28:02.783432+00:00",
+ "updated": "2026-12-30T00:54:53.869644+00:00",
  "window_hours": 48,
- "headlines": 74,
+ "headlines": 76,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,10 +14,24 @@
  },
  "coins": {
   "BTC": {
-   "pos": 6,
-   "neg": 8,
-   "count": 24,
+   "pos": 5,
+   "neg": 7,
+   "count": 21,
    "items": [
+    {
+     "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+     "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-29T22:12:43+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin Supply Aged 6 to 12 Months Fell by 585,000 BTC. Was It Sold?",
+     "link": "https://bitcoinist.com/bitcoin-supply-585000-btc/",
+     "source": "Bitcoinist",
+     "time": "2026-12-29T19:51:58+00:00",
+     "s": -1
+    },
     {
      "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
      "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
@@ -82,32 +96,11 @@
      "s": 0
     },
     {
-     "title": "Bitcoin buyers returned over Christmas but one crucial warning signal got worse",
-     "link": "https://cryptoslate.com/bitcoin-buyers-returned-over-christmas-but-one-crucial-warning-signal-got-worse/",
-     "source": "CryptoSlate",
-     "time": "2026-12-29T11:30:16+00:00",
-     "s": -1
-    },
-    {
      "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
      "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-29T11:00:20+00:00",
      "s": -1
-    },
-    {
-     "title": "Bitcoin’s latest AI security fears rest on findings independent researchers cannot verify",
-     "link": "https://cryptoslate.com/bitcoins-latest-ai-security-fears-rest-on-findings-independent-researchers-cannot-verify/",
-     "source": "CryptoSlate",
-     "time": "2026-12-29T10:10:38+00:00",
-     "s": -1
-    },
-    {
-     "title": "Strategy boosts net Bitcoin per share by 77 sats without buying any BTC",
-     "link": "https://cryptoslate.com/strategy-boosts-net-bitcoin-per-share-by-77-sats-without-buying-any-btc/",
-     "source": "CryptoSlate",
-     "time": "2026-12-29T08:50:15+00:00",
-     "s": 1
     },
     {
      "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
@@ -122,14 +115,42 @@
      "source": "Cointelegraph",
      "time": "2026-12-28T19:17:10+00:00",
      "s": -1
+    },
+    {
+     "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+     "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+     "source": "Decrypt",
+     "time": "2026-12-28T17:50:47+00:00",
+     "s": -1
     }
    ]
   },
   "ETH": {
-   "pos": 1,
-   "neg": 0,
-   "count": 6,
+   "pos": 2,
+   "neg": 1,
+   "count": 9,
    "items": [
+    {
+     "title": "Aave proposal could expose $139.6 million Ethereum staking strategy to premature liquidations",
+     "link": "https://cryptoslate.com/aave-proposal-could-expose-139-6-million-ethereum-staking-strategy-to-premature-liquidations/",
+     "source": "CryptoSlate",
+     "time": "2026-12-30T00:10:12+00:00",
+     "s": -1
+    },
+    {
+     "title": "Ethereum upgrade could leave some Lido validators without rewards for 73 days",
+     "link": "https://cryptoslate.com/ethereum-upgrade-could-leave-some-lido-validators-without-rewards-for-73-days/",
+     "source": "CryptoSlate",
+     "time": "2026-12-29T21:40:52+00:00",
+     "s": 1
+    },
+    {
+     "title": "Ethereum to pause attester slashing amid AI security concerns",
+     "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-29T20:35:54+00:00",
+     "s": 0
+    },
     {
      "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
      "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
@@ -176,21 +197,21 @@
   },
   "SOL": {
    "pos": 0,
-   "neg": 0,
+   "neg": 1,
    "count": 2,
    "items": [
+    {
+     "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+     "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-29T21:59:45+00:00",
+     "s": -1
+    },
     {
      "title": "Solana could double from today’s price and still leave a 2025 year-end buyer underwater",
      "link": "https://cryptoslate.com/solana-could-double-from-todays-price-and-still-leave-a-2025-year-end-buyer-underwater/",
      "source": "CryptoSlate",
      "time": "2026-12-29T17:25:18+00:00",
-     "s": 0
-    },
-    {
-     "title": "Solana Users Paid $48,500 Less to Skip the Line. Who Lost Out?",
-     "link": "https://bitcoinist.com/solana-fees-burn-priority/",
-     "source": "Bitcoinist",
-     "time": "2026-12-29T07:51:15+00:00",
      "s": 0
     }
    ]
