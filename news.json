@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:40:51.415415+00:00",
+ "updated": "2026-12-31T17:38:33.544561+00:00",
  "window_hours": 48,
  "headlines": 76,
  "feeds_ok": [
@@ -14,10 +14,66 @@
  },
  "coins": {
   "BTC": {
-   "pos": 4,
-   "neg": 4,
-   "count": 15,
+   "pos": 6,
+   "neg": 7,
+   "count": 20,
    "items": [
+    {
+     "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+     "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-31T17:32:01+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin gave up two-thirds of its rally after developers revised their quantum plan",
+     "link": "https://cryptoslate.com/bitcoin-gave-up-two-thirds-of-its-rally-after-developers-revised-their-quantum-plan/",
+     "source": "CryptoSlate",
+     "time": "2026-12-31T17:15:27+00:00",
+     "s": 1
+    },
+    {
+     "title": "Bitcoin came within $105 of a liquidation zone as Binance and Coinbase traders lined up on opposite sides",
+     "link": "https://cryptoslate.com/bitcoin-came-within-105-of-a-liquidation-zone-as-binance-and-coinbase-traders-lined-up-on-opposite-sides/",
+     "source": "CryptoSlate",
+     "time": "2026-12-31T16:45:02+00:00",
+     "s": -1
+    },
+    {
+     "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+     "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+     "source": "Decrypt",
+     "time": "2026-12-31T16:01:03+00:00",
+     "s": -1
+    },
+    {
+     "title": "How reversing two Bitcoin trades can change a Canadian investor’s gain by C$15,000",
+     "link": "https://cryptoslate.com/how-reversing-two-bitcoin-trades-can-change-a-canadian-investors-gain-by-c15000/",
+     "source": "CryptoSlate",
+     "time": "2026-12-31T12:45:19+00:00",
+     "s": 1
+    },
+    {
+     "title": "Selling Bitcoin before midnight may save Dutch holders nothing if they buy back in January",
+     "link": "https://cryptoslate.com/selling-bitcoin-before-midnight-may-save-dutch-holders-nothing-if-they-buy-back-in-january/",
+     "source": "CryptoSlate",
+     "time": "2026-12-31T12:00:46+00:00",
+     "s": 1
+    },
+    {
+     "title": "Why Bitcoin longs can still pay shorts when Binance perpetuals trade below spot",
+     "link": "https://cryptoslate.com/why-bitcoin-longs-can-still-pay-shorts-when-binance-perpetuals-trade-below-spot/",
+     "source": "CryptoSlate",
+     "time": "2026-12-31T11:35:04+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+     "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-31T10:25:50+00:00",
+     "s": -1
+    },
     {
      "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
      "link": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
@@ -54,20 +110,6 @@
      "s": 1
     },
     {
-     "title": "Satoshi Nakamoto may own another $1 billion in Bitcoin and 50 BTC reveal why counting it is so difficult",
-     "link": "https://cryptoslate.com/satoshi-nakamoto-may-own-another-1-billion-in-bitcoin-and-50-btc-reveal-why-counting-it-is-so-difficult/",
-     "source": "CryptoSlate",
-     "time": "2026-12-30T21:40:44+00:00",
-     "s": 0
-    },
-    {
-     "title": "A Bitcoin ETF promising full downside protection needs a 72.5% rebound before investors see gains",
-     "link": "https://cryptoslate.com/a-bitcoin-etf-promising-full-downside-protection-needs-a-72-5-rebound-before-investors-see-gains/",
-     "source": "CryptoSlate",
-     "time": "2026-12-30T20:30:25+00:00",
-     "s": 1
-    },
-    {
      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
      "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
@@ -80,69 +122,48 @@
      "source": "Cointelegraph",
      "time": "2026-12-30T15:59:01+00:00",
      "s": 0
-    },
-    {
-     "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
-     "source": "The Block",
-     "time": "2026-12-30T14:46:11+00:00",
-     "s": 0
-    },
-    {
-     "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-     "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-30T13:03:00+00:00",
-     "s": 0
-    },
-    {
-     "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-     "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-30T11:44:23+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
-     "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-30T10:25:56+00:00",
-     "s": 1
-    },
-    {
-     "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-     "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-29T22:12:43+00:00",
-     "s": -1
-    },
-    {
-     "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
-     "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
-     "source": "Decrypt",
-     "time": "2026-12-29T19:16:03+00:00",
-     "s": 0
     }
    ]
   },
   "ETH": {
    "pos": 1,
-   "neg": 1,
+   "neg": 2,
    "count": 9,
    "items": [
+    {
+     "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
+     "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
+     "source": "The Block",
+     "time": "2026-12-31T17:00:00+00:00",
+     "s": -1
+    },
+    {
+     "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+     "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-31T16:59:29+00:00",
+     "s": -1
+    },
+    {
+     "title": "One BlackRock fund kept US Ether ETFs from ending the day in the red",
+     "link": "https://cryptoslate.com/one-blackrock-fund-kept-us-ether-etfs-from-ending-the-day-in-the-red/",
+     "source": "CryptoSlate",
+     "time": "2026-12-31T15:45:23+00:00",
+     "s": 0
+    },
+    {
+     "title": "Why faster internet cut the payoff from an Ethereum home node upgrade",
+     "link": "https://cryptoslate.com/why-faster-internet-cut-the-payoff-from-an-ethereum-home-node-upgrade/",
+     "source": "CryptoSlate",
+     "time": "2026-12-31T14:45:42+00:00",
+     "s": 1
+    },
     {
      "title": "Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures",
      "link": "https://cryptoslate.com/ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accepting-vulnerable-signatures/",
      "source": "CryptoSlate",
      "time": "2026-12-31T04:50:47+00:00",
      "s": 0
-    },
-    {
-     "title": "Ethereum ETF outflows fell 85% in December but BlackRock accounted for the entire improvement",
-     "link": "https://cryptoslate.com/ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-for-the-entire-improvement/",
-     "source": "CryptoSlate",
-     "time": "2026-12-30T22:50:11+00:00",
-     "s": -1
     },
     {
      "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
@@ -171,34 +192,13 @@
      "source": "The Block",
      "time": "2026-12-30T15:40:48+00:00",
      "s": 0
-    },
-    {
-     "title": "Ethereum to pause attester slashing amid AI security concerns",
-     "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-29T20:35:54+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
-     "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
-     "source": "Decrypt",
-     "time": "2026-12-29T16:34:37+00:00",
-     "s": 1
-    },
-    {
-     "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
-     "source": "The Block",
-     "time": "2026-12-29T16:17:58+00:00",
-     "s": 0
     }
    ]
   },
   "SOL": {
    "pos": 0,
-   "neg": 3,
-   "count": 4,
+   "neg": 2,
+   "count": 3,
    "items": [
     {
      "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
@@ -220,13 +220,6 @@
      "source": "Bitcoinist",
      "time": "2026-12-30T08:37:14+00:00",
      "s": -1
-    },
-    {
-     "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-     "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-29T21:59:45+00:00",
-     "s": -1
     }
    ]
   },
@@ -238,16 +231,9 @@
   },
   "XRP": {
    "pos": 0,
-   "neg": 2,
-   "count": 2,
+   "neg": 1,
+   "count": 1,
    "items": [
-    {
-     "title": "Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens",
-     "link": "https://cryptoslate.com/leveraged-funds-increased-their-net-bearish-xrp-exposure-to-nearly-46-million-tokens/",
-     "source": "CryptoSlate",
-     "time": "2026-12-31T02:40:28+00:00",
-     "s": -1
-    },
     {
      "title": "XRP Fell 59% in 2026. Market Makers Could Bring Back $1 in 2027",
      "link": "https://bitcoinist.com/xrp-2027-dollar-bridge-demand/",
@@ -274,8 +260,22 @@
   "TAO": {
    "pos": 0,
    "neg": 3,
-   "count": 3,
+   "count": 5,
    "items": [
+    {
+     "title": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
+     "link": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
+     "source": "The Block",
+     "time": "2026-12-31T14:37:52+00:00",
+     "s": 0
+    },
+    {
+     "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+     "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-31T12:40:29+00:00",
+     "s": 0
+    },
     {
      "title": "Bittensor Hack Drains Five Wallets, Developers Secure 70,000 TAO",
      "link": "https://bitcoinist.com/bittensor-hack-70000-tao/",
