@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T17:38:33.544561+00:00",
+ "updated": "2026-12-31T22:59:37.103402+00:00",
  "window_hours": 48,
- "headlines": 76,
+ "headlines": 75,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -15,9 +15,51 @@
  "coins": {
   "BTC": {
    "pos": 6,
-   "neg": 7,
-   "count": 20,
+   "neg": 8,
+   "count": 22,
    "items": [
+    {
+     "title": "Adam Back wants Bitcoin to protect small holdings as if they could become fortunes",
+     "link": "https://cryptoslate.com/adam-back-wants-bitcoin-to-protect-small-holdings-as-if-they-could-become-fortunes/",
+     "source": "CryptoSlate",
+     "time": "2026-12-31T22:10:55+00:00",
+     "s": 0
+    },
+    {
+     "title": "Coinbase can put Bitcoin purchase costs on your tax form without reporting them to the IRS",
+     "link": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
+     "source": "CryptoSlate",
+     "time": "2026-12-31T20:50:03+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin’s quantum upgrade could leave your coins exactly where they are",
+     "link": "https://cryptoslate.com/bitcoins-quantum-upgrade-could-leave-your-coins-exactly-where-they-are/",
+     "source": "CryptoSlate",
+     "time": "2026-12-31T19:45:52+00:00",
+     "s": 1
+    },
+    {
+     "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+     "link": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+     "source": "The Block",
+     "time": "2026-12-31T19:01:38+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin erases 74% of its New Year’s Eve rally with $50,000 barely holding",
+     "link": "https://cryptoslate.com/bitcoin-erases-74-of-its-new-years-eve-rally-with-50000-barely-holding/",
+     "source": "CryptoSlate",
+     "time": "2026-12-31T18:15:01+00:00",
+     "s": 1
+    },
+    {
+     "title": "Open interest in CME’s standard Bitcoin futures fell 7%. What did traders unwind?",
+     "link": "https://cryptoslate.com/open-interest-in-cmes-standard-bitcoin-futures-fell-7-what-did-traders-unwind/",
+     "source": "CryptoSlate",
+     "time": "2026-12-31T17:45:07+00:00",
+     "s": -1
+    },
     {
      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
      "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -45,27 +87,6 @@
      "source": "Decrypt",
      "time": "2026-12-31T16:01:03+00:00",
      "s": -1
-    },
-    {
-     "title": "How reversing two Bitcoin trades can change a Canadian investor’s gain by C$15,000",
-     "link": "https://cryptoslate.com/how-reversing-two-bitcoin-trades-can-change-a-canadian-investors-gain-by-c15000/",
-     "source": "CryptoSlate",
-     "time": "2026-12-31T12:45:19+00:00",
-     "s": 1
-    },
-    {
-     "title": "Selling Bitcoin before midnight may save Dutch holders nothing if they buy back in January",
-     "link": "https://cryptoslate.com/selling-bitcoin-before-midnight-may-save-dutch-holders-nothing-if-they-buy-back-in-january/",
-     "source": "CryptoSlate",
-     "time": "2026-12-31T12:00:46+00:00",
-     "s": 1
-    },
-    {
-     "title": "Why Bitcoin longs can still pay shorts when Binance perpetuals trade below spot",
-     "link": "https://cryptoslate.com/why-bitcoin-longs-can-still-pay-shorts-when-binance-perpetuals-trade-below-spot/",
-     "source": "CryptoSlate",
-     "time": "2026-12-31T11:35:04+00:00",
-     "s": 0
     },
     {
      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
@@ -101,34 +122,13 @@
      "source": "Cointelegraph",
      "time": "2026-12-31T02:14:05+00:00",
      "s": -1
-    },
-    {
-     "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
-     "link": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
-     "source": "The Block",
-     "time": "2026-12-30T22:31:02+00:00",
-     "s": 1
-    },
-    {
-     "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-     "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-30T16:21:32+00:00",
-     "s": 0
-    },
-    {
-     "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-     "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-30T15:59:01+00:00",
-     "s": 0
     }
    ]
   },
   "ETH": {
    "pos": 1,
    "neg": 2,
-   "count": 9,
+   "count": 8,
    "items": [
     {
      "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
@@ -157,13 +157,6 @@
      "source": "CryptoSlate",
      "time": "2026-12-31T14:45:42+00:00",
      "s": 1
-    },
-    {
-     "title": "Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures",
-     "link": "https://cryptoslate.com/ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accepting-vulnerable-signatures/",
-     "source": "CryptoSlate",
-     "time": "2026-12-31T04:50:47+00:00",
-     "s": 0
     },
     {
      "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
@@ -230,10 +223,17 @@
    "items": []
   },
   "XRP": {
-   "pos": 0,
+   "pos": 1,
    "neg": 1,
-   "count": 1,
+   "count": 2,
    "items": [
+    {
+     "title": "XRP buy orders at Bithumb’s best price shrank by 27,091 XRP in 15 seconds",
+     "link": "https://cryptoslate.com/xrp-buy-orders-at-bithumbs-best-price-shrank-by-27091-xrp-in-15-seconds/",
+     "source": "CryptoSlate",
+     "time": "2026-12-31T18:45:41+00:00",
+     "s": 1
+    },
     {
      "title": "XRP Fell 59% in 2026. Market Makers Could Bring Back $1 in 2027",
      "link": "https://bitcoinist.com/xrp-2027-dollar-bridge-demand/",
