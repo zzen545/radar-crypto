@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T02:04:21.638739+00:00",
+ "updated": "2026-12-31T09:40:51.415415+00:00",
  "window_hours": 48,
- "headlines": 77,
+ "headlines": 76,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -15,9 +15,37 @@
  "coins": {
   "BTC": {
    "pos": 4,
-   "neg": 2,
+   "neg": 4,
    "count": 15,
    "items": [
+    {
+     "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
+     "link": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+     "source": "The Block",
+     "time": "2026-12-31T09:13:35+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+     "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-31T08:38:29+00:00",
+     "s": 1
+    },
+    {
+     "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+     "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-31T05:09:07+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+     "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2026-12-31T02:14:05+00:00",
+     "s": -1
+    },
     {
      "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
      "link": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
@@ -40,25 +68,11 @@
      "s": 1
     },
     {
-     "title": "Why a Bitcoin block with 10 fewer transactions took up over twice the space",
-     "link": "https://cryptoslate.com/why-a-bitcoin-block-with-10-fewer-transactions-took-up-over-twice-the-space/",
-     "source": "CryptoSlate",
-     "time": "2026-12-30T17:00:50+00:00",
-     "s": 0
-    },
-    {
      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
      "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-30T16:21:32+00:00",
      "s": 0
-    },
-    {
-     "title": "Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year",
-     "link": "https://cryptoslate.com/bitcoins-30-minute-rally-beat-every-two-hour-net-move-after-fed-minutes-this-year/",
-     "source": "CryptoSlate",
-     "time": "2026-12-30T16:00:51+00:00",
-     "s": 1
     },
     {
      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
@@ -108,28 +122,21 @@
      "source": "Decrypt",
      "time": "2026-12-29T19:16:03+00:00",
      "s": 0
-    },
-    {
-     "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-     "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-29T17:41:49+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-     "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-29T16:52:31+00:00",
-     "s": 0
     }
    ]
   },
   "ETH": {
    "pos": 1,
    "neg": 1,
-   "count": 8,
+   "count": 9,
    "items": [
+    {
+     "title": "Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures",
+     "link": "https://cryptoslate.com/ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accepting-vulnerable-signatures/",
+     "source": "CryptoSlate",
+     "time": "2026-12-31T04:50:47+00:00",
+     "s": 0
+    },
     {
      "title": "Ethereum ETF outflows fell 85% in December but BlackRock accounted for the entire improvement",
      "link": "https://cryptoslate.com/ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-for-the-entire-improvement/",
@@ -231,9 +238,16 @@
   },
   "XRP": {
    "pos": 0,
-   "neg": 1,
-   "count": 1,
+   "neg": 2,
+   "count": 2,
    "items": [
+    {
+     "title": "Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens",
+     "link": "https://cryptoslate.com/leveraged-funds-increased-their-net-bearish-xrp-exposure-to-nearly-46-million-tokens/",
+     "source": "CryptoSlate",
+     "time": "2026-12-31T02:40:28+00:00",
+     "s": -1
+    },
     {
      "title": "XRP Fell 59% in 2026. Market Makers Could Bring Back $1 in 2027",
      "link": "https://bitcoinist.com/xrp-2027-dollar-bridge-demand/",
@@ -259,9 +273,16 @@
   },
   "TAO": {
    "pos": 0,
-   "neg": 2,
-   "count": 2,
+   "neg": 3,
+   "count": 3,
    "items": [
+    {
+     "title": "Bittensor Hack Drains Five Wallets, Developers Secure 70,000 TAO",
+     "link": "https://bitcoinist.com/bittensor-hack-70000-tao/",
+     "source": "Bitcoinist",
+     "time": "2026-12-31T07:17:40+00:00",
+     "s": -1
+    },
     {
      "title": "Bittensor co-founder pledges to repay users after $39M hack",
      "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
