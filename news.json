@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T03:38:25.031398+00:00",
+ "updated": "2027-01-01T12:00:18.195957+00:00",
  "window_hours": 48,
- "headlines": 73,
+ "headlines": 63,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,9 +14,9 @@
  },
  "coins": {
   "BTC": {
-   "pos": 7,
+   "pos": 5,
    "neg": 7,
-   "count": 22,
+   "count": 19,
    "items": [
     {
      "title": "Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
@@ -75,13 +75,6 @@
      "s": -1
     },
     {
-     "title": "Bitcoin gave up two-thirds of its rally after developers revised their quantum plan",
-     "link": "https://cryptoslate.com/bitcoin-gave-up-two-thirds-of-its-rally-after-developers-revised-their-quantum-plan/",
-     "source": "CryptoSlate",
-     "time": "2026-12-31T17:15:27+00:00",
-     "s": 1
-    },
-    {
      "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
      "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
      "source": "Decrypt",
@@ -122,6 +115,13 @@
      "source": "Cointelegraph",
      "time": "2026-12-31T02:14:05+00:00",
      "s": -1
+    },
+    {
+     "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+     "link": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+     "source": "The Block",
+     "time": "2026-12-30T22:31:02+00:00",
+     "s": 1
     }
    ]
   },
@@ -176,8 +176,8 @@
   },
   "SOL": {
    "pos": 0,
-   "neg": 2,
-   "count": 3,
+   "neg": 1,
+   "count": 2,
    "items": [
     {
      "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
@@ -192,13 +192,6 @@
      "source": "Decrypt",
      "time": "2026-12-30T16:36:58+00:00",
      "s": -1
-    },
-    {
-     "title": "Solana DEX Volume Fell 76%. Three Price Signals Point to $85 in 2027",
-     "link": "https://bitcoinist.com/solana-price-2027-dex-volume/",
-     "source": "Bitcoinist",
-     "time": "2026-12-30T08:37:14+00:00",
-     "s": -1
     }
    ]
   },
@@ -209,23 +202,23 @@
    "items": []
   },
   "XRP": {
-   "pos": 1,
-   "neg": 1,
+   "pos": 2,
+   "neg": 0,
    "count": 2,
    "items": [
+    {
+     "title": "XRP ETF investors face a cost that even a doubling in price cannot erase",
+     "link": "https://cryptoslate.com/why-your-xrp-etf-holds-less-xrp-every-year/",
+     "source": "CryptoSlate",
+     "time": "2027-01-01T08:30:20+00:00",
+     "s": 1
+    },
     {
      "title": "XRP buy orders at Bithumb’s best price shrank by 27,091 XRP in 15 seconds",
      "link": "https://cryptoslate.com/xrp-buy-orders-at-bithumbs-best-price-shrank-by-27091-xrp-in-15-seconds/",
      "source": "CryptoSlate",
      "time": "2026-12-31T18:45:41+00:00",
      "s": 1
-    },
-    {
-     "title": "XRP Fell 59% in 2026. Market Makers Could Bring Back $1 in 2027",
-     "link": "https://bitcoinist.com/xrp-2027-dollar-bridge-demand/",
-     "source": "Bitcoinist",
-     "time": "2026-12-30T08:08:39+00:00",
-     "s": -1
     }
    ]
   },
@@ -245,8 +238,8 @@
   },
   "TAO": {
    "pos": 0,
-   "neg": 3,
-   "count": 5,
+   "neg": 2,
+   "count": 4,
    "items": [
     {
      "title": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
@@ -274,13 +267,6 @@
      "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "source": "Cointelegraph",
      "time": "2026-12-30T18:25:50+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bittensor stops producing blocks amid suspected crypto exploit",
-     "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-30T10:01:06+00:00",
      "s": -1
     }
    ]
