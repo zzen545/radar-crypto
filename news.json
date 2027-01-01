@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T12:00:18.195957+00:00",
+ "updated": "2027-01-01T20:12:39.353393+00:00",
  "window_hours": 48,
- "headlines": 63,
+ "headlines": 51,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,37 +14,72 @@
  },
  "coins": {
   "BTC": {
-   "pos": 5,
-   "neg": 7,
-   "count": 19,
+   "pos": 3,
+   "neg": 8,
+   "count": 18,
    "items": [
     {
-     "title": "Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
-     "link": "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/",
-     "source": "CryptoSlate",
-     "time": "2027-01-01T00:50:20+00:00",
-     "s": 1
-    },
-    {
-     "title": "Adam Back wants Bitcoin to protect small holdings as if they could become fortunes",
-     "link": "https://cryptoslate.com/adam-back-wants-bitcoin-to-protect-small-holdings-as-if-they-could-become-fortunes/",
-     "source": "CryptoSlate",
-     "time": "2026-12-31T22:10:55+00:00",
+     "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+     "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+     "source": "Decrypt",
+     "time": "2027-01-01T18:01:03+00:00",
      "s": 0
     },
     {
-     "title": "Coinbase can put Bitcoin purchase costs on your tax form without reporting them to the IRS",
-     "link": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
+     "title": "Bitcoin options show little relief in sight after US jobs and inflation reports",
+     "link": "https://cryptoslate.com/bitcoin-options-show-little-relief-in-sight-after-us-jobs-and-inflation-reports/",
      "source": "CryptoSlate",
-     "time": "2026-12-31T20:50:03+00:00",
+     "time": "2027-01-01T17:30:03+00:00",
      "s": 0
     },
     {
-     "title": "Bitcoin’s quantum upgrade could leave your coins exactly where they are",
-     "link": "https://cryptoslate.com/bitcoins-quantum-upgrade-could-leave-your-coins-exactly-where-they-are/",
+     "title": "Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper",
+     "link": "https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/",
      "source": "CryptoSlate",
-     "time": "2026-12-31T19:45:52+00:00",
+     "time": "2027-01-01T16:30:28+00:00",
      "s": 1
+    },
+    {
+     "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+     "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2027-01-01T16:14:13+00:00",
+     "s": 0
+    },
+    {
+     "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+     "link": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+     "source": "Decrypt",
+     "time": "2027-01-01T16:01:04+00:00",
+     "s": 0
+    },
+    {
+     "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+     "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2027-01-01T13:33:03+00:00",
+     "s": -1
+    },
+    {
+     "title": "Bitcoin Core fixes a bug that could leave a multisig payment one signature short",
+     "link": "https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/",
+     "source": "CryptoSlate",
+     "time": "2027-01-01T13:30:26+00:00",
+     "s": 0
+    },
+    {
+     "title": "Wall Street got Bitcoin wrong in 2026 and is already making predictions for 2027",
+     "link": "https://cryptoslate.com/wall-street-got-bitcoin-wrong-in-2026-and-is-already-making-predictions-for-2027/",
+     "source": "CryptoSlate",
+     "time": "2027-01-01T12:30:23+00:00",
+     "s": 0
+    },
+    {
+     "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+     "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "source": "Cointelegraph",
+     "time": "2027-01-01T12:20:41+00:00",
+     "s": -1
     },
     {
      "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
@@ -52,20 +87,6 @@
      "source": "The Block",
      "time": "2026-12-31T19:01:38+00:00",
      "s": 0
-    },
-    {
-     "title": "Bitcoin erases 74% of its New Year’s Eve rally with $50,000 barely holding",
-     "link": "https://cryptoslate.com/bitcoin-erases-74-of-its-new-years-eve-rally-with-50000-barely-holding/",
-     "source": "CryptoSlate",
-     "time": "2026-12-31T18:15:01+00:00",
-     "s": 1
-    },
-    {
-     "title": "Open interest in CME’s standard Bitcoin futures fell 7%. What did traders unwind?",
-     "link": "https://cryptoslate.com/open-interest-in-cmes-standard-bitcoin-futures-fell-7-what-did-traders-unwind/",
-     "source": "CryptoSlate",
-     "time": "2026-12-31T17:45:07+00:00",
-     "s": -1
     },
     {
      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
@@ -101,35 +122,21 @@
      "source": "Cointelegraph",
      "time": "2026-12-31T08:38:29+00:00",
      "s": 1
-    },
-    {
-     "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-     "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-31T05:09:07+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-     "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-31T02:14:05+00:00",
-     "s": -1
-    },
-    {
-     "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
-     "link": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
-     "source": "The Block",
-     "time": "2026-12-30T22:31:02+00:00",
-     "s": 1
     }
    ]
   },
   "ETH": {
-   "pos": 0,
+   "pos": 1,
    "neg": 2,
-   "count": 6,
+   "count": 4,
    "items": [
+    {
+     "title": "Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout",
+     "link": "https://cryptoslate.com/why-irs-relief-may-leave-overseas-ethereum-etf-investors-with-the-same-staking-payout/",
+     "source": "CryptoSlate",
+     "time": "2027-01-01T19:30:09+00:00",
+     "s": 1
+    },
     {
      "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
@@ -150,50 +157,14 @@
      "source": "The Block",
      "time": "2026-12-30T22:00:42+00:00",
      "s": 0
-    },
-    {
-     "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
-     "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-30T19:09:45+00:00",
-     "s": 0
-    },
-    {
-     "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-     "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-     "source": "Decrypt",
-     "time": "2026-12-30T17:01:02+00:00",
-     "s": 0
-    },
-    {
-     "title": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
-     "link": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
-     "source": "The Block",
-     "time": "2026-12-30T15:40:48+00:00",
-     "s": 0
     }
    ]
   },
   "SOL": {
    "pos": 0,
-   "neg": 1,
-   "count": 2,
-   "items": [
-    {
-     "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-     "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-     "source": "Decrypt",
-     "time": "2026-12-30T17:01:02+00:00",
-     "s": 0
-    },
-    {
-     "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
-     "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
-     "source": "Decrypt",
-     "time": "2026-12-30T16:36:58+00:00",
-     "s": -1
-    }
-   ]
+   "neg": 0,
+   "count": 0,
+   "items": []
   },
   "BNB": {
    "pos": 0,
@@ -202,9 +173,9 @@
    "items": []
   },
   "XRP": {
-   "pos": 2,
+   "pos": 1,
    "neg": 0,
-   "count": 2,
+   "count": 1,
    "items": [
     {
      "title": "XRP ETF investors face a cost that even a doubling in price cannot erase",
@@ -212,34 +183,19 @@
      "source": "CryptoSlate",
      "time": "2027-01-01T08:30:20+00:00",
      "s": 1
-    },
-    {
-     "title": "XRP buy orders at Bithumb’s best price shrank by 27,091 XRP in 15 seconds",
-     "link": "https://cryptoslate.com/xrp-buy-orders-at-bithumbs-best-price-shrank-by-27091-xrp-in-15-seconds/",
-     "source": "CryptoSlate",
-     "time": "2026-12-31T18:45:41+00:00",
-     "s": 1
     }
    ]
   },
   "DOGE": {
    "pos": 0,
    "neg": 0,
-   "count": 1,
-   "items": [
-    {
-     "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-     "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-     "source": "Decrypt",
-     "time": "2026-12-30T17:01:02+00:00",
-     "s": 0
-    }
-   ]
+   "count": 0,
+   "items": []
   },
   "TAO": {
    "pos": 0,
-   "neg": 2,
-   "count": 4,
+   "neg": 1,
+   "count": 3,
    "items": [
     {
      "title": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
@@ -260,13 +216,6 @@
      "link": "https://bitcoinist.com/bittensor-hack-70000-tao/",
      "source": "Bitcoinist",
      "time": "2026-12-31T07:17:40+00:00",
-     "s": -1
-    },
-    {
-     "title": "Bittensor co-founder pledges to repay users after $39M hack",
-     "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "source": "Cointelegraph",
-     "time": "2026-12-30T18:25:50+00:00",
      "s": -1
     }
    ]
