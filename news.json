@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T22:59:37.103402+00:00",
+ "updated": "2027-01-01T03:38:25.031398+00:00",
  "window_hours": 48,
- "headlines": 75,
+ "headlines": 73,
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
@@ -14,10 +14,17 @@
  },
  "coins": {
   "BTC": {
-   "pos": 6,
-   "neg": 8,
+   "pos": 7,
+   "neg": 7,
    "count": 22,
    "items": [
+    {
+     "title": "Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
+     "link": "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/",
+     "source": "CryptoSlate",
+     "time": "2027-01-01T00:50:20+00:00",
+     "s": 1
+    },
     {
      "title": "Adam Back wants Bitcoin to protect small holdings as if they could become fortunes",
      "link": "https://cryptoslate.com/adam-back-wants-bitcoin-to-protect-small-holdings-as-if-they-could-become-fortunes/",
@@ -75,13 +82,6 @@
      "s": 1
     },
     {
-     "title": "Bitcoin came within $105 of a liquidation zone as Binance and Coinbase traders lined up on opposite sides",
-     "link": "https://cryptoslate.com/bitcoin-came-within-105-of-a-liquidation-zone-as-binance-and-coinbase-traders-lined-up-on-opposite-sides/",
-     "source": "CryptoSlate",
-     "time": "2026-12-31T16:45:02+00:00",
-     "s": -1
-    },
-    {
      "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
      "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
      "source": "Decrypt",
@@ -126,9 +126,9 @@
    ]
   },
   "ETH": {
-   "pos": 1,
+   "pos": 0,
    "neg": 2,
-   "count": 8,
+   "count": 6,
    "items": [
     {
      "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
@@ -143,20 +143,6 @@
      "source": "Cointelegraph",
      "time": "2026-12-31T16:59:29+00:00",
      "s": -1
-    },
-    {
-     "title": "One BlackRock fund kept US Ether ETFs from ending the day in the red",
-     "link": "https://cryptoslate.com/one-blackrock-fund-kept-us-ether-etfs-from-ending-the-day-in-the-red/",
-     "source": "CryptoSlate",
-     "time": "2026-12-31T15:45:23+00:00",
-     "s": 0
-    },
-    {
-     "title": "Why faster internet cut the payoff from an Ethereum home node upgrade",
-     "link": "https://cryptoslate.com/why-faster-internet-cut-the-payoff-from-an-ethereum-home-node-upgrade/",
-     "source": "CryptoSlate",
-     "time": "2026-12-31T14:45:42+00:00",
-     "s": 1
     },
     {
      "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
